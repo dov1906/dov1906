@@ -1,8 +1,8 @@
 {
- "generated": "2026-11-27T21:56:50.857752+00:00",
+ "generated": "2026-11-28T20:54:03.721374+00:00",
  "sources": {
   "goozali": {
-   "count": 246,
+   "count": 221,
    "error": null
   },
   "greenhouse:fireblocks": {
@@ -198,7 +198,7 @@
    "error": null
   },
   "smartrecruiters:Wix2": {
-   "count": 39,
+   "count": 40,
    "error": null
   },
   "smartrecruiters:CheckPointSoftwareTechnologies2": {
@@ -234,7 +234,7 @@
    "error": null
   },
   "amazon": {
-   "count": 163,
+   "count": 164,
    "error": null
   },
   "elbit": {
