@@ -1,7 +1,73 @@
 {
- "generated": "2026-11-28T20:54:03.721374+00:00",
- "count": 221,
+ "generated": "2026-11-29T21:16:43.367558+00:00",
+ "count": 210,
  "jobs": [
+  {
+   "id": "89591",
+   "title": "Control Algorithms Engineer",
+   "company": "Kela Technologies",
+   "location": "Tel Aviv",
+   "exp": 3,
+   "posted": "2026-11-28",
+   "url": "https://www.comeet.com/jobs/kelatechnologies/2A.007/control-algorithms-engineer/EE.57A",
+   "field": "Data Science, ML & Algorithms",
+   "language": ""
+  },
+  {
+   "id": "89587",
+   "title": "Senior DSP Algorithm Engineer",
+   "company": "Kela Technologies",
+   "location": "Tel Aviv",
+   "exp": null,
+   "posted": "2026-11-28",
+   "url": "https://www.comeet.com/jobs/kelatechnologies/2A.007/senior-dsp-algorithm-engineer/EE.578",
+   "field": "Data Science, ML & Algorithms",
+   "language": ""
+  },
+  {
+   "id": "89581",
+   "title": "Software Engineer",
+   "company": "NetApp",
+   "location": "Tel Aviv",
+   "exp": 5,
+   "posted": "2026-11-24",
+   "url": "https://www.linkedin.com/jobs/view/4484382156/",
+   "field": "Software Engineering",
+   "language": ""
+  },
+  {
+   "id": "89576",
+   "title": "Junior UI Engineer",
+   "company": "NetApp",
+   "location": "Tel Aviv",
+   "exp": 0,
+   "posted": "2026-11-25",
+   "url": "https://www.linkedin.com/jobs/view/4493439412/",
+   "field": "Frontend Development",
+   "language": ""
+  },
+  {
+   "id": "89574",
+   "title": "Prototyping Architect, Prototyping team",
+   "company": "Amazon",
+   "location": "Tel Aviv",
+   "exp": 1,
+   "posted": "2026-11-28",
+   "url": "https://amazon.jobs/en/jobs/10616087/prototyping-architect-prototyping-team",
+   "field": "Software Engineering",
+   "language": ""
+  },
+  {
+   "id": "89570",
+   "title": "Senior Backend Engineer",
+   "company": "Gloat",
+   "location": "Tel Aviv",
+   "exp": 5,
+   "posted": "2026-11-28",
+   "url": "https://synq.ai/company/careers/13-F62/senior-backend-engineer#apply",
+   "field": "Software Engineering",
+   "language": ""
+  },
   {
    "id": "89551",
    "title": "Senior Solutions Architect",
@@ -84,7 +150,7 @@
    "title": "Full Stack Developer",
    "company": "Deel",
    "location": "Israel",
-   "exp": null,
+   "exp": 4,
    "posted": "2026-11-27",
    "url": "https://jobs.deel.com/deel/job-details/ef447ade-39c7-4fe9-857a-2e6191851c89/overview",
    "field": "Software Engineering",
@@ -1060,7 +1126,7 @@
   },
   {
    "id": "88892",
-   "title": "Junior UI Engineer",
+   "title": "Title: Junior UI Engineer",
    "company": "NetApp",
    "location": "Tel Aviv",
    "exp": 0,
@@ -1177,17 +1243,6 @@
    "posted": "2026-11-24",
    "url": "https://www.linkedin.com/jobs/view/4494109080/",
    "field": "Software Engineering",
-   "language": ""
-  },
-  {
-   "id": "88824",
-   "title": "Computer Vision Engineer",
-   "company": "Elbit Systems",
-   "location": "Haifa",
-   "exp": 2,
-   "posted": "2026-11-19",
-   "url": "https://elbitsystemscareer.com/jobs/?jobId=21247",
-   "field": "Data Science, ML & Algorithms",
    "language": ""
   },
   {
@@ -1407,17 +1462,6 @@
    "exp": 2,
    "posted": "2026-11-24",
    "url": "https://nvidia.wd5.myworkdayjobs.com/en-GB/NVIDIAExternalCareerSite/job/Israel-Tel-Aviv/Software-Architect--GPU-Networking_JR2030556?locationHierarchy1=2fcb99c455831013ea52bbe14cf9326c",
-   "field": "Software Engineering",
-   "language": ""
-  },
-  {
-   "id": "88704",
-   "title": "Network Software Engineer",
-   "company": "Elbit Systems",
-   "location": "Netanya",
-   "exp": 3,
-   "posted": "2026-11-19",
-   "url": "https://elbitsystemscareer.com/jobs/?jobId=21240",
    "field": "Software Engineering",
    "language": ""
   },
@@ -1705,17 +1749,6 @@
    "posted": "2026-11-22",
    "url": "https://www.linkedin.com/jobs/view/4493338246/",
    "field": "Software Engineering",
-   "language": ""
-  },
-  {
-   "id": "88478",
-   "title": "Technical Product Manager - AI & Algorithms",
-   "company": "Mobileye",
-   "location": "Ramat Gan",
-   "exp": 5,
-   "posted": "2026-11-19",
-   "url": "https://jobs.eu.lever.co/mobileye/476f6623-79ac-4aa5-9e63-a49375e16df6",
-   "field": "Product Management",
    "language": ""
   },
   {
@@ -2277,160 +2310,6 @@
    "posted": "2026-11-20",
    "url": "https://www.materialspace.io/careers#job-community_6af316cd694c47965cf2a97f",
    "field": "Solutions & Sales Engineering",
-   "language": ""
-  },
-  {
-   "id": "88016",
-   "title": "Full Stack Team Lead (Armis/Veza)",
-   "company": "ServiceNow",
-   "location": "Tel Aviv",
-   "exp": 5,
-   "posted": "2026-11-19",
-   "url": "https://jobs.smartrecruiters.com/ServiceNow/744000162561430-full-stack-team-lead-armis-veza-",
-   "field": "Software Engineering",
-   "language": ""
-  },
-  {
-   "id": "87950",
-   "title": "Data Engineer",
-   "company": "Sela",
-   "location": "",
-   "exp": 2,
-   "posted": "2026-11-19",
-   "url": "https://www.linkedin.com/jobs/view/4492174099/",
-   "field": "Data Engineering",
-   "language": ""
-  },
-  {
-   "id": "87948",
-   "title": "Computer Vision Engineer",
-   "company": "DRS RADA Technologies",
-   "location": "Netanya",
-   "exp": 3,
-   "posted": "2026-11-19",
-   "url": "https://www.linkedin.com/jobs/view/4492150808/",
-   "field": "Data Science, ML & Algorithms",
-   "language": ""
-  },
-  {
-   "id": "87945",
-   "title": "Applied AI Researcher",
-   "company": "Camtek",
-   "location": "MIgdal Haemek",
-   "exp": 3,
-   "posted": "2026-11-19",
-   "url": "https://www.linkedin.com/jobs/view/4491600281/",
-   "field": "Data Science, ML & Algorithms",
-   "language": ""
-  },
-  {
-   "id": "87939",
-   "title": "Test Systems Development Manager",
-   "company": "SQLink",
-   "location": "Center District",
-   "exp": 3,
-   "posted": "2026-11-19",
-   "url": "https://www.linkedin.com/jobs/view/4491607570/",
-   "field": "Software Engineering",
-   "language": ""
-  },
-  {
-   "id": "87914",
-   "title": "Software Engineering Team Lead",
-   "company": "Infinidat",
-   "location": "Herzliya",
-   "exp": 5,
-   "posted": "2026-11-19",
-   "url": "https://www.linkedin.com/jobs/view/4492298690/",
-   "field": "Software Engineering",
-   "language": ""
-  },
-  {
-   "id": "87910",
-   "title": "Senior Product Manager-Identity Resilience",
-   "company": "Rubrik",
-   "location": "Israel",
-   "exp": 4,
-   "posted": "2026-11-19",
-   "url": "https://www.rubrik.com/company/careers/departments/job.8398158?gh_jid=8398158",
-   "field": "Product Management",
-   "language": ""
-  },
-  {
-   "id": "87896",
-   "title": "Sr Staff Software Engineer - infrastructure team (Veza/Armis)",
-   "company": "ServiceNow",
-   "location": "Tel Aviv",
-   "exp": 5,
-   "posted": "2026-11-19",
-   "url": "https://jobs.smartrecruiters.com/ServiceNow/744000162555394-sr-staff-software-engineer-infrastructure-team-veza-armis-",
-   "field": "Software Engineering",
-   "language": ""
-  },
-  {
-   "id": "87889",
-   "title": "Frontend Developer",
-   "company": "Sela",
-   "location": "",
-   "exp": 2,
-   "posted": "2026-11-19",
-   "url": "https://www.linkedin.com/jobs/view/4491621365/",
-   "field": "Frontend Development",
-   "language": ""
-  },
-  {
-   "id": "87886",
-   "title": "Senior Signal Processing & Communications Algorithm Engineer",
-   "company": "Cognyte",
-   "location": "Herzliya",
-   "exp": null,
-   "posted": "2026-11-19",
-   "url": "https://www.cognyte.com/careers/C7.571/senior-signal-processing-communications-algorithm-engineer/",
-   "field": "Data Science, ML & Algorithms",
-   "language": ""
-  },
-  {
-   "id": "87885",
-   "title": "Algorithm Data Analyst - Objects Modeling",
-   "company": "Mobileye",
-   "location": "Jerusalem",
-   "exp": 1,
-   "posted": "2026-11-19",
-   "url": "https://jobs.eu.lever.co/mobileye/a9dc5853-1894-40c8-ae40-0297a99f352e",
-   "field": "Data Analytics & BI",
-   "language": "English"
-  },
-  {
-   "id": "87862",
-   "title": "Web Software Engineer",
-   "company": "Plus500",
-   "location": "Tel Aviv",
-   "exp": 4,
-   "posted": "2026-11-19",
-   "url": "https://www.linkedin.com/jobs/view/4491602910/",
-   "field": "Software Engineering",
-   "language": ""
-  },
-  {
-   "id": "87599",
-   "title": "Senior ASIC Low-Power Integration and AI Engineer",
-   "company": "NVIDIA",
-   "location": "Tel Aviv",
-   "exp": 5,
-   "posted": "2026-11-19",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/en-GB/NVIDIAExternalCareerSite/job/Israel-Tel-Aviv/Senior-ASIC-Low-Power-Integration-and-AI-Engineer_JR2029715?locationHierarchy1=2fcb99c455831013ea52bbe14cf9326c",
-   "field": "Data Science, ML & Algorithms",
-   "language": ""
-  },
-  {
-   "id": "82016",
-   "title": "Software Developer",
-   "company": "NVIDIA",
-   "location": "Tel Aviv",
-   "exp": 1,
-   "posted": "2026-11-19",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/en-GB/NVIDIAExternalCareerSite/job/Israel-Tel-Aviv/Software-Developer_JR2028112?locationHierarchy1=2fcb99c455831013ea52bbe14cf9326c",
-   "field": "Software Engineering",
    "language": ""
   }
  ]
