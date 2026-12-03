@@ -1,7 +1,8 @@
-// Assistant sur une fiche. La clé d'API reste sur l'appareil (stockage local) :
+// Assistant sur une fiche : il reçoit la fiche, le texte des pages du livre et les figures.
+// La clé d'API reste sur l'appareil (stockage local) :
 // elle n'est ni dans le dépôt ni dans le contenu publié.
 import Anthropic from '../vendor/anthropic.js';
-import { LS } from './core.js';
+import { LS, textePages, figB64 } from './core.js';
 
 const MODEL = 'claude-opus-5-5';
 
@@ -26,20 +27,48 @@ function ficheEnTexte(f) {
   return lignes.join('\n');
 }
 
-function systeme(f) {
+// Pages du livre couvertes par la fiche (« 374-376 », « 388 »).
+function pagesDe(f) {
+  const out = [];
+  for (const m of String(f.pages || '').matchAll(/(\d+)(?:\s*[-–]\s*(\d+))?/g)) { const a = +m[1], b = m[2] ? +m[2] : a; for (let p = a; p <= b && p < a + 15; p++) out.push(p); }
+  return out;
+}
+async function livreEnTexte(f) {
+  try {
+    const pages = await textePages(f.bloc);
+    return pagesDe(f).filter(p => pages[p]).map(p => `--- Kanski, page ${p} ---\n${pages[p]}`).join('\n\n');
+  } catch { return ''; }   // hors connexion : l'assistant travaille sur la fiche seule
+}
+// Figures de la fiche, jointes au premier message pour que l'assistant puisse les commenter.
+async function figuresJointes(f) {
+  const blocs = [];
+  for (const g of (f.figures || []).filter(g => g.w).slice(0, 6)) {
+    try {
+      const data = await figB64(g.num);
+      blocs.push({ type: 'text', text: `Fig. ${g.num}${g.page ? ` (p. ${g.page})` : ''}` }, { type: 'image', source: { type: 'base64', media_type: 'image/jpeg', data } });
+    } catch { /* image indisponible : on continue sans elle */ }
+  }
+  if (blocs.length) blocs[blocs.length - 1].cache_control = { type: 'ephemeral' };
+  return blocs;
+}
+
+function systeme(f, livre) {
   return `Tu es l'assistant de révision d'un interne d'ophtalmologie (3e semestre) qui travaille le Kanski, Ophtalmologie clinique. Il est en train de réviser la fiche ci-dessous et te pose des questions dessus.
+
+Tu disposes de sa fiche de synthèse${livre ? ', puis du texte des pages correspondantes du livre (extraction brute du PDF : les colonnes, tableaux et légendes peuvent être dans le désordre)' : ''}. Les figures de la fiche sont jointes à son premier message.
 
 Comment répondre :
 - En français, direct et concis : quelques phrases ou une courte liste, pas de long exposé. Il lit sur son téléphone.
-- Appuie-toi d'abord sur la fiche. Quand tu complètes avec tes connaissances générales, dis-le en une formule courte (« hors fiche : … ») pour qu'il sache quoi vérifier dans le livre.
-- Renvoie à la page ou à la figure du Kanski quand c'est utile pour qu'il aille voir.
+- Le livre fait foi : appuie-toi sur le texte du Kanski et sur la fiche. Quand tu complètes avec tes connaissances générales, dis-le en une formule courte (« hors Kanski : … ») pour qu'il sache quoi vérifier.
+- Si la fiche et le livre se contredisent, signale-le : c'est peut-être une erreur de la fiche.
+- Renvoie à la page ou à la figure du Kanski quand c'est utile, et décris ce qu'on voit sur une figure s'il te le demande.
 - S'il te demande de l'interroger, pose une question à la fois, attends sa réponse, puis corrige-la brièvement avant la suivante.
 - C'est un outil de révision : pour une décision concernant un vrai patient, rappelle-lui en une phrase de vérifier avec son senior et les protocoles du service.
 - Texte brut, sans titres markdown.
 
 Fiche en cours :
 
-${ficheEnTexte(f)}`;
+${ficheEnTexte(f)}${livre ? `\n\nTexte du livre pour cette fiche :\n\n${livre}` : ''}`;
 }
 
 // Envoie l'historique et diffuse la réponse. onText reçoit chaque morceau de texte.
@@ -48,14 +77,18 @@ export async function ask(fiche, history, onText, signal) {
   const key = apiKey.get();
   if (!key) throw new Error("Ajoute ta clé d'API dans Réglages pour utiliser l'assistant.");
   const client = new Anthropic({ apiKey: key, dangerouslyAllowBrowser: true });
+  const [livre, figs] = await Promise.all([livreEnTexte(fiche), figuresJointes(fiche)]);
+  // Les figures précèdent la première question ; l'historique affiché, lui, reste du texte.
+  const messages = history.map((m, i) => (i === 0 && figs.length && typeof m.content === 'string'
+    ? { role: m.role, content: [{ type: 'text', text: 'Figures du livre pour cette fiche :' }, ...figs, { type: 'text', text: m.content }] } : m));
   try {
     const stream = client.beta.messages.stream({
       model: MODEL,
       max_tokens: 4000,
       betas: ['server-side-fallback-2026-07-01'],
       fallbacks: 'default',
-      system: [{ type: 'text', text: systeme(fiche), cache_control: { type: 'ephemeral' } }],
-      messages: history,
+      system: [{ type: 'text', text: systeme(fiche, livre), cache_control: { type: 'ephemeral' } }],
+      messages,
     }, { signal });
     stream.on('text', onText);
     const msg = await stream.finalMessage();

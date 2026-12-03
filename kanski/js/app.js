@@ -1,4 +1,4 @@
-import { LS, unlock, normCode, store, data, loadContent, fichesDuBloc, etat, prochaine, avancement, SYMPTOMES, today } from './core.js';
+import { LS, unlock, normCode, store, data, loadContent, fichesDuBloc, etat, prochaine, avancement, SYMPTOMES, today, figURL } from './core.js';
 
 const $app = document.getElementById('app');
 const $tabs = document.getElementById('tabbar');
@@ -112,6 +112,26 @@ function viewPath(q) {
   </div>`, 'path');
 }
 
+// ---------- figures ----------
+// L'image est déchiffrée à la demande ; le cadre garde ses proportions pendant le chargement.
+const figImg = (num, w, h, cls = '') => `<button class="figimg ${cls}" data-zoom="${esc(num)}" style="aspect-ratio:${w || 4}/${h || 3}" aria-label="Agrandir la figure ${esc(num)}"><img data-fig="${esc(num)}" alt="Figure ${esc(num)}"></button>`;
+function hydrateFigs(root = document) {
+  root.querySelectorAll('img[data-fig]:not([src])').forEach(img => {
+    figURL(img.dataset.fig).then(u => { img.src = u; }).catch(() => { img.closest('.figimg')?.classList.add('ko'); });
+  });
+}
+function openZoom(num) {
+  const el = document.createElement('div'); el.className = 'zoom';
+  el.innerHTML = `<div class="zoom-scroll"><img alt="Figure ${esc(num)}"></div><button class="iconbtn zoom-x" aria-label="Fermer">${ICON.close}</button><span class="zoom-hint">Touche l'image pour agrandir</span>`;
+  const img = el.querySelector('img');
+  figURL(num).then(u => { img.src = u; }).catch(() => el.remove());
+  img.onclick = e => { e.stopPropagation(); el.classList.toggle('big'); };
+  el.querySelector('.zoom-x').onclick = () => el.remove();
+  el.querySelector('.zoom-scroll').onclick = () => el.remove();
+  document.body.appendChild(el);
+}
+document.addEventListener('click', e => { const z = e.target.closest('[data-zoom]'); if (z) openZoom(z.dataset.zoom); });
+
 // ---------- fiche ----------
 // Mode leçon (une section par écran) tant que la fiche n'est pas validée ; affichage complet ensuite, ou à la demande.
 function viewFiche(id, q) {
@@ -121,7 +141,7 @@ function viewFiche(id, q) {
   const sec = s => `<div class="card section"><h2><span class="ico">${ICON[SEC_ICON[s.cle] || 'book']}</span>${esc(s.titre)}</h2><ul class="items">${s.items.map(it => typeof it === 'string' ? `<li>${md(it)}</li>` : `<li>${md(it.t)}${it.sous?.length ? `<ul>${it.sous.map(x => `<li>${md(x)}</li>`).join('')}</ul>` : ''}</li>`).join('')}</ul>${s.tableau ? `<div class="tablewrap"><table><thead><tr>${s.tableau.colonnes.map(c => `<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>${s.tableau.lignes.map(l => `<tr>${l.map(c => `<td>${md(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>` : ''}</div>`;
   const intro = `<div class="stack" style="gap:10px">${chips(f)}<h1>${esc(f.titre)}</h1><p style="font-size:18px">${md(f.resume)}</p>${f.symptomes.length ? `<div class="chips">${f.symptomes.map(s => `<button class="chip" data-go="/symptomes/${s}">${esc(SYMPTOMES[s] || s)}</button>`).join('')}</div>` : ''}</div>`;
   const keep = `<div class="card section keep"><h2><span class="ico">${ICON.star}</span>À retenir</h2><ul class="items">${f.aRetenir.map(x => `<li>${md(x)}</li>`).join('')}</ul></div>${f.mnemo ? `<div class="card section mnemo"><h2><span class="ico">${ICON.bolt}</span>${esc(f.mnemo.titre)}</h2><p>${md(f.mnemo.texte)}</p></div>` : ''}`;
-  const figs = f.figures?.length ? `<div class="card section"><h2><span class="ico">${ICON.eye}</span>À regarder dans le livre</h2><div class="stack">${f.figures.map(g => `<div class="figref"><span class="tag">Fig. ${esc(g.num)}${g.page ? `<br><span class="muted">p. ${g.page}</span>` : ''}</span><p class="grow">${md(g.legende)}</p></div>`).join('')}</div></div>` : '';
+  const figs = f.figures?.length ? `<div class="card section"><h2><span class="ico">${ICON.eye}</span>En images</h2><div class="stack" style="gap:18px">${f.figures.map(g => `<figure class="fig">${g.w ? figImg(g.num, g.w, g.h) : ''}<figcaption><b>Fig. ${esc(g.num)}</b>${g.page ? ` <span class="muted">· p. ${g.page}</span>` : ''}<br>${md(g.legende)}</figcaption></figure>`).join('')}</div></div>` : '';
   const foot = `<p class="muted small center">Fiche de synthèse · source : Kanski, p. ${esc(f.pages)} · <button class="link" id="err">signaler une erreur</button></p>`;
   const wire = () => {
     document.getElementById('chat').onclick = () => openChat(f);
@@ -135,13 +155,13 @@ function viewFiche(id, q) {
   const all = () => {
     render(`<div class="stack">
       <div class="topbar"><button class="iconbtn" data-back aria-label="Retour">${ICON.back}</button><div class="grow"></div>${chatBtn}</div>
-      ${intro}${f.sections.map(sec).join('')}${keep}${figs}${foot}
+      ${intro}${f.sections.map(sec).join('')}${figs}${keep}${foot}
     </div>
     <div class="sticky-cta"><div class="in"><button class="btn ${e === 'done' ? 'ghost' : ''}" data-go="/quiz/${f.id}">${e === 'done' ? 'Refaire le quiz' : 'Valider avec le quiz'}</button></div></div>`, null);
-    wire();
+    wire(); hydrateFigs();
   };
   if (e === 'done' || q.get('vue') === 'tout') return all();
-  const steps = [intro + `<button class="link small" id="tout" style="align-self:flex-start">Afficher toute la fiche d'un coup</button>`, ...f.sections.map(sec), keep + figs + foot];
+  const steps = [intro + `<button class="link small" id="tout" style="align-self:flex-start">Afficher toute la fiche d'un coup</button>`, ...f.sections.map(sec), ...(figs ? [figs] : []), keep + foot];
   let i = 0;
   const draw = () => {
     const last = i === steps.length - 1;
@@ -151,7 +171,7 @@ function viewFiche(id, q) {
       ${steps[i]}
     </div>
     <div class="sticky-cta"><div class="in"><button class="btn" ${last ? `data-go="/quiz/${f.id}"` : 'id="next"'}>${last ? 'Passer au quiz' : i ? 'Continuer' : 'Commencer la leçon'}</button></div></div>`, null);
-    wire();
+    wire(); hydrateFigs();
     const n = document.getElementById('next'); if (n) n.onclick = () => { i++; draw(); };
     const pv = document.getElementById('prev'); if (pv) pv.onclick = () => { i--; draw(); };
     const t = document.getElementById('tout'); if (t) t.onclick = all;
@@ -173,10 +193,11 @@ function runQuestions(items, { title, onDone, backTo }) {
         : `<div class="opts">${q.options.map((o, k) => `<button class="opt ${locked ? 'locked ' + (q.bonnes.includes(k) ? 'right' : sel.has(k) ? 'wrong' : '') : sel.has(k) ? 'sel' : ''}" data-k="${k}"><span class="key">${'ABCDE'[k]}</span><span class="grow">${md(o)}</span></button>`).join('')}</div>`;
       render(`<div class="stack">
         <div class="topbar"><button class="iconbtn" data-go="${backTo}" aria-label="Quitter">${ICON.close}</button><div class="bar"><i style="width:${100 * i / items.length}%"></i></div><span class="num small muted">${i + 1}/${items.length}</span></div>
-        <div class="stack" style="gap:10px"><span class="q-kind">${KIND[q.type]}${title ? '' : ` · ${esc(fiche.titre)}`}</span>${q.vignette ? `<div class="vignette">${md(q.vignette)}</div>` : ''}<h2 style="font-size:21px">${md(q.q)}</h2></div>
+        <div class="stack" style="gap:10px"><span class="q-kind">${KIND[q.type]}${title ? '' : ` · ${esc(fiche.titre)}`}</span>${q.vignette ? `<div class="vignette">${md(q.vignette)}</div>` : ''}${q.figure ? figImg(q.figure, q.figW, q.figH, 'q') : ''}<h2 style="font-size:21px">${md(q.q)}</h2></div>
         ${opts}
       </div>
       ${locked ? '' : q.type === 'qcm' ? `<div class="sticky-cta"><div class="in"><button class="btn" id="val" ${sel.size ? '' : 'disabled'}>Valider</button></div></div>` : ''}`, null);
+      hydrateFigs();
       if (locked) return feedback();
       $app.querySelectorAll('.opt').forEach(b => b.onclick = () => {
         if (q.type === 'vf') { sel = new Set([b.dataset.v === 'true']); return check(); }
@@ -306,7 +327,7 @@ function applyTheme() { const t = LS.get('theme', 'auto'); if (t === 'auto') doc
 // ---------- assistant ----------
 function openChat(f) {
   const history = []; let busy = false, ctrl = null;
-  $sheet.innerHTML = `<div class="sheet-back"></div><div class="sheet" role="dialog" aria-label="Assistant"><div class="head"><div class="grow"><b>Assistant</b><p class="muted small">${esc(f.titre)}</p></div><button class="iconbtn" id="cx" aria-label="Fermer">${ICON.close}</button></div><div class="body" id="cb"><div class="msg note">Pose une question sur cette fiche. L'assistant répond à partir de la fiche et te signale ce qui en sort.</div><div class="suggest" id="sg">${['Interroge-moi sur cette fiche', 'Explique-moi plus simplement', 'Quels sont les pièges à éviter ?'].map(s => `<button>${s}</button>`).join('')}</div></div><form class="foot" id="cf"><textarea id="ci" rows="1" placeholder="Ta question…"></textarea><button class="iconbtn" style="background:var(--primary);color:#fff;border-color:var(--primary)" aria-label="Envoyer">${ICON.send}</button></form></div>`;
+  $sheet.innerHTML = `<div class="sheet-back"></div><div class="sheet" role="dialog" aria-label="Assistant"><div class="head"><div class="grow"><b>Assistant</b><p class="muted small">${esc(f.titre)}</p></div><button class="iconbtn" id="cx" aria-label="Fermer">${ICON.close}</button></div><div class="body" id="cb"><div class="msg note">Pose une question sur cette fiche. L'assistant a sous les yeux les pages du Kanski et les figures de la fiche, et te signale ce qui n'en vient pas.</div><div class="suggest" id="sg">${['Interroge-moi sur cette fiche', 'Explique-moi plus simplement', 'Quels sont les pièges à éviter ?'].map(s => `<button>${s}</button>`).join('')}</div></div><form class="foot" id="cf"><textarea id="ci" rows="1" placeholder="Ta question…"></textarea><button class="iconbtn" style="background:var(--primary);color:#fff;border-color:var(--primary)" aria-label="Envoyer">${ICON.send}</button></form></div>`;
   const body = document.getElementById('cb'), input = document.getElementById('ci');
   const close = () => { ctrl?.abort(); $sheet.innerHTML = ''; };
   $sheet.querySelector('.sheet-back').onclick = close; document.getElementById('cx').onclick = close;
@@ -332,7 +353,7 @@ function openChat(f) {
 
 // ---------- routeur ----------
 function route() {
-  $sheet.innerHTML = ''; document.querySelectorAll('.feedback').forEach(e => e.remove()); $app.style.paddingBottom = '';
+  $sheet.innerHTML = ''; document.querySelectorAll('.feedback,.zoom').forEach(e => e.remove()); $app.style.paddingBottom = '';
   if (!data.fiches.length) return viewLock();
   const [p, qs] = (location.hash.slice(1) || '/').split('?'); const q = new URLSearchParams(qs || ''); const seg = p.split('/').filter(Boolean);
   switch (seg[0]) {

@@ -1,14 +1,14 @@
-// Assemble les fiches puis chiffre le tout avec le code secret
-// (AES-GCM, clé dérivée par PBKDF2). Seul le fichier chiffré est publié :
+// Assemble le contenu puis chiffre le tout avec le code secret
+// (AES-GCM, clé dérivée par PBKDF2). Seuls des fichiers chiffrés sont publiés :
 // les sources en clair ne vont jamais dans le dépôt.
 //
-// Le contenu publié se limite aux fiches de synthèse. Le texte et les images
-// du livre n'y figurent pas : chaque fiche renvoie à la page et aux figures
-// du Kanski à ouvrir.
-//
 // Usage : node tools/build-content.mjs <dossier-source> <CODE-SECRET>
-//   <dossier-source>/content/<bloc>/*.json     fiches
-//   <dossier-source>/figs/<chapitre>/index.json  page de chaque figure (facultatif)
+//   <dossier-source>/content/<bloc>/*.json        fiches
+//   <dossier-source>/figs/ch<N>/index.json + fig-N-x.jpg   figures du chapitre (tools/figs.py)
+//   <dossier-source>/ch<N>/p<page>.txt            texte des pages, pour l'assistant
+//
+// Sorties : data/content.enc (fiches), data/fig/<num>.enc (une image par fichier),
+// data/txt/<bloc>.enc (texte des pages), data/version.json.
 import fs from 'node:fs';
 import path from 'node:path';
 import { webcrypto as crypto } from 'node:crypto';
@@ -21,16 +21,34 @@ const code = rawCode.toUpperCase().replace(/[^A-Z0-9]/g, '');
 const outDir = path.join(here, '..', 'data');
 fs.mkdirSync(outDir, { recursive: true });
 
+// Une seule clé par construction. Le sel est repris du content.enc existant pour que les
+// fichiers d'images inchangés restent identiques d'une construction à l'autre (pas de
+// réécriture de tout le dossier à chaque fois).
 const ITER = 600000;
-async function encrypt(obj, name) {
-  const plain = new TextEncoder().encode(JSON.stringify(obj));
-  const salt = crypto.getRandomValues(new Uint8Array(16));
+const prev = path.join(outDir, 'content.enc');
+const old = fs.existsSync(prev) ? fs.readFileSync(prev) : null;
+const salt = old && old.subarray(0, 4).toString() === 'KSK1' ? new Uint8Array(old.subarray(4, 20)) : crypto.getRandomValues(new Uint8Array(16));
+const base = await crypto.subtle.importKey('raw', new TextEncoder().encode(code), 'PBKDF2', false, ['deriveBits']);
+const bits = new Uint8Array(await crypto.subtle.deriveBits({ name: 'PBKDF2', salt, iterations: ITER, hash: 'SHA-256' }, base, 512));
+const key = await crypto.subtle.importKey('raw', bits.slice(0, 32), 'AES-GCM', false, ['encrypt']);   // la même que celle dérivée dans le navigateur
+const ivKey = await crypto.subtle.importKey('raw', bits.slice(32), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']);
+
+// content.enc : KSK1 | sel(16) | iv(12) | chiffré — iv aléatoire.
+async function encryptMain(obj) {
   const iv = crypto.getRandomValues(new Uint8Array(12));
-  const base = await crypto.subtle.importKey('raw', new TextEncoder().encode(code), 'PBKDF2', false, ['deriveKey']);
-  const key = await crypto.subtle.deriveKey({ name: 'PBKDF2', salt, iterations: ITER, hash: 'SHA-256' }, base, { name: 'AES-GCM', length: 256 }, false, ['encrypt']);
-  const ct = new Uint8Array(await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, key, plain));
+  const ct = new Uint8Array(await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, key, new TextEncoder().encode(JSON.stringify(obj))));
   const out = Buffer.concat([Buffer.from('KSK1'), salt, iv, ct]);
-  fs.writeFileSync(path.join(outDir, name), out);
+  fs.writeFileSync(prev, out);
+  return out.length;
+}
+// Annexes : KSK2 | iv(12) | chiffré — iv tiré du contenu (HMAC), donc sortie stable pour un contenu identique.
+async function encryptAsset(bytes, rel) {
+  const iv = new Uint8Array(await crypto.subtle.sign('HMAC', ivKey, bytes)).slice(0, 12);
+  const ct = new Uint8Array(await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, key, bytes));
+  const out = Buffer.concat([Buffer.from('KSK2'), iv, ct]);
+  const file = path.join(outDir, rel);
+  fs.mkdirSync(path.dirname(file), { recursive: true });
+  if (!fs.existsSync(file) || !fs.readFileSync(file).equals(out)) fs.writeFileSync(file, out);
   return out.length;
 }
 
@@ -48,38 +66,59 @@ const BLOCS = [
   { id: 'tumeurs', titre: 'Tumeurs et médicaments', sousTitre: 'Chapitres 20 et 21', prevu: 38 },
 ];
 
-// Page du livre de chaque figure, pour afficher « Fig. 11.32 — p. 372 »
-const figPage = {};
+// Figures : une image chiffrée par fichier, chargée à la demande.
+const figs = {};   // num -> { page, w, h }
 const figRoot = path.join(src, 'figs');
+const keep = new Set(); let figBytes = 0;
 if (fs.existsSync(figRoot)) {
   for (const ch of fs.readdirSync(figRoot)) {
     const idx = path.join(figRoot, ch, 'index.json');
-    if (fs.existsSync(idx)) for (const [num, v] of Object.entries(JSON.parse(fs.readFileSync(idx, 'utf8')))) figPage[num] = v.page;
+    if (!fs.existsSync(idx)) continue;
+    for (const [num, v] of Object.entries(JSON.parse(fs.readFileSync(idx, 'utf8')))) {
+      const slug = num.replace('.', '-'), img = path.join(figRoot, ch, `fig-${slug}.jpg`);
+      if (!fs.existsSync(img)) continue;
+      figs[num] = { page: v.page, w: v.w, h: v.h };
+      figBytes += await encryptAsset(fs.readFileSync(img), `fig/${slug}.enc`);
+      keep.add(`${slug}.enc`);
+    }
   }
 }
+const figOut = path.join(outDir, 'fig');
+if (fs.existsSync(figOut)) for (const f of fs.readdirSync(figOut)) if (!keep.has(f)) fs.rmSync(path.join(figOut, f));
 
 const fiches = [];
-let dropped = 0;
+const missing = [];
 const contentRoot = path.join(src, 'content');
 for (const bloc of fs.readdirSync(contentRoot)) {
   const dir = path.join(contentRoot, bloc);
   for (const f of fs.readdirSync(dir).filter(f => f.endsWith('.json')).sort()) {
     const d = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'));
-    d.figures = (d.figures || []).map(g => ({ num: g.num, legende: g.legende, page: figPage[g.num] || null }));
-    // Les questions qui exigent de voir une image du livre ne sont pas publiées :
-    // l'application n'embarque pas les figures.
-    const before = d.quiz.length;
-    d.quiz = d.quiz.filter(q => !q.figure);
-    dropped += before - d.quiz.length;
+    d.figures = (d.figures || []).map(g => ({ num: g.num, legende: g.legende, ...(figs[g.num] || {}) }));
+    for (const g of d.figures) if (!figs[g.num]) missing.push(`${d.id} fig. ${g.num}`);
+    // Une question sur image dont la figure manque ne peut pas être posée.
+    d.quiz = d.quiz.filter(q => { if (q.figure && !figs[q.figure]) { missing.push(`${d.id} question fig. ${q.figure}`); return false; } return true; })
+      .map(q => (q.figure ? { ...q, figW: figs[q.figure].w, figH: figs[q.figure].h } : q));
     fiches.push(d);
   }
 }
 fiches.sort((a, b) => a.bloc.localeCompare(b.bloc) || a.ordre - b.ordre);
 
+// Texte des pages du livre, par bloc, pour l'assistant.
+let txtBytes = 0;
+for (const b of BLOCS.filter(b => b.chapitre)) {
+  const dir = path.join(src, `ch${b.chapitre}`);
+  if (!fs.existsSync(dir)) continue;
+  const pages = {};
+  for (const f of fs.readdirSync(dir)) { const m = f.match(/^p(\d+)\.txt$/); if (m) pages[m[1]] = fs.readFileSync(path.join(dir, f), 'utf8').replace(/\f/g, '').replace(/\n{3,}/g, '\n\n').trim(); }
+  txtBytes += await encryptAsset(new TextEncoder().encode(JSON.stringify({ pages })), `txt/${b.id}.enc`);
+  b.texte = true;
+}
+
 const version = new Date().toISOString().slice(0, 16);
-const size = await encrypt({ version, blocs: BLOCS, fiches }, 'content.enc');
+const size = await encryptMain({ version, blocs: BLOCS, fiches });
 fs.writeFileSync(path.join(outDir, 'version.json'), JSON.stringify({ version, fiches: fiches.length }));
-console.log(`${fiches.length} fiches · content.enc ${(size / 1024).toFixed(0)} Ko · version ${version}`);
-if (dropped) console.log(`${dropped} question(s) sur image écartée(s)`);
+const nq = fiches.reduce((n, f) => n + f.quiz.filter(q => q.figure).length, 0);
+console.log(`${fiches.length} fiches · content.enc ${(size / 1024).toFixed(0)} Ko · ${keep.size} figures ${(figBytes / 1048576).toFixed(1)} Mo · texte ${(txtBytes / 1024).toFixed(0)} Ko · ${nq} questions sur image · version ${version}`);
+if (missing.length) console.log('Figures introuvables :', missing.join(', '));
 const thin = fiches.filter(f => f.quiz.length < 5).map(f => `${f.id} (${f.quiz.length})`);
 if (thin.length) console.log('Fiches avec moins de 5 questions :', thin.join(', '));

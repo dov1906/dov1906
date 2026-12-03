@@ -259,3 +259,19 @@ tr:last-child td { border-bottom: 0; }
 .confetti { position: fixed; inset: 0; pointer-events: none; z-index: 70; overflow: hidden; }
 .confetti i { position: absolute; top: -12px; width: 9px; height: 14px; border-radius: 3px; animation: fall 1.6s ease-in forwards; }
 @keyframes fall { to { transform: translateY(105vh) rotate(540deg); opacity: .9; } }
+
+/* ---------- figures ---------- */
+.fig { margin: 0; display: flex; flex-direction: column; gap: 8px; }
+.fig figcaption { font-size: 15px; line-height: 1.45; }
+.figimg { display: block; width: 100%; padding: 0; border: 2px solid var(--line); border-radius: 14px; overflow: hidden; background: var(--surface-2); cursor: zoom-in; position: relative; }
+.figimg img { display: block; width: 100%; height: 100%; object-fit: contain; background: #fff; opacity: 0; transition: opacity .2s; }
+.figimg img[src] { opacity: 1; }
+.figimg.q { max-height: 46vh; width: auto; max-width: 100%; margin: 0 auto; }
+.figimg.ko::after { content: "Image indisponible hors connexion"; position: absolute; inset: 0; display: grid; place-items: center; font-size: 14px; color: var(--muted); padding: 12px; text-align: center; }
+.zoom { position: fixed; inset: 0; z-index: 60; background: rgba(8, 10, 16, .94); display: flex; }
+.zoom-scroll { flex: 1; overflow: auto; display: flex; padding: 12px; -webkit-overflow-scrolling: touch; }
+.zoom-scroll img { margin: auto; max-width: 100%; max-height: 100%; background: #fff; border-radius: 8px; cursor: zoom-in; }
+.zoom.big .zoom-scroll img { max-width: none; max-height: none; width: 240%; cursor: zoom-out; }
+.zoom-x { position: absolute; top: calc(12px + env(safe-area-inset-top)); right: 12px; }
+.zoom-hint { position: absolute; bottom: calc(14px + env(safe-area-inset-bottom)); left: 0; right: 0; text-align: center; color: #c9cede; font-size: 13px; pointer-events: none; }
+.zoom.big .zoom-hint { display: none; }
