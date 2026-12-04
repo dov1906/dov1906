@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-03T15:51:26.286017+00:00",
+ "generated": "2026-12-04T21:28:20.196370+00:00",
  "sources": {
   "goozali": {
-   "count": 228,
+   "count": 246,
    "error": null
   },
   "greenhouse:fireblocks": {
@@ -98,7 +98,7 @@
    "error": null
   },
   "greenhouse:elastic": {
-   "count": 3,
+   "count": 4,
    "error": null
   },
   "greenhouse:gitlab": {
@@ -166,7 +166,7 @@
    "error": null
   },
   "lever:mobileye": {
-   "count": 150,
+   "count": 149,
    "error": null
   },
   "ashby:lemonade": {
@@ -186,7 +186,7 @@
    "error": null
   },
   "ashby:monday.com": {
-   "count": 49,
+   "count": 50,
    "error": null
   },
   "ashby:Irregular": {
@@ -214,11 +214,11 @@
    "error": null
   },
   "pcsx:NVIDIA": {
-   "count": 389,
+   "count": 390,
    "error": null
   },
   "pcsx:Microsoft": {
-   "count": 18,
+   "count": 22,
    "error": null
   },
   "pcsx:Qualcomm": {
