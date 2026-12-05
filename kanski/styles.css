@@ -262,16 +262,37 @@ tr:last-child td { border-bottom: 0; }
 
 /* ---------- figures ---------- */
 .fig { margin: 0; display: flex; flex-direction: column; gap: 8px; }
-.fig figcaption { font-size: 15px; line-height: 1.45; }
+.fig figcaption, .figleg { font-size: 15px; line-height: 1.45; }
+.figleg { margin-top: 8px; opacity: .92; }
 .figimg { display: block; width: 100%; padding: 0; border: 2px solid var(--line); border-radius: 14px; overflow: hidden; background: var(--surface-2); cursor: zoom-in; position: relative; }
 .figimg img { display: block; width: 100%; height: 100%; object-fit: contain; background: #fff; opacity: 0; transition: opacity .2s; }
 .figimg img[src] { opacity: 1; }
 .figimg.q { max-height: 46vh; width: auto; max-width: 100%; margin: 0 auto; }
-.figimg.ko::after { content: "Image indisponible hors connexion"; position: absolute; inset: 0; display: grid; place-items: center; font-size: 14px; color: var(--muted); padding: 12px; text-align: center; }
-.zoom { position: fixed; inset: 0; z-index: 60; background: rgba(8, 10, 16, .94); display: flex; }
-.zoom-scroll { flex: 1; overflow: auto; display: flex; padding: 12px; -webkit-overflow-scrolling: touch; }
+.figimg.ko { aspect-ratio: auto !important; min-height: 84px; cursor: pointer; border-style: dashed; }
+.figimg.ko img { display: none; }
+.figimg.ko::after { content: attr(data-msg); display: grid; place-items: center; min-height: 84px; font: inherit; font-size: 14px; font-weight: 700; color: var(--muted); padding: 14px 16px; text-align: center; }
+.figimg.ko[data-go]::after { color: var(--primary); }
+.zoom { position: fixed; inset: 0; z-index: 60; background: rgba(8, 10, 16, .96); display: flex; flex-direction: column; }
+.zoom-scroll { flex: 1; min-height: 0; overflow: auto; display: flex; padding: 12px; -webkit-overflow-scrolling: touch; }
 .zoom-scroll img { margin: auto; max-width: 100%; max-height: 100%; background: #fff; border-radius: 8px; cursor: zoom-in; }
 .zoom.big .zoom-scroll img { max-width: none; max-height: none; width: 240%; cursor: zoom-out; }
 .zoom-x { position: absolute; top: calc(12px + env(safe-area-inset-top)); right: 12px; }
-.zoom-hint { position: absolute; bottom: calc(14px + env(safe-area-inset-bottom)); left: 0; right: 0; text-align: center; color: #c9cede; font-size: 13px; pointer-events: none; }
-.zoom.big .zoom-hint { display: none; }
+.zoom-cap { flex: none; max-height: 34vh; overflow: auto; padding: 12px 18px calc(14px + env(safe-area-inset-bottom)); color: #eef0f8; font-size: 15px; line-height: 1.45; border-top: 1px solid rgba(255, 255, 255, .12); }
+.zoom-cap .muted { color: #aab1c8; }
+.zoom.big .zoom-cap { display: none; }
+
+/* ---------- blocs, fiches déjà traitées ---------- */
+.blocpicks { display: flex; gap: 8px; overflow-x: auto; margin: 0 -16px; padding: 2px 16px 6px; scrollbar-width: none; }
+.blocpicks::-webkit-scrollbar { display: none; }
+.blocpick { flex: none; display: flex; align-items: center; gap: 8px; padding: 9px 14px; border-radius: 999px; border: 2px solid var(--line); background: var(--surface); color: var(--text); font: inherit; font-size: 15px; cursor: pointer; }
+.blocpick .num { font-size: 12px; color: var(--muted); font-weight: 700; }
+.blocpick.on { border-color: var(--primary); background: var(--primary-soft); color: var(--primary); }
+.blocpick.on .num { color: var(--primary); }
+.rowbtn { display: flex; flex-direction: column; gap: 8px; width: 100%; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+.tile { flex: none; width: 44px; height: 44px; border-radius: 14px; display: grid; place-items: center; background: var(--primary-soft); color: var(--primary); }
+.tile svg, .mark svg { width: 22px; height: 22px; }
+.mark { flex: none; width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center; }
+.mark.ok { background: var(--ok-soft); color: var(--ok); }
+.mark.warn { background: var(--warn-soft); color: var(--warn); }
+.card.done-row { display: flex; flex-direction: row; align-items: center; gap: 12px; text-align: left; }
+.card.row { display: flex; flex-direction: row; align-items: center; gap: 12px; }

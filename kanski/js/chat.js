@@ -1,8 +1,10 @@
-// Assistant sur une fiche : il reçoit la fiche, le texte des pages du livre et les figures.
+// Assistant sur une fiche : il reçoit la fiche et, si le lecteur a ajouté son PDF, le texte
+// des pages concernées et les figures, lus sur l'appareil.
 // La clé d'API reste sur l'appareil (stockage local) :
 // elle n'est ni dans le dépôt ni dans le contenu publié.
 import Anthropic from '../vendor/anthropic.js';
-import { LS, textePages, figB64 } from './core.js';
+import { LS } from './core.js';
+import { textePage, figB64 } from './livre.js';
 
 const MODEL = 'claude-opus-5-5';
 
@@ -33,11 +35,11 @@ function pagesDe(f) {
   for (const m of String(f.pages || '').matchAll(/(\d+)(?:\s*[-–]\s*(\d+))?/g)) { const a = +m[1], b = m[2] ? +m[2] : a; for (let p = a; p <= b && p < a + 15; p++) out.push(p); }
   return out;
 }
+// Texte des pages de la fiche, lu dans le PDF du lecteur. Vide si le PDF n'est pas sur l'appareil.
 async function livreEnTexte(f) {
-  try {
-    const pages = await textePages(f.bloc);
-    return pagesDe(f).filter(p => pages[p]).map(p => `--- Kanski, page ${p} ---\n${pages[p]}`).join('\n\n');
-  } catch { return ''; }   // hors connexion : l'assistant travaille sur la fiche seule
+  const out = [];
+  for (const p of pagesDe(f)) { try { const t = await textePage(p); if (t) out.push(`--- Kanski, page ${p} ---\n${t}`); } catch { /* page illisible : on continue */ } }
+  return out.join('\n\n');
 }
 // Figures de la fiche, jointes au premier message pour que l'assistant puisse les commenter.
 async function figuresJointes(f) {
@@ -55,11 +57,11 @@ async function figuresJointes(f) {
 function systeme(f, livre) {
   return `Tu es l'assistant de révision d'un interne d'ophtalmologie (3e semestre) qui travaille le Kanski, Ophtalmologie clinique. Il est en train de réviser la fiche ci-dessous et te pose des questions dessus.
 
-Tu disposes de sa fiche de synthèse${livre ? ', puis du texte des pages correspondantes du livre (extraction brute du PDF : les colonnes, tableaux et légendes peuvent être dans le désordre)' : ''}. Les figures de la fiche sont jointes à son premier message.
+Tu disposes de sa fiche de synthèse${livre ? ', puis du texte des pages correspondantes du livre (extraction brute du PDF : les colonnes, tableaux et légendes peuvent être dans le désordre)' : ''}. Quand il a ajouté son PDF, les figures de la fiche sont jointes à son premier message.
 
 Comment répondre :
 - En français, direct et concis : quelques phrases ou une courte liste, pas de long exposé. Il lit sur son téléphone.
-- Le livre fait foi : appuie-toi sur le texte du Kanski et sur la fiche. Quand tu complètes avec tes connaissances générales, dis-le en une formule courte (« hors Kanski : … ») pour qu'il sache quoi vérifier.
+- Le livre fait foi : appuie-toi sur le texte du Kanski quand tu l'as, et sur la fiche. Quand tu complètes avec tes connaissances générales, dis-le en une formule courte (« hors Kanski : … ») pour qu'il sache quoi vérifier.
 - Si la fiche et le livre se contredisent, signale-le : c'est peut-être une erreur de la fiche.
 - Renvoie à la page ou à la figure du Kanski quand c'est utile, et décris ce qu'on voit sur une figure s'il te le demande.
 - S'il te demande de l'interroger, pose une question à la fois, attends sa réponse, puis corrige-la brièvement avant la suivante.
