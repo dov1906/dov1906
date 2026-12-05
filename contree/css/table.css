@@ -519,3 +519,23 @@ canvas.confetti { position: fixed; inset: 0; z-index: 600; pointer-events: none;
 .stage.compact .plate { padding: 2px 8px 2px 2px; }
 .stage.compact .plate .avatar { width: 28px; height: 28px; font-size: .8rem; }
 .stage.compact .watermark { display: none; }
+
+.net-banner {
+  position: absolute;
+  z-index: 60;
+  left: 50%;
+  top: 8px;
+  transform: translate(-50%, -140%);
+  padding: 8px 16px;
+  border-radius: 12px;
+  background: rgba(200, 40, 50, .92);
+  color: #fff;
+  font-weight: 700;
+  font-size: .9rem;
+  box-shadow: var(--shadow);
+  transition: transform .35s ease;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.net-banner.show { transform: translate(-50%, 0); }

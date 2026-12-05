@@ -585,7 +585,7 @@ function lobbyScreen(room) {
     qrBox.innerHTML = qr.createSvgTag({ cellSize: 4, margin: 0, scalable: true });
   }).catch(() => {});
 
-  const seatPos = (rel) => [[50, 88], [8, 50], [50, 12], [92, 50]][rel];
+  const seatPos = (rel) => [[50, 86], [17, 50], [50, 14], [83, 50]][rel];
   const render = (lobby) => {
     if (!lobby) return;
     const mySeatIdx = lobby.seats.findIndex((s) => s.playerId === me.id);

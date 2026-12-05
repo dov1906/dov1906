@@ -424,6 +424,14 @@ export class GameScreen {
 
   onStatus(s) {
     this.status = s;
+    if (this.opts.mode === 'online') {
+      if (!this.banner) { this.banner = h('div.net-banner'); this.stage.append(this.banner); }
+      const bad = s.state !== 'online';
+      this.banner.textContent = s.detail || (s.state === 'offline' ? 'Hors ligne' : 'Connexion à la table…');
+      clearTimeout(this.bannerT);
+      if (bad) this.bannerT = setTimeout(() => this.banner.classList.add('show'), 1500);
+      else this.banner.classList.remove('show');
+    }
     this.netDot.className = 'net-dot ' + (s.state === 'online' ? (s.direct ? '' : 'relay') : s.state);
     this.netDot.title = s.state === 'online' ? (s.direct ? 'Connexion directe' : 'Connecté via relais') : s.state === 'offline' ? 'Hors ligne' : 'Reconnexion…';
   }
