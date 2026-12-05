@@ -1,5 +1,5 @@
 // Restaure les fiches en clair à partir du fichier chiffré, pour les modifier.
-// Les images et le texte des pages se régénèrent depuis le PDF (tools/figs.py, pdftotext).
+// L'emplacement des figures se régénère depuis le PDF (tools/figindex.py).
 // Usage : node tools/unpack.mjs <CODE-SECRET> <dossier-de-sortie>
 import fs from 'node:fs'; import path from 'node:path';
 import { webcrypto as crypto } from 'node:crypto'; import { fileURLToPath } from 'node:url';
