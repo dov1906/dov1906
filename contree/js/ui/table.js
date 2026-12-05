@@ -63,6 +63,7 @@ export class GameScreen {
     this.destroyed = true;
     this.unsubs.forEach((u) => u());
     this.resizeObs.disconnect();
+    window.removeEventListener('keydown', this.onKey);
     clearInterval(this.timerInt);
     closeModal();
     this.el.remove();
@@ -105,6 +106,8 @@ export class GameScreen {
       this.msg,
       this.lastBtn, this.hintBtn, this.reactBtn);
     this.stage.addEventListener('pointerdown', (e) => this.onPointerDown(e));
+    this.onKey = (e) => this.handleKey(e);
+    window.addEventListener('keydown', this.onKey);
 
     this.bidPanel = new BidPanel((action) => this.sendAction(action));
     this.stage.append(this.bidPanel.el);
@@ -252,7 +255,7 @@ export class GameScreen {
     switch (rel) {
       case 0: return { x: g.cx + g.cw * 0.9, y: g.handTop - g.ch * 0.55 };
       case 1: return { x: g.sH * 1.25 + g.cw * 0.2, y: g.cy - g.ch * 0.4 };
-      case 2: return { x: g.cx - g.cw * 0.9, y: g.topPlateY + g.ch * 0.6 };
+      case 2: return { x: g.cx - g.cw * 1.25, y: g.topPlateY + g.ch * 0.8 };
       default: return { x: g.W - g.sH * 1.25 - g.cw * 0.2, y: g.cy - g.ch * 0.4 };
     }
   }
@@ -299,8 +302,8 @@ export class GameScreen {
     c = { key, el, inner, front, back, up: false, card: null };
     this.cards.set(key, c);
     if (card !== null) this.setFace(c, card);
-    if (pos) this.place(c, pos, true);
     this.cardsLayer.append(el);
+    if (pos) this.place(c, pos, true);
     return c;
   }
 
@@ -358,7 +361,7 @@ export class GameScreen {
   /* ================================================================ */
 
   emptyVm(handNo) {
-    return { handNo, mine: [], others: { 0: 0, 1: 0, 2: 0, 3: 0 }, trick: [], collecting: [], trump: -1 };
+    return { handNo, mine: [], others: { 0: 0, 1: 0, 2: 0, 3: 0 }, trick: [], collecting: [], keep: new Set(), trump: -1 };
   }
 
   /** Place toutes les cartes selon le modèle visuel. */
@@ -409,6 +412,7 @@ export class GameScreen {
     });
     // Ramassage en cours
     for (const k of vm.collecting) used.add(k);
+    for (const k of vm.keep) used.add(k);
     for (const key of [...this.cards.keys()]) if (!used.has(key)) this.removeCard(key);
   }
 
@@ -581,6 +585,7 @@ export class GameScreen {
     const pile = [];
     for (let i = 0; i < 32; i++) {
       const c = this.cardEl('deck' + i, null, { x: deck.x - i * 0.25, y: deck.y - i * 0.35, r: 4, s: 0.9, z: 400 + i });
+      this.vm.keep.add(c.key);
       pile.push(c);
     }
     sfx.shuffle();
@@ -595,6 +600,7 @@ export class GameScreen {
         if (seat === me && !spectator) {
           for (const c of packet) {
             const card = myCards[dealtMine.length];
+            this.vm.keep.delete(c.key);
             this.rekey(c.key, 'c' + card);
             this.setFace(c, card);
             dealtMine.push(card);
@@ -602,6 +608,7 @@ export class GameScreen {
           this.vm.mine = [...dealtMine];
         } else {
           for (const c of packet) {
+            this.vm.keep.delete(c.key);
             this.rekey(c.key, `b${seat}_${this.vm.others[seat]}`);
             this.vm.others[seat] += 1;
           }
@@ -971,6 +978,28 @@ export class GameScreen {
     };
     window.addEventListener('pointermove', onMove);
     window.addEventListener('pointerup', onUp, { once: false });
+  }
+
+  /** Clavier : flèches pour choisir une carte jouable, Entrée pour la jouer. */
+  handleKey(e) {
+    if (document.querySelector('.modal-back') || e.target.closest?.('input, textarea')) return;
+    const legal = this.playableSet();
+    if (!legal) return;
+    const cards = this.vm.mine.filter((c) => legal.has(c));
+    if (!cards.length) return;
+    let i = cards.indexOf(this.selected);
+    if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+      i = i < 0 ? 0 : (i + (e.key === 'ArrowRight' ? 1 : cards.length - 1)) % cards.length;
+      this.selected = cards[i];
+      this.layout();
+      e.preventDefault();
+    } else if ((e.key === 'Enter' || e.key === ' ') && this.selected !== null && legal.has(this.selected)) {
+      e.preventDefault();
+      this.playCard(this.selected);
+    } else if (/^[1-8]$/.test(e.key)) {
+      const card = this.vm.mine[Number(e.key) - 1];
+      if (card !== undefined && legal.has(card)) this.playCard(card);
+    }
   }
 
   whyIllegal(card) {
