@@ -98,6 +98,7 @@ export class TableHost {
       ? this.players.map((p, s) => (p.kind === 'human' && p.connected && !this.ready.has(s) ? s : -1)).filter((s) => s >= 0)
       : [];
     v.turnDeadline = this.turnDeadline || null;
+    v.turnTotal = this.options.turnTimeMs || 0;
     return v;
   }
 
