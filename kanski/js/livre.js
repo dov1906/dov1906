@@ -33,7 +33,7 @@ async function ouvrir(blob) {
   const m = await lib();
   const tr = new m.PDFDataRangeTransport(blob.size, null);
   tr.requestDataRange = (begin, end) => { blob.slice(begin, end).arrayBuffer().then(b => tr.onDataRange(begin, new Uint8Array(b))); };
-  return m.getDocument({ range: tr, length: blob.size, disableAutoFetch: true, disableStream: true, rangeChunkSize: 262144, wasmUrl: new URL('../vendor/pdfjs/wasm/', import.meta.url).href }).promise;
+  return m.getDocument({ range: tr, length: blob.size, disableAutoFetch: true, disableStream: true, rangeChunkSize: 262144, wasmUrl: new URL('../vendor/pdfjs/wasm/', import.meta.url).href, standardFontDataUrl: new URL('../vendor/pdfjs/standard_fonts/', import.meta.url).href }).promise;
 }
 
 // ---------- fichiers du lecteur ----------
