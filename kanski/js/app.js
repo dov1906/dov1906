@@ -350,7 +350,7 @@ async function viewSettings() {
   const errs = LS.get('erreurs', []), theme = LS.get('theme', 'auto');
   render(`<div class="stack"><div class="topbar"><button class="iconbtn" data-back aria-label="Retour">${ICON.back}</button><h1 class="grow">Réglages</h1></div>
     <div class="card stack"><h3>Assistant</h3><p class="small muted">Colle ta clé d'API Claude. Elle reste sur cet appareil et n'est envoyée qu'au service d'Anthropic.</p><p class="small muted">Pour en créer une : platform.claude.com, « Se connecter à la Claude API », choix « Ailleurs » (clé API). Elle commence par sk-ant-.</p><input class="field plain" id="key" type="password" placeholder="sk-ant-…" value="${esc(apiKey.get())}" autocomplete="off"><button class="btn slim" id="savekey">Enregistrer la clé</button></div>
-    <div class="card stack"><h3>Mon Kanski (PDF)</h3><p class="small muted">Les images des fiches sont lues dans ton PDF du livre, sur cet appareil. Ajoute le ou les fichiers une fois ; ils restent dans ce navigateur et ne sont envoyés nulle part. L'assistant, lui, reçoit les pages de la fiche quand tu lui poses une question.</p><div id="livre" class="stack" style="gap:6px"></div><div class="row"><button class="btn slim grow" id="addpdf">Ajouter mes PDF</button><button class="btn slim ghost" id="rmpdf" hidden>Retirer</button></div><input type="file" id="pdf" accept="application/pdf,.pdf" multiple hidden></div>
+    <div class="card stack"><h3>Mon Kanski (PDF)</h3><p class="small muted">Ajoute ton PDF du Kanski une seule fois : les images des fiches y sont lues, sur cet appareil. Le fichier reste dans l'appli et n'est envoyé nulle part ; l'assistant reçoit seulement les pages de la fiche quand tu lui poses une question. Le livre découpé en trois parties marche aussi.</p><div id="livre" class="stack" style="gap:6px"></div><div class="row"><button class="btn slim grow" id="addpdf">Ajouter mon PDF</button><button class="btn slim ghost" id="rmpdf" hidden>Retirer</button></div><input type="file" id="pdf" accept="application/pdf,.pdf" multiple hidden></div>
     <div class="card stack"><h3>Apparence</h3><div class="seg">${[['auto', 'Automatique'], ['light', 'Clair'], ['dark', 'Sombre']].map(([v, l]) => `<button class="${theme === v ? 'on' : ''}" data-theme-set="${v}">${l}</button>`).join('')}</div></div>
     <div class="card stack"><h3>Sauvegarde de la progression</h3><p class="small muted">La progression est enregistrée sur cet appareil. Exporte-la pour la mettre à l'abri ou la transférer sur un autre appareil.</p><div class="row"><button class="btn slim ghost grow" id="exp">Exporter</button><button class="btn slim ghost grow" id="imp">Importer</button></div><input type="file" id="file" accept="application/json,.json" hidden></div>
     ${errs.length ? `<div class="card stack"><h3>Erreurs signalées (${errs.length})</h3>${errs.map(e => `<p class="small"><b>${esc(data.byId.get(e.fiche)?.titre || e.fiche)}</b><br>${esc(e.note)}</p>`).join('')}<button class="btn slim ghost" id="copyerr">Copier la liste</button></div>` : ''}
@@ -359,9 +359,11 @@ async function viewSettings() {
   </div>`, null);
   const livre = async () => {
     const st = await etatLivre(), box = document.getElementById('livre'); if (!box) return;
-    box.innerHTML = st.map(p => `<div class="spread small"><span>Pages ${p.de} à ${p.a}</span><span class="chip ${p.ok ? 'ok' : ''}">${p.ok ? 'Ajouté' : 'Manquant'}</span></div>`).join('');
-    document.getElementById('rmpdf').hidden = !st.some(p => p.ok);
-    document.getElementById('addpdf').textContent = st.every(p => p.ok) ? 'Remplacer mes PDF' : st.some(p => p.ok) ? 'Ajouter les PDF manquants' : 'Ajouter mes PDF';
+    const tout = st.every(p => p.ok), rien = !st.some(p => p.ok);
+    box.innerHTML = tout || rien ? `<div class="spread small"><span>Kanski, pages 1 à 926</span><span class="chip ${tout ? 'ok' : ''}">${tout ? 'Ajouté' : 'Pas encore ajouté'}</span></div>`
+      : st.map(p => `<div class="spread small"><span>Pages ${p.de} à ${p.a}</span><span class="chip ${p.ok ? 'ok' : ''}">${p.ok ? 'Ajouté' : 'Manquant'}</span></div>`).join('');
+    document.getElementById('rmpdf').hidden = rien;
+    document.getElementById('addpdf').textContent = tout ? 'Remplacer mon PDF' : rien ? 'Ajouter mon PDF' : 'Ajouter les parties manquantes';
   };
   livre();
   const pdf = document.getElementById('pdf'), addpdf = document.getElementById('addpdf');
@@ -372,7 +374,7 @@ async function viewSettings() {
     try {
       const res = await ajouter([...pdf.files]);
       const ko = res.filter(r => !r.ok);
-      toast(ko.length ? `Non reconnu : ${ko.map(r => r.nom).join(', ')}. Il faut le PDF du Kanski (édition française, 942 pages en un ou trois fichiers).` : `${res.length > 1 ? 'Fichiers ajoutés' : 'Fichier ajouté'} : les images s'afficheront dans les fiches.`);
+      toast(ko.length ? `Non reconnu : ${ko.map(r => r.nom).join(', ')}. Il faut le PDF du Kanski, édition française (942 pages).` : `${res.length > 1 ? 'Fichiers ajoutés' : 'PDF ajouté'} : les images s'affichent dans les fiches.`);
     } catch { toast("Lecture impossible sur cet appareil."); }
     addpdf.disabled = false; pdf.value = ''; livre();
   };
