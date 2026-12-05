@@ -10,8 +10,6 @@ export { LS };
 
 export const normCode = s => String(s || '').toUpperCase().replace(/[^A-Z0-9]/g, '');
 
-let KEY = null;   // clé de la session : sert au contenu puis aux images et au texte, chargés à la demande
-
 async function decrypt(buf, code) {
   const u8 = new Uint8Array(buf);
   if (new TextDecoder().decode(u8.slice(0, 4)) !== 'KSK1') throw new Error('format');
@@ -19,7 +17,6 @@ async function decrypt(buf, code) {
   const base = await crypto.subtle.importKey('raw', new TextEncoder().encode(code), 'PBKDF2', false, ['deriveKey']);
   const key = await crypto.subtle.deriveKey({ name: 'PBKDF2', salt, iterations: ITER, hash: 'SHA-256' }, base, { name: 'AES-GCM', length: 256 }, false, ['decrypt']);
   const plain = await crypto.subtle.decrypt({ name: 'AES-GCM', iv }, key, ct);
-  KEY = key;
   return JSON.parse(new TextDecoder().decode(plain));
 }
 
@@ -33,29 +30,6 @@ export async function unlock(code) {
   } catch { throw new Error('reseau'); }
   try { return await decrypt(buf, normCode(code)); } catch { throw new Error('code'); }
 }
-
-// Fichier annexe chiffré (KSK2 | iv | chiffré) : image ou texte du livre.
-async function asset(rel) {
-  if (!KEY) throw new Error('verrouille');
-  const r = await fetch('data/' + rel);
-  if (!r.ok) throw new Error('reseau');
-  const u8 = new Uint8Array(await r.arrayBuffer());
-  if (new TextDecoder().decode(u8.slice(0, 4)) !== 'KSK2') throw new Error('format');
-  return crypto.subtle.decrypt({ name: 'AES-GCM', iv: u8.slice(4, 16) }, KEY, u8.slice(16));
-}
-const memo = new Map();
-const once = (k, fn) => { if (!memo.has(k)) memo.set(k, fn().catch(e => { memo.delete(k); throw e; })); return memo.get(k); };
-const figBytes = num => once('f' + num, () => asset(`fig/${num.replace('.', '-')}.enc`));
-// Adresse locale de l'image d'une figure (« 11.32 »).
-export const figURL = num => once('u' + num, async () => URL.createObjectURL(new Blob([await figBytes(num)], { type: 'image/jpeg' })));
-// La même image en base64, pour l'envoyer à l'assistant.
-export async function figB64(num) {
-  const u8 = new Uint8Array(await figBytes(num)); let s = '';
-  for (let i = 0; i < u8.length; i += 0x8000) s += String.fromCharCode.apply(null, u8.subarray(i, i + 0x8000));
-  return btoa(s);
-}
-// Texte des pages du livre pour un bloc : { "374": "…", … }
-export const textePages = bloc => once('t' + bloc, async () => JSON.parse(new TextDecoder().decode(await asset(`txt/${bloc}.enc`))).pages);
 
 // ---------- Progression ----------
 // state.fiches[id] = { vu: ts, valide: ts|null, score: 0..1, essais: n, stage: bool }
@@ -72,24 +46,27 @@ export const store = {
   marquerVue(id, stage = false) {
     const f = this.state.fiches[id] || (this.state.fiches[id] = { vu: Date.now(), valide: null, score: 0, essais: 0 });
     if (stage) f.stage = true;
+    f.dernier = Date.now();
     this.save();
   },
   // Fin de quiz : valide la fiche si le score atteint le seuil, programme cartes et questions ratées.
+  // resultats suit l'ordre de fiche.quiz ; null = question non posée (image indisponible sur l'appareil).
   finQuiz(fiche, resultats) {
     const f = this.state.fiches[fiche.id] || (this.state.fiches[fiche.id] = { vu: Date.now(), valide: null, score: 0, essais: 0 });
-    const bons = resultats.filter(Boolean).length;
-    const score = resultats.length ? bons / resultats.length : 0;
-    f.essais++; f.score = Math.max(f.score, score);
+    const faits = resultats.filter(r => r != null);
+    const bons = faits.filter(Boolean).length;
+    const score = faits.length ? bons / faits.length : 0;
+    f.essais++; f.score = Math.max(f.score, score); f.dernier = Date.now();
     const premiere = !f.valide && score >= 0.6;
     if (premiere) f.valide = Date.now();
     const t = today();
     if (f.valide) fiche.cartes.forEach((_, i) => { const k = `${fiche.id}#c${i}`; if (!this.state.srs[k]) this.state.srs[k] = { due: t + 1, pas: 0, ok: 0, ko: 0 }; });
-    resultats.forEach((ok, i) => { const k = `${fiche.id}#q${i}`; if (!ok) this.state.srs[k] = { due: t + 1, pas: 0, ok: 0, ko: (this.state.srs[k]?.ko || 0) + 1 }; });
+    resultats.forEach((ok, i) => { const k = `${fiche.id}#q${i}`; if (ok === false) this.state.srs[k] = { due: t + 1, pas: 0, ok: 0, ko: (this.state.srs[k]?.ko || 0) + 1 }; });
     const gain = bons * 10 + (premiere ? 20 : 0);
     this.state.xp += gain;
     this.state.jours[t] = (this.state.jours[t] || 0) + 1;
     this.save();
-    return { score, bons, premiere, gain, valide: !!f.valide };
+    return { score, bons, total: faits.length, premiere, gain, valide: !!f.valide };
   },
   // Note d'une révision : 0 = à revoir, 1 = hésitant, 2 = su.
   noter(cle, note) {
@@ -100,6 +77,11 @@ export const store = {
     if (cle.includes('#q') && note === 2 && s.pas >= 2) delete this.state.srs[cle]; // question ratée maîtrisée : elle sort de la file
     this.state.xp += note === 2 ? 4 : 2;
     this.save();
+  },
+  // Prochaine échéance de révision d'une fiche, en jours à partir d'aujourd'hui (null si rien de programmé).
+  prochaineRevision(id) {
+    const d = Object.entries(this.state.srs).filter(([k]) => k.startsWith(id + '#')).map(([, v]) => v.due);
+    return d.length ? Math.min(...d) - today() : null;
   },
   dues() { const t = today(); return Object.entries(this.state.srs).filter(([, s]) => s.due <= t).sort((a, b) => a[1].due - b[1].due).map(([k]) => k); },
   finRevision() { const t = today(); this.state.jours[t] = (this.state.jours[t] || 0) + 1; this.save(); },
@@ -124,18 +106,29 @@ export const store = {
 };
 
 // ---------- Contenu ----------
-export const data = { blocs: [], fiches: [], byId: new Map(), version: '' };
+export const data = { blocs: [], fiches: [], byId: new Map(), figs: {}, legendes: new Map(), version: '' };
 export function loadContent(c) {
-  data.blocs = c.blocs; data.fiches = c.fiches; data.version = c.version;
+  data.blocs = c.blocs; data.fiches = c.fiches; data.version = c.version; data.figs = c.figs || {};
   data.byId = new Map(c.fiches.map(f => [f.id, f]));
+  data.legendes = new Map(c.fiches.flatMap(f => (f.figures || []).map(g => [g.num, g])));
 }
 export const fichesDuBloc = id => data.fiches.filter(f => f.bloc === id);
+// Blocs qui ont des fiches, dans l'ordre du livre.
+export const blocsOuverts = () => data.blocs.filter(b => data.fiches.some(f => f.bloc === b.id));
 export const etat = id => { const f = store.fiche(id); return f?.valide ? 'done' : f ? 'seen' : 'todo'; };
-export function prochaine(tour = 0) {
-  // Prochaine fiche non validée : d'abord le tour demandé (ou le tour 1), puis les suivants.
-  const ordre = tour ? [tour] : [1, 2, 3];
-  for (const t of ordre) { const f = data.fiches.find(x => x.tour === t && etat(x.id) !== 'done'); if (f) return f; }
+// Bloc en cours : le dernier ouvert dans le parcours, sinon le premier qui a des fiches.
+export const blocCourant = () => { const b = LS.get('bloc', ''); return data.fiches.some(f => f.bloc === b) ? b : (data.fiches.some(f => f.bloc === 'glaucome') ? 'glaucome' : data.fiches[0]?.bloc); };
+export function prochaine(tour = 0, bloc = blocCourant()) {
+  // Prochaine fiche non validée : d'abord dans le bloc en cours, tour par tour, puis dans les autres blocs.
+  const tours = tour ? [tour] : [1, 2, 3];
+  for (const liste of [data.fiches.filter(f => f.bloc === bloc), tour ? [] : data.fiches.filter(f => f.bloc !== bloc)]) {
+    for (const t of tours) { const f = liste.find(x => x.tour === t && etat(x.id) !== 'done'); if (f) return f; }
+  }
   return null;
+}
+// Fiches déjà ouvertes ou validées, la plus récente d'abord.
+export function traitees() {
+  return data.fiches.filter(f => store.fiche(f.id)).sort((a, b) => { const x = store.fiche(a.id), y = store.fiche(b.id); return (y.dernier || y.valide || y.vu) - (x.dernier || x.valide || x.vu); });
 }
 export function avancement(list = data.fiches) {
   const done = list.filter(f => etat(f.id) === 'done').length;
