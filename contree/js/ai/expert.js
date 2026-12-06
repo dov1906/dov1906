@@ -182,8 +182,8 @@ function biddingKnowledge(view) {
 export const DD_BIAS = 6;
  // optimisme du double mort pour le camp qui annonce
 
-/** Estimation Monte-Carlo des points de mon équipe avec l'atout `suit`. */
-export function mcEstimate(view, rng, suit, n = 10, budgetMs = 250) {
+/** Estimation Monte-Carlo des points d'une équipe (la mienne par défaut) avec l'atout `suit`. */
+export function mcEstimate(view, rng, suit, n = 10, budgetMs = 250, takerTeam = teamOf(view.seat)) {
   const t0 = now();
   const k = biddingKnowledge(view);
   const like = (hands) => {
@@ -193,17 +193,17 @@ export function mcEstimate(view, rng, suit, n = 10, budgetMs = 250) {
   };
   const worlds = sampleWorlds(k, rng, n, like, 3);
   const sv = solver();
-  const myTeam = teamOf(view.seat);
   const leader = (view.dealer + 1) & 3;
   let tot = 0, cnt = 0;
   for (const hands of worlds) {
-    sv.setup(suit, myTeam, 'points');
+    sv.setup(suit, takerTeam, 'points');
     const v = boundedSolve(sv, hands, leader, budgetMs);
     if (v !== null) { tot += v; cnt++; }
     if (now() - t0 > budgetMs) break;
   }
   if (cnt < 3) return null;
-  const bel = hasBeloteIn(view.hand, suit) ? RULES.beloteValue : 0;
+  const mine = takerTeam === teamOf(view.seat);
+  const bel = mine && hasBeloteIn(view.hand, suit) ? RULES.beloteValue : 0;
   return tot / cnt + bel - DD_BIAS;
 }
 

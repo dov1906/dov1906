@@ -21,9 +21,9 @@ export function decideSync(view, level = 'confirme', opts = {}) {
   let action = null;
   try {
     if (view.phase === 'bidding') {
-      const helpers = { margin: opts.margin };
+      const helpers = { margin: opts.margin, mcSuits: opts.mcSuits, mcWeight: opts.mcWeight, contreMc: opts.contreMc };
       if (level === 'expert') {
-        helpers.mcEstimate = (s) => mcEstimate(view, rng, s, opts.bidWorlds ?? 10);
+        helpers.mcEstimate = (s, taker) => mcEstimate(view, rng, s, opts.bidWorlds ?? 10, 250, taker);
         helpers.capotProb = (s) => capotProbability(view, rng, s, 10);
       } else if (level === 'confirme') {
         helpers.capotProb = (s) => capotProbability(view, rng, s, 6);

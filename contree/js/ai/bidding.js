@@ -126,11 +126,12 @@ export function decideBid(view, level, rng, opts = {}) {
   if (opts.mcEstimate) {
     // Affiner les couleurs prometteuses par simulation.
     const order = [0, 1, 2, 3].sort((a, c) => est[c] - est[a]);
-    for (const s of order.slice(0, 1)) {
+    const wMc = opts.mcWeight ?? 0.5;
+    for (const s of order.slice(0, opts.mcSuits ?? 1)) {
       const boundary = (cur ? cur.value + 10 : RULES.minBid) + margin;
       if (est[s] < boundary - 30 || est[s] > boundary + 45) continue;
       const mc = opts.mcEstimate(s);
-      if (mc !== null && mc !== undefined) est[s] = 0.5 * est[s] + 0.5 * mc;
+      if (mc !== null && mc !== undefined) est[s] = (1 - wMc) * est[s] + wMc * mc;
     }
   }
   if (level === 'debutant') {
@@ -181,6 +182,10 @@ export function decideBid(view, level, rng, opts = {}) {
       // Mon partenaire a annoncé : il a des cartes.
       if (pLast) theirs -= 6;
       // Leur partenaire a-t-il relancé ? Plus de force chez eux.
+      if (opts.contreMc && opts.mcEstimate) {
+        const mc = opts.mcEstimate(cur.suit, teamOf(cur.seat));
+        if (mc !== null && mc !== undefined) theirs = (1 - opts.contreMc) * theirs + opts.contreMc * mc;
+      }
       const pFail = normalCdf((v - theirs) / PARAMS.sd);
       const evNo = pFail * (162 + v) + (1 - pFail) * (162 - 2 * theirs - v);
       const evC = pFail * (162 + 2 * v) + (1 - pFail) * (-(theirs + 2 * v));

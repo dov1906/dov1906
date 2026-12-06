@@ -24,7 +24,9 @@ function playHand(seed, levels, budget, aiSeed) {
     const [bidLvl, playLvl = bidLvl] = lvlSpec.split('>');
     const lvl = state.phase === 'bidding' ? bidLvl : playLvl;
     const extra = {};
-    for (const m of mods) if (m.startsWith('m')) extra.margin = Number(m.slice(1));
+    // mods : mN marge, wN mondes simulés aux enchères, sN couleurs simulées, kX poids de la simulation
+    const MODS = { m: 'margin', w: 'bidWorlds', s: 'mcSuits', k: 'mcWeight', c: 'contreMc', b: 'budgetMs' };
+    for (const m of mods) if (MODS[m[0]]) extra[MODS[m[0]]] = Number(m.slice(1));
     const t0 = performance.now();
     const a = decideSync(view, lvl, { rng: rngs[seat], budgetMs: budget, throwErrors: true, ...extra });
     const dt = performance.now() - t0;
