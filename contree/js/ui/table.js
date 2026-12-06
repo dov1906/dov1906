@@ -802,9 +802,9 @@ export class GameScreen {
     const my = teamOf(this.mySeat());
     this.scoreUs.textContent = v.scores[my];
     this.scoreThem.textContent = v.scores[1 - my];
-    const deals = v.config.deals;
-    this.targetEl.innerHTML = deals
-      ? `<div>${Math.min(v.handNo, deals.length)}/${deals.length}</div><div>donne${deals.length > 1 ? 's' : ''}</div>`
+    const n = v.config.series;
+    this.targetEl.innerHTML = n
+      ? `<div>${Math.min(v.handNo, n)}/${n}</div><div>donne${n > 1 ? 's' : ''}</div>`
       : `<div>${v.config.target}</div><div>pts</div>`;
   }
 

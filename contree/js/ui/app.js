@@ -70,7 +70,9 @@ function route() {
   }
   if (hash.startsWith('#/jeu') && session?.game) return; // déjà en jeu
   if (hash.startsWith('#/defi/jeu') && session?.mode === 'defi' && session.game) return;
-  const keepDefi = session?.mode === 'defi' && /^#\/defi\/(resultat|revue|jeu)/.test(hash);
+  // Série jouée mais analyse pas finie : on garde l'Expert au travail même sur le menu des défis.
+  const keepDefi = session?.mode === 'defi' && (/^#\/defi\/(resultat|revue|jeu)/.test(hash)
+    || (hash === '#/defi' && session.run.played() >= session.run.r.n && !session.run.r.finished));
   if (session && !hash.startsWith('#/jeu') && !keepDefi) endSession();
   switch (hash.split('?')[0]) {
     case '#/defi': return show(defiMenuScreen);
@@ -308,9 +310,22 @@ function mount(x) {
 function defiMenuScreen() {
   return mount(defiMenu({
     header, go,
-    onStart: (key, n) => startDefi(newRun(key, n)),
-    onResume: () => { const r = savedRun(); if (r) resumeDefi(r); },
-    onAbandon: () => confirmBox('Abandonner le défi en cours ? Il ne sera pas compté.', 'Abandonner', () => { discardRun(); show(defiMenuScreen); }),
+    onStart: (key, n) => {
+      const cur = savedRun();
+      if (!cur) return startDefi(newRun(key, n));
+      const done = cur.hands.filter((x) => x.diff !== null).length;
+      confirmBox(done >= cur.n
+        ? 'Ta série précédente n\'a pas fini d\'être analysée : en lancer une nouvelle l\'abandonne. On y va ?'
+        : `Une série est en cours (${done}/${cur.n} donnes jouées). L'abandonner pour commencer celle-ci ?`,
+      'Commencer', () => startDefi(newRun(key, n)));
+    },
+    onResume: () => {
+      const r = savedRun();
+      if (!r) return session?.mode === 'defi' ? go('#/defi/resultat') : show(defiMenuScreen);
+      if (session?.mode === 'defi' && session.run.r.id === r.id) return go(session.run.played() >= r.n ? '#/defi/resultat' : '#/defi/jeu');
+      resumeDefi(r);
+    },
+    onAbandon: () => confirmBox('Abandonner le défi en cours ? Il ne sera pas compté.', 'Abandonner', () => { endSession(); discardRun(); show(defiMenuScreen); }),
   }));
 }
 

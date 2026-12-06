@@ -8,7 +8,8 @@ export function viewFor(state, seat) {
     seat,
     handNo: state.handNo,
     dealer: state.dealer,
-    config: { ...state.config },
+    // Les graines des donnes du défi restent chez l'hôte : avec elles, on pourrait recalculer toutes les mains.
+    config: { ...state.config, deals: null, series: state.config.deals?.length || 0 },
     hand: seat >= 0 ? [...state.hands[seat]] : [],
     counts: state.hands.map((h) => h.length),
     bidding: state.bidding && {

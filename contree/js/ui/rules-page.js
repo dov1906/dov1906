@@ -44,8 +44,9 @@ puis le donneur distribue 3, 2 puis 3 cartes à chacun. Le donneur change à cha
   <li>Le joueur placé après le donneur entame. Il faut toujours <b>fournir</b> à la couleur demandée.</li>
   <li>À l'atout, il faut <b>monter</b> (jouer un atout plus fort) si on le peut, même sur son partenaire.</li>
   <li>Si on ne peut pas fournir et que le partenaire est maître du pli, on joue ce qu'on veut.</li>
-  <li>Sinon, il faut <b>couper</b> avec un atout, et <b>surcouper</b> si un adversaire a déjà coupé ;
-  si on ne peut pas surcouper, on doit quand même mettre un atout plus petit.</li>
+  <li>Sinon, il faut <b>couper</b> avec un atout, et <b>surcouper</b> si un adversaire a déjà coupé.</li>
+  <li><b>Pas de sous-coupe obligatoire</b> : si un adversaire a coupé et qu'on n'a pas d'atout plus fort,
+  on joue ce qu'on veut (on peut aussi mettre un petit atout).</li>
   <li>Sans atout et sans la couleur demandée, on se défausse librement.</li>
 </ul>
 

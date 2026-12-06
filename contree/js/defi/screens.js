@@ -47,19 +47,19 @@ export function defiMenu({ header, onStart, onResume, onAbandon, go }) {
         h('p', 'Pendant que tu joues, l\'Expert ', h('b', 'rejoue chaque donne à ta place'), ' et ', h('b', 'analyse chacun de tes coups'),
           ' : à la fin, tu as ta note, et tu vois coup par coup ce qu\'il aurait fait. Tu peux lui dire quand il se trompe.')),
       run ? h('div.card-panel',
-        h('h2', 'Défi en cours'),
-        h('p.muted', `${run.n === 1 ? 'Problème' : 'Défi'} du ${dateLabel(run.key)} · ${run.hands.filter((x) => x.diff !== null).length}/${run.n} donne${run.n > 1 ? 's' : ''} jouée${run.n > 1 ? 's' : ''}`),
+        h('h2', played(run) >= run.n ? 'Série terminée, analyse à finir' : 'Défi en cours'),
+        h('p.muted', `${run.n === 1 ? 'Problème' : run.key.startsWith('libre') ? 'Entraînement' : 'Défi'} du ${dateLabel(run.key)} · ${played(run)}/${run.n} donne${run.n > 1 ? 's' : ''} jouée${run.n > 1 ? 's' : ''}`),
         h('div.actions',
-          h('button.btn.primary.block', { on: { click: onResume } }, 'Reprendre'),
+          h('button.btn.primary.block', { on: { click: onResume } }, played(run) >= run.n ? 'Voir mon résultat' : 'Reprendre'),
           h('button.btn.block', { on: { click: onAbandon } }, 'Abandonner'))) : null,
       h('div.defi-series',
         ...SERIES.map((s) => {
           const r = statusOf(s.n);
-          return h('button.btn.defi-pick' + (run ? '' : (s.n === 10 ? '.primary' : '')), { disabled: !!run, on: { click: () => onStart(key, s.n) } },
+          return h('button.btn.defi-pick' + (run ? '' : (s.n === 10 ? '.primary' : '')), { on: { click: () => onStart(key, s.n) } },
             h('span.lbl', s.title, h('span.sub', s.sub)),
             r ? h('span.done', h('b', r.level), h('span', `${fmt(r.lossPerHand)} pts perdus/donne`)) : h('span.go', 'Jouer'));
         })),
-      h('button.btn.block.ghost', { disabled: !!run, on: { click: () => onStart('libre-' + Date.now().toString(36), 10) } },
+      h('button.btn.block.ghost', { on: { click: () => onStart('libre-' + Date.now().toString(36), 10) } },
         'Série d\'entraînement (cartes au hasard, non classée)'),
       last ? h('button.btn.block', { style: { marginTop: '10px' }, on: { click: () => go('#/defi/revue') } }, `Revoir ma dernière série (${dateLabel(last.key)})`) : null,
       done.length ? h('div.card-panel',
@@ -82,6 +82,7 @@ export function defiMenu({ header, onStart, onResume, onAbandon, go }) {
   return el;
 }
 
+const played = (r) => r.hands.filter((x) => x.diff !== null).length;
 function notesCount() { return Object.keys(notes()).length; }
 
 /* ================================================================== */
@@ -94,44 +95,107 @@ function notesCount() { return Object.keys(notes()).length; }
 export function defiResult({ header, run, record, go, onReplay }) {
   const box = h('div.wrap.defi');
   const el = h('div.screen.felt', box);
+  const r0 = run ? run.r : record;
+  if (!r0) { replace(box, header('Défi', '#/defi'), h('p.muted', 'Aucune série terminée.')); return { el, destroy: () => {} }; }
+  // Les boutons sont créés une seule fois : les analyses qui arrivent ne mettent à jour que les chiffres
+  // (avant, tout l'écran était reconstruit à chaque coup analysé et un appui pouvait tomber dans le vide).
+  const status = h('div');
+  const level = h('div');
+  const metrics = h('div');
+  let current = null;
+  const shareBtn = h('button.btn.block', { on: { click: () => current && share(r0, current.s, current.lvl) } }, 'Partager mon résultat');
+  replace(box,
+    header(r0.n === 1 ? 'Problème du jour' : r0.key.startsWith('libre') ? 'Série d\'entraînement' : `Défi du ${dateLabel(r0.key)}`, '#/defi'),
+    status, level, metrics,
+    h('div.actions',
+      h('button.btn.primary.block', { on: { click: () => go('#/defi/revue') } }, 'Revoir mes coups avec l\'Expert'),
+      shareBtn,
+      onReplay && r0.n > 0 ? h('button.btn.block', { on: { click: onReplay } }, 'Rejouer cette série (non classée)') : null,
+      h('button.btn.block', { on: { click: () => go('#/defi') } }, 'Retour aux défis')));
+  let lastKey = '';
   const render = () => {
     const r = run ? run.r : record;
-    if (!r) { box.replaceChildren(header('Défi'), h('p.muted', 'Aucune série terminée.')); return; }
     const p = run ? run.pending() : { analyses: 0, refs: 0 };
-    if (run && !p.analyses && !p.refs) run.finish();
+    if (run && !p.analyses && !p.refs && !r.finished) run.finish(); // archive la série (et rappelle render si abonné)
     const s = r.summary || summarize(r.hands.filter((x) => x.diff !== null));
     const waiting = p.analyses + p.refs > 0;
     const lvl = levelOf(s);
-    replace(box,
-      header(r.n === 1 ? 'Problème du jour' : r.key.startsWith('libre') ? 'Série d\'entraînement' : `Défi du ${dateLabel(r.key)}`, '#/defi'),
-      waiting ? h('div.card-panel.center',
-        h('div.spinner'),
-        h('p', 'L\'Expert termine son analyse…'),
-        h('p.muted.small', [p.analyses ? `${p.analyses} coup${p.analyses > 1 ? 's' : ''} à analyser` : null, p.refs ? `${p.refs} donne${p.refs > 1 ? 's' : ''} à rejouer à ta place` : null].filter(Boolean).join(' · '))) : null,
-      h('div.card-panel.center.defi-level',
-        h('div.muted', waiting ? 'Note provisoire' : 'Ton niveau sur cette série'),
-        h('div.big', lvl.label),
-        h('p.muted', lvl.note),
-        scale(s.lossPerHand)),
-      h('div.card-panel',
-        h('table.grid.defi-metrics', h('tbody',
-          metric('Points perdus au jeu de la carte', `${fmt(s.lossPerHand)} / donne`, `${plural(s.plays, 'coup')} analysé${s.plays > 1 ? 's' : ''}`),
-          metric('Cartes jouées comme l\'Expert', pct(s.playAgree), s.bigMistakes ? `${s.bigMistakes} grosse${s.bigMistakes > 1 ? 's' : ''} erreur${s.bigMistakes > 1 ? 's' : ''} (≥ 20 pts)` : 'aucune grosse erreur'),
-          metric('Enchères comme l\'Expert', pct(s.bidAgree), plural(s.bids, 'décision')),
-          metric('Ton score (ton équipe − l\'autre)', signed(s.diff), `sur ${s.hands} donne${s.hands > 1 ? 's' : ''}`),
-          metric('L\'Expert à ta place', s.refHands ? signed(s.ref) : '…', s.refHands ? `écart ${signed(s.dup, 1)} pts / donne` : 'en cours'))),
-        h('p.muted.small', s.hands < 10
-          ? 'Sur si peu de donnes, la note est indicative : fais le défi de 10 ou 20 donnes pour une mesure fiable.'
-          : 'Le score face à l\'Expert dépend encore de la chance des cartes ; les points perdus, mesurés coup par coup, sont plus fiables.')),
-      h('div.actions',
-        h('button.btn.primary.block', { on: { click: () => go('#/defi/revue') } }, 'Revoir mes coups avec l\'Expert'),
-        waiting ? null : h('button.btn.block', { on: { click: () => share(r, s, lvl) } }, 'Partager mon résultat'),
-        onReplay && r.n > 0 ? h('button.btn.block', { on: { click: onReplay } }, 'Rejouer cette série (non classée)') : null,
-        h('button.btn.block', { on: { click: () => go('#/defi') } }, 'Retour aux défis')));
+    current = { s, lvl };
+    const key = JSON.stringify([p, s, waiting]);
+    if (key === lastKey) return;
+    lastKey = key;
+    shareBtn.style.display = waiting ? 'none' : '';
+    replace(status, waiting ? h('div.card-panel.center',
+      h('div.spinner'),
+      h('p', 'L\'Expert termine son analyse…'),
+      h('p.muted.small', [p.analyses ? `${p.analyses} coup${p.analyses > 1 ? 's' : ''} à analyser` : null, p.refs ? `${p.refs} donne${p.refs > 1 ? 's' : ''} à rejouer à ta place` : null].filter(Boolean).join(' · ')),
+      h('p.muted.small', 'Tu peux déjà revoir tes coups : les analyses arrivent au fur et à mesure.')) : null);
+    replace(level, h('div.card-panel.center.defi-level',
+      h('div.muted', waiting ? 'Note provisoire' : 'Ton niveau sur cette série'),
+      h('div.big', lvl.label),
+      h('p.muted', lvl.note),
+      scale(s.lossPerHand)));
+    replace(metrics, h('div.card-panel',
+      h('table.grid.defi-metrics', h('tbody',
+        metric('Points perdus au jeu de la carte', `${fmt(s.lossPerHand)} / donne`, `${plural(s.plays, 'coup')} analysé${s.plays > 1 ? 's' : ''}`),
+        metric('Cartes jouées comme l\'Expert', pct(s.playAgree), s.bigMistakes ? `${s.bigMistakes} grosse${s.bigMistakes > 1 ? 's' : ''} erreur${s.bigMistakes > 1 ? 's' : ''} (≥ 20 pts)` : 'aucune grosse erreur'),
+        metric('Enchères comme l\'Expert', pct(s.bidAgree), plural(s.bids, 'décision')),
+        metric('Ton score (ton équipe − l\'autre)', signed(s.diff), `sur ${s.hands} donne${s.hands > 1 ? 's' : ''}`),
+        metric('L\'Expert à ta place', s.refHands ? signed(s.ref) : '…', s.refHands ? `écart ${signed(s.dup, 1)} pts / donne` : 'en cours'))),
+      h('p.muted.small', s.hands < 10
+        ? 'Sur si peu de donnes, la note est indicative : fais le défi de 10 ou 20 donnes pour une mesure fiable.'
+        : 'Le score face à l\'Expert dépend encore de la chance des cartes ; les points perdus, mesurés coup par coup, sont plus fiables.')));
   };
   render();
   const off = run?.on(() => render());
   return { el, destroy: () => off?.() };
+}
+
+export function defiReview({ header, run, record, go }) {
+  const box = h('div.wrap.defi.review');
+  const el = h('div.screen.felt', box);
+  let all = false;
+  // Une donne n'est reconstruite que si quelque chose a changé pour elle (analyse reçue, donne de
+  // référence terminée), et jamais pendant qu'on écrit une remarque ou qu'on a le doigt sur l'écran.
+  let blocks = [];
+  const sig = (hd) => JSON.stringify([all, hd.diff, hd.refDiff, hd.decisions.length, hd.decisions.map((d) => (d.analysis ? 1 : 0)).join('')]);
+  const full = () => {
+    const r = run ? run.r : record;
+    if (!r) { replace(box, header('Revue', '#/defi'), h('p.muted', 'Aucune série à revoir.')); return; }
+    const toggle = h('div.seg',
+      h('button', { 'aria-pressed': String(!all), on: { click: () => { all = false; full(); } } }, 'Mes écarts'),
+      h('button', { 'aria-pressed': String(all), on: { click: () => { all = true; full(); } } }, 'Tous mes coups'));
+    blocks = r.hands.map((hd, i) => ({ sig: sig(hd), el: handBlock(r, hd, i, all) || h('div') }));
+    replace(box,
+      header('Revue avec l\'Expert', run ? '#/defi/resultat' : '#/defi'),
+      h('div.card-panel',
+        h('p.small', 'Pour chaque coup où tu t\'écartes de l\'Expert : ce qu\'il aurait joué et combien ça vaut en moyenne. ',
+          'S\'il se trompe, dis-le (bouton ', h('b', 'L\'Expert se trompe'), ') et explique pourquoi : tes remarques servent à l\'améliorer.'),
+        toggle,
+        h('button.btn.block', { style: { marginTop: '10px' }, on: { click: () => exportNotes(r) } }, 'Envoyer mes remarques à Claude')),
+      ...blocks.map((b) => b.el));
+  };
+  let busyUntil = 0, timer = null;
+  const touch = () => { busyUntil = Date.now() + 900; };
+  el.addEventListener('pointerdown', touch, true);
+  el.addEventListener('scroll', touch, { passive: true, capture: true });
+  const update = () => {
+    clearTimeout(timer);
+    if (Date.now() < busyUntil || document.activeElement?.matches('textarea')) { timer = setTimeout(update, 700); return; }
+    const r = run.r;
+    r.hands.forEach((hd, i) => {
+      const b = blocks[i];
+      if (!b) return;
+      const s = sig(hd);
+      if (s === b.sig) return;
+      const next = handBlock(r, hd, i, all) || h('div');
+      b.el.replaceWith(next);
+      b.el = next; b.sig = s;
+    });
+  };
+  full();
+  const off = run?.on(update);
+  return { el, destroy: () => { off?.(); clearTimeout(timer); } };
 }
 
 /** replaceChildren sans les enfants absents (null, false). */
@@ -174,32 +238,6 @@ async function share(r, s, lvl) {
 /* ================================================================== */
 /* Revue coup par coup                                                  */
 /* ================================================================== */
-
-export function defiReview({ header, run, record, go }) {
-  const box = h('div.wrap.defi.review');
-  const el = h('div.screen.felt', box);
-  let all = false;
-  const render = () => {
-    const r = run ? run.r : record;
-    if (!r) { box.replaceChildren(header('Revue', '#/defi'), h('p.muted', 'Aucune série à revoir.')); return; }
-    const scrollY = window.scrollY;
-    const toggle = h('div.seg',
-      h('button', { 'aria-pressed': String(!all), on: { click: () => { all = false; render(); } } }, 'Mes écarts'),
-      h('button', { 'aria-pressed': String(all), on: { click: () => { all = true; render(); } } }, 'Tous mes coups'));
-    replace(box,
-      header('Revue avec l\'Expert', run ? '#/defi/resultat' : '#/defi'),
-      h('div.card-panel',
-        h('p.small', 'Pour chaque coup où tu t\'écartes de l\'Expert : ce qu\'il aurait joué et combien ça vaut en moyenne. ',
-          'S\'il se trompe, dis-le (bouton ', h('b', 'L\'Expert se trompe'), ') et explique pourquoi : tes remarques servent à l\'améliorer.'),
-        toggle,
-        h('button.btn.block', { style: { marginTop: '10px' }, on: { click: () => exportNotes(r) } }, 'Envoyer mes remarques à Claude')),
-      ...r.hands.map((hd, i) => handBlock(r, hd, i, all)).filter(Boolean));
-    window.scrollTo(0, scrollY);
-  };
-  render();
-  const off = run?.on(() => { if (!document.activeElement?.matches('textarea')) render(); });
-  return { el, destroy: () => off?.() };
-}
 
 function handBlock(r, hd, i, all) {
   if (hd.diff === null && !hd.decisions.length) return null;

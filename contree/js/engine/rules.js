@@ -1,5 +1,6 @@
 // Règles du jeu de la carte : cartes jouables et gagnant du pli.
 import { suitOf, rankOf, trickPower, teamOf, RK, RQ } from './cards.js';
+import { RULES } from './ruleset.js';
 
 /** Indice (dans `trick`) de la carte qui remporte actuellement le pli. */
 export function winningIndex(trick, trump) {
@@ -18,7 +19,8 @@ export function winningIndex(trick, trump) {
  * Règles :
  *  - atout demandé : fournir, et monter si possible (même sur le partenaire) ;
  *  - autre couleur demandée : fournir ; sinon, si le partenaire est maître, carte libre ;
- *    sinon couper si possible, en surcoupant si possible, sinon en sous-coupant ;
+ *    sinon couper si possible, en surcoupant si possible ; si on ne peut pas surcouper, carte libre
+ *    (RULES.sousCoupe = true : obligation de sous-couper, règle officielle) ;
  *  - sans atout en main et sans la couleur : carte libre.
  */
 export function legalCards(hand, trick, trump, seat) {
@@ -40,7 +42,8 @@ export function legalCards(hand, trick, trump, seat) {
   if (trumps.length === 0) return [...hand];
   if (highestTrump < 0) return trumps;
   const over = trumps.filter((c) => trickPower(c, led, trump) > highestTrump);
-  return over.length ? over : trumps;
+  if (over.length) return over;
+  return RULES.sousCoupe ? trumps : [...hand];
 }
 
 function maxTrumpPower(trick, trump) {

@@ -10,6 +10,8 @@ Jeu de belote contrée dans le navigateur, sur téléphone, tablette ou ordinate
 
 Règles du mode « Contrée » de belote.com : enchères de 80 à 160, Capot et Générale, contre et surcontre,
 belote-rebelote, pas d'annonces. Partie en 1000, 1500 ou 2000 points.
+Une différence, règle de la maison : **pas de sous-coupe obligatoire**. Qui ne peut pas surcouper joue la carte
+qu'il veut (`sousCoupe` dans `js/engine/ruleset.js` pour revenir à la règle officielle).
 
 Adresse : <https://dov1906.github.io/dov1906/contree/>
 
@@ -60,6 +62,19 @@ repères mesurés sur 120 donnes (`tools/defi-calibrate.js`) :
 
 Le score comparé à l'Expert qui rejoue tes donnes (duplicate) est affiché mais ne sert pas à la note : sur 10 ou
 20 donnes il dépend encore trop de la chance des cartes.
+
+## L'IA ne triche pas
+
+Chaque joueur, humain ou IA, ne reçoit que sa vue (`js/engine/view.js`) : sa main, les enchères, les plis
+joués, le nombre de cartes des autres. L'IA tourne dans un Web Worker qui ne reçoit que cette vue. Pour les
+cartes cachées, elle tire des répartitions plausibles, pondérées par ce que disent les enchères.
+
+- `tests/ai/nocheat.test.js` redistribue au hasard les cartes cachées des autres joueurs, à chaque décision de
+  40 donnes : la vue reste identique octet pour octet, et la décision de l'Expert aux enchères aussi.
+- `node tools/nocheat-stats.js 600` regarde, quand l'Expert annonce sans le valet d'atout, qui l'a.
+  Sur 600 donnes :
+  - si le partenaire n'a pas annoncé la couleur, il a le valet dans 29 % des cas (le hasard donne environ 1/3) ;
+  - s'il l'a annoncée, il l'a dans 90 % des cas. C'est l'enchère du partenaire qui le dit.
 
 ## Développement
 
