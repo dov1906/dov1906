@@ -72,6 +72,18 @@
 .contract-chip .coef { color: #fff; background: var(--red); border-radius: 6px; padding: 1px 5px; font-size: .74rem; }
 .contract-chip .who { font-size: .72rem; font-weight: 700; color: #555; }
 
+/* Petits téléphones (320–380 px) : barre du haut resserrée. */
+@media (max-width: 380px) {
+  .topbar { gap: 5px; padding-left: 6px; padding-right: 6px; }
+  .scores { gap: 4px; }
+  .score { min-width: 46px; padding: 2px 6px; }
+  .score .lbl { font-size: .6rem; letter-spacing: .04em; }
+  .score .val { font-size: 1.08rem; }
+  .target { font-size: .64rem; }
+  .contract-chip { padding: 4px 6px; font-size: .88rem; }
+  .contract-chip .who { display: none; }
+}
+
 .net-dot {
   width: 10px;
   height: 10px;
@@ -169,7 +181,13 @@
 .card.mine.dim .face { filter: brightness(.62) saturate(.7); }
 .card.mine.playable .face { box-shadow: 0 0 0 2px rgba(255, 223, 128, .95), 0 6px 18px rgba(0, 0, 0, .35); }
 .card.mine.selected .face { box-shadow: 0 0 0 3px var(--accent), 0 10px 24px rgba(0, 0, 0, .45); }
-.card.hint .face { box-shadow: 0 0 0 3px #7ef0ff, 0 0 22px 4px rgba(126, 240, 255, .6); }
+.card.hint .face,
+.card.mine.playable.hint .face {
+  box-shadow: 0 0 0 3px #7ef0ff, 0 0 22px 4px rgba(126, 240, 255, .6);
+  animation: hint-pulse 1s ease-in-out infinite alternate;
+}
+
+@keyframes hint-pulse { to { box-shadow: 0 0 0 4px #7ef0ff, 0 0 30px 8px rgba(126, 240, 255, .8); } }
 .card.winning .face { box-shadow: 0 0 0 2px var(--accent), 0 0 18px rgba(242, 193, 78, .65); }
 .card.belote-glow .face { box-shadow: 0 0 0 3px #ff7ad9, 0 0 22px rgba(255, 122, 217, .6); }
 

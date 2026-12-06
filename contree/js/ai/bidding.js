@@ -150,8 +150,10 @@ export function decideBid(view, level, rng, opts = {}) {
 
   // Capot ?
   if (level !== 'debutant' && est[bestSuit] >= 150 && opts.capotProb) {
+    // Le Capot ne rapporte plus qu'un 160 que s'il passe ~9 fois sur 10, et les
+    // simulations (cartes vues) flattent le preneur : on exige un capot dans tous les tirages.
     const p = opts.capotProb(bestSuit);
-    if (p >= 0.8) target = CAPOT;
+    if (p >= 0.99) target = CAPOT;
   }
 
   const minNext = cur ? cur.value + 10 : RULES.minBid;

@@ -208,7 +208,7 @@ export function capotProbability(view, rng, suit, n = 10, budgetMs = 200) {
     if (v !== null) { cnt++; if (v === 8) ok++; }
     if (now() - t0 > budgetMs) break;
   }
-  return cnt >= 3 ? ok / cnt : 0;
+  return cnt >= 5 ? ok / cnt : 0;
 }
 
 function boundedSolve(sv, hands, leader, budgetMs) {

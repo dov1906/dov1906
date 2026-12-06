@@ -1,5 +1,5 @@
 // Service worker : réseau d'abord (toujours la dernière version en ligne), cache en secours (hors ligne).
-const VERSION = 'contree-bd0c73adea';
+const VERSION = 'contree-720d3607ac';
 const PRECACHE = [
   "./",
   "./css/app.css",

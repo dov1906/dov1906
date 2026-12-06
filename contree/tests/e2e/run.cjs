@@ -61,11 +61,18 @@ async function step(pl, bidder = false) {
       await pl.page.click('.bid-panel .btn.primary');
     } else await pl.page.click('.bid-panel .btn:has-text("Passer")');
   } else if (st.phase === 'playing') {
+    // Vise une partie visible de la carte (dans l'éventail, la voisine en recouvre une partie).
     const box = await pl.page.evaluate(() => {
       const el = document.querySelector('.card.mine.playable');
       if (!el) return null;
       const r = el.getBoundingClientRect();
-      return { x: r.x + r.width / 2, y: r.y + 16 };
+      for (let dy = 14; dy < r.height - 10; dy += 12) {
+        for (let dx = 8; dx < r.width - 4; dx += 6) {
+          const x = r.x + dx, y = r.y + dy;
+          if (document.elementFromPoint(x, y)?.closest('.card') === el) return { x, y };
+        }
+      }
+      return null;
     });
     if (box) await pl.page.mouse.click(box.x, box.y);
   }

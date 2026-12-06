@@ -178,7 +178,7 @@ export class GameScreen {
       trickTop = topPlateY + 30;
     }
     const handTop = handY - myH * 0.5;
-    trickBottom = handTop - (compact ? 6 : 34);
+    trickBottom = handTop - (compact ? 6 : 44);
     const sideX = sH * 0.62;
     const midY = landscape ? H * 0.42 : H * 0.4;
     const dy = ch * (compact ? 0.26 : landscape ? 0.36 : 0.38);
@@ -206,7 +206,7 @@ export class GameScreen {
       if (rel === 2) return { x: Math.min(g.W - 80, g.W / 2 + (g.sW * 0.42 * 7) / 2 + g.sW / 2 + 74), y: g.topPlateY };
       return { x: rel === 1 ? 70 : g.W - 70, y: Math.min(g.H - 30, g.midY + fanHalf + 22) };
     }
-    if (rel === 0) return { x: g.W / 2, y: g.handTop - 22 };
+    if (rel === 0) return { x: g.W / 2, y: g.handTop - 31 };
     if (rel === 2) return { x: g.W / 2, y: g.topPlateY };
     if (g.landscape) return { x: rel === 1 ? 76 : g.W - 76, y: g.midY + fanHalf * 0.75 + 30 };
     const y = Math.min(g.midY + fanHalf + 26, g.cy + g.ch * 0.9);
@@ -221,7 +221,7 @@ export class GameScreen {
       if (rel === 2) return { x: p.x, y: p.y + 40 };
       return { x: rel === 1 ? g.sH + 64 : g.W - g.sH - 64, y: g.midY - 10 };
     }
-    if (rel === 0) return { x: g.W / 2, y: g.handTop - 62 };
+    if (rel === 0) return { x: g.W / 2, y: g.handTop - 80 };
     if (rel === 2) return { x: g.W / 2, y: g.topPlateY + 42 };
     const x = rel === 1 ? Math.max(g.sH * 0.95 + 26, 92) : g.W - Math.max(g.sH * 0.95 + 26, 92);
     return { x, y: g.midY - 6 };
@@ -759,7 +759,7 @@ export class GameScreen {
       this.msg.style.top = (p0.y - 46) + 'px';
       this.msg.style.left = p0.x + 'px';
     } else {
-      this.msg.style.top = (g.handTop - 62) + 'px';
+      this.msg.style.top = (g.handTop - 80) + 'px';
       this.msg.style.left = '50%';
     }
     this.lastBtn.style.left = '8px';
