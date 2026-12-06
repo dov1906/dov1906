@@ -3,7 +3,10 @@
 Jeu de belote contrée dans le navigateur, sur téléphone, tablette ou ordinateur :
 
 - **contre l'ordinateur**, avec trois niveaux d'IA (Débutant, Confirmé, Expert) ;
-- **en ligne entre amis**, sans compte : une table privée, un code ou un lien à partager, l'IA sur les sièges libres.
+- **en ligne entre amis**, sans compte : une table privée, un code ou un lien à partager, l'IA sur les sièges libres ;
+- **en défi** : les mêmes donnes pour tout le monde le même jour (1, 10 ou 20 donnes). L'Expert rejoue chaque donne
+  à ta place et analyse chacun de tes coups ; tu obtiens un niveau, une revue coup par coup, et tu peux signaler
+  les coups où l'Expert se trompe (remarques exportables).
 
 Règles du mode « Contrée » de belote.com : enchères de 80 à 160, Capot et Générale, contre et surcontre,
 belote-rebelote, pas d'annonces. Partie en 1000, 1500 ou 2000 points.
@@ -17,6 +20,7 @@ Adresse : <https://dov1906.github.io/dov1906/contree/>
 | `js/engine/` | Moteur de règles pur et déterministe (enchères, jeu de la carte, décompte). Valeurs du barème dans `ruleset.js`. |
 | `js/host/` | `TableHost` : fait tourner une table (moteur, bots, rythme). Même code en solo et pour l'hôte en ligne. |
 | `js/ai/` | IA : heuristiques de joueur confirmé, et pour l'Expert, Monte-Carlo sur des donnes plausibles résolues par un solveur « double mort ». Tourne dans un Web Worker. |
+| `js/defi/` | Mode défi : séries de donnes fixées, analyse des coups par l'Expert, note, revue, remarques. |
 | `js/net/` | Jeu en ligne : relais publics chiffrés (Nostr et MQTT, en parallèle), connexion directe WebRTC quand c'est possible. |
 | `js/ui/` | Interface : table animée, cartes dessinées en SVG, panneau d'enchères, écrans, sons synthétisés. |
 | `css/` | Styles, trois thèmes (tapis vert, nuit, océan). |
@@ -41,6 +45,22 @@ Limites assumées : l'appareil de l'hôte doit rester ouvert pendant la partie (
 les relais publics n'offrent pas de garantie de disponibilité (plusieurs sont utilisés en parallèle) ;
 l'hôte détient toute la donne sur son appareil, ce qui convient entre amis.
 
+## La note du défi
+
+À chaque carte jouée, l'Expert simule des répartitions possibles des cartes cachées (compatibles avec les
+enchères et les plis déjà joués) et estime ce que rapporte chaque carte jouable, en points de la donne.
+La perte d'un coup est l'écart avec la meilleure carte. Le niveau se lit sur les points perdus par donne,
+repères mesurés sur 120 donnes (`tools/defi-calibrate.js`) :
+
+| IA à la place du joueur | Points perdus / donne | Cartes jouées comme l'Expert |
+|---|---|---|
+| Expert | 11 (bruit de la mesure) | 85 % |
+| Confirmé | 30 | 71 % |
+| Débutant | 50 | 65 % |
+
+Le score comparé à l'Expert qui rejoue tes donnes (duplicate) est affiché mais ne sert pas à la note : sur 10 ou
+20 donnes il dépend encore trop de la chance des cartes.
+
 ## Développement
 
 ```sh
@@ -49,6 +69,7 @@ node tools/serve.js 8080          # puis http://localhost:8080/
 npm test                          # moteur, IA, réseau (NO_NETWORK=1 pour sauter les relais réels)
 node tests/e2e/run.cjs            # parties complètes dans Chromium (solo + en ligne)
 node tools/selfplay.js --help     # matchs IA contre IA
+node tools/defi-calibrate.js 120  # repères de la note du défi (chaque niveau d'IA à la place du joueur)
 node tools/build-sw.js            # à lancer avant publication : met à jour le cache hors ligne
 ```
 

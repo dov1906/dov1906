@@ -728,8 +728,23 @@ export class GameScreen {
   }
 
   async animHandEnd(ev, v) {
-    await sleep(500 * this.f);
     const r = ev.result;
+    if (r.passed) {
+      // Série fixée : personne n'a pris, on ramasse sans redistribuer.
+      this.flash('Tout le monde passe : donne à 0', 1500);
+      await sleep(600 * this.f);
+      const deck = this.deckPos(this.view?.dealer ?? 0);
+      for (const c of this.cards.values()) {
+        if (c.up) this.flip(c, false);
+        c.el.classList.add('slow');
+        this.place(c, { x: deck.x, y: deck.y, r: 0, s: 0.9, z: 400 });
+      }
+      sfx.collect();
+      await sleep(600 * this.f);
+      this.clearBubbles();
+      return;
+    }
+    await sleep(500 * this.f);
     const myTeam = teamOf(this.mySeat());
     if (r.made) (r.takerTeam === myTeam ? sfx.made : sfx.fail)();
     else (r.takerTeam === myTeam ? sfx.fail : sfx.made)();
@@ -787,7 +802,10 @@ export class GameScreen {
     const my = teamOf(this.mySeat());
     this.scoreUs.textContent = v.scores[my];
     this.scoreThem.textContent = v.scores[1 - my];
-    this.targetEl.innerHTML = `<div>${v.config.target}</div><div>pts</div>`;
+    const deals = v.config.deals;
+    this.targetEl.innerHTML = deals
+      ? `<div>${Math.min(v.handNo, deals.length)}/${deals.length}</div><div>donne${deals.length > 1 ? 's' : ''}</div>`
+      : `<div>${v.config.target}</div><div>pts</div>`;
   }
 
   bumpScores(v) {
@@ -1091,9 +1109,15 @@ export class GameScreen {
         onContinue: () => this.conn.ready(),
         isOnline: this.opts.mode === 'online',
         name: (s) => this.playerName(s),
+        extra: this.opts.summaryExtra?.(v) || null,
       });
     } else if (v.phase === 'handEnd' && this.summaryShownFor === v.handNo) {
       showSummary.update?.(v);
+    }
+    if (v.phase === 'gameEnd' && !this.gameOverShown && this.opts.onSeriesEnd) {
+      this.gameOverShown = true;
+      closeModal();
+      this.opts.onSeriesEnd(v);
     }
     if (v.phase === 'gameEnd' && !this.gameOverShown) {
       this.gameOverShown = true;

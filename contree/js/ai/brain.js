@@ -2,7 +2,7 @@
 import { Rng, randomSeed } from '../engine/rng.js';
 import { decideBid } from './bidding.js';
 import { heuristicPlay } from './heuristics.js';
-import { expertPlay, mcEstimate, capotProbability } from './expert.js';
+import { expertPlay, evaluatePlays, mcEstimate, capotProbability } from './expert.js';
 
 export const LEVELS = ['debutant', 'confirme', 'expert'];
 export const DEFAULT_BUDGET = { debutant: 0, confirme: 0, expert: 900 };
@@ -44,6 +44,23 @@ export function decideSync(view, level = 'confirme', opts = {}) {
 /** Conseil pour le joueur humain : décision experte. */
 export function hintSync(view, opts = {}) {
   return decideSync(view, 'expert', { budgetMs: 700, ...opts });
+}
+
+/**
+ * Analyse d'une décision pour la revue du défi.
+ *  jeu de la carte : { phase, best (action), values: [{ card, u }], worlds, forced }
+ *    u = espérance du score de la donne (mon camp − l'autre), en points ;
+ *  enchères : { phase, best (action) }.
+ */
+export function analyzeSync(view, opts = {}) {
+  if (!view?.legal?.length) return null;
+  const rng = makeRng(opts.rng);
+  if (view.phase === 'playing') {
+    const ev = evaluatePlays(view, rng, opts.budgetMs ?? 900);
+    const best = normalise(view, view.legal.find((a) => a.card === ev.best && a.belote !== false) || view.legal.find((a) => a.card === ev.best));
+    return { phase: 'playing', best, values: ev.values, worlds: ev.worlds, forced: !!ev.forced };
+  }
+  return { phase: view.phase, best: decideSync(view, 'expert', { ...opts, rng }) };
 }
 
 /** Décision instantanée (repli en cas de délai dépassé). */
