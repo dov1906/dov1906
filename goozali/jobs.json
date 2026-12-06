@@ -1,17 +1,28 @@
 {
- "generated": "2026-12-05T21:16:17.636053+00:00",
- "count": 213,
+ "generated": "2026-12-06T21:16:09.291516+00:00",
+ "count": 173,
  "jobs": [
+  {
+   "id": "90880",
+   "title": "Service Engineer",
+   "company": "Nova",
+   "location": "Rehovot",
+   "exp": 3,
+   "posted": "2026-12-06",
+   "url": "https://novami.com/comeetitem/9c373",
+   "field": "Data Analytics & BI",
+   "language": "English"
+  },
   {
    "id": "90865",
    "title": "Senior Data Scientist",
    "company": "Jones",
    "location": "Tel Aviv",
-   "exp": null,
+   "exp": 4,
    "posted": "2026-12-04",
    "url": "https://il.linkedin.com/jobs/view/senior-data-scientist-at-jones-software-4497661809",
    "field": "Data Science, ML & Algorithms",
-   "language": ""
+   "language": "English"
   },
   {
    "id": "90850",
@@ -606,6 +617,17 @@
    "url": "https://www.linkedin.com/jobs/view/4495152900/",
    "field": "Product Management",
    "language": "English"
+  },
+  {
+   "id": "90395",
+   "title": "Logic Micro Architech",
+   "company": "Alterya",
+   "location": "Jerusalem",
+   "exp": null,
+   "posted": "2026-12-03",
+   "url": "https://il.linkedin.com/jobs/view/logic-micro-architech-at-altera-4497636765",
+   "field": "Software Engineering",
+   "language": ""
   },
   {
    "id": "90389",
@@ -1829,17 +1851,6 @@
    "language": "English"
   },
   {
-   "id": "89535",
-   "title": "Junior Software Engineer",
-   "company": "Infinidat",
-   "location": "Herzliya",
-   "exp": null,
-   "posted": "2026-11-26",
-   "url": "https://www.comeet.com/jobs/infinidat/D6.003/junior-software-engineer/3D.173",
-   "field": "Software Engineering",
-   "language": ""
-  },
-  {
    "id": "89529",
    "title": "Analytics Department Manager",
    "company": "ValueTech LTD",
@@ -1862,127 +1873,6 @@
    "language": ""
   },
   {
-   "id": "89507",
-   "title": "Senior Engineering Manager, Infrastructure Platform",
-   "company": "Coralogix",
-   "location": "Ramat Gan",
-   "exp": null,
-   "posted": "2026-11-26",
-   "url": "https://www.linkedin.com/jobs/view/4495267600/",
-   "field": "Software Engineering",
-   "language": ""
-  },
-  {
-   "id": "89503",
-   "title": "Charm Security-Senior Full Stack Software Engineer",
-   "company": "Charm Security",
-   "location": "Tel Aviv",
-   "exp": 5,
-   "posted": "2026-11-26",
-   "url": "https://team8.vc/career/charm-security/charm-security-senior-full-stack-software-engineer-2/?urlhash=E07c&amp;mt=iRvIm8dQS0-CuJgENkmbp-f6AkK0E6X7aJpZehgVEyeV8Qy2M6X2H6xSrnI0wdauD-Gyneuyh9SZIRQpCy_Nh1VvC48&amp;isSdui=true",
-   "field": "Software Engineering",
-   "language": ""
-  },
-  {
-   "id": "89500",
-   "title": "Senior Software Engineer - Data Engineering",
-   "company": "Medtronic",
-   "location": "Haifa",
-   "exp": 5,
-   "posted": "2026-11-26",
-   "url": "https://www.linkedin.com/jobs/view/4495506845/",
-   "field": "Software Engineering",
-   "language": ""
-  },
-  {
-   "id": "89488",
-   "title": "Product Manager",
-   "company": "Spinomenal",
-   "location": "Bnei Brak",
-   "exp": 3,
-   "posted": "2026-11-26",
-   "url": "https://spinomenal.com/careers/co/israel/AE.574/product-manager/all/",
-   "field": "Product Management",
-   "language": ""
-  },
-  {
-   "id": "89487",
-   "title": "Product Manager",
-   "company": "Sweet Security",
-   "location": "Tel Aviv",
-   "exp": 4,
-   "posted": "2026-11-26",
-   "url": "https://job-boards.eu.greenhouse.io/sweetsecurity/jobs/5005474101",
-   "field": "Product Management",
-   "language": ""
-  },
-  {
-   "id": "89485",
-   "title": "Data Scientist",
-   "company": "Start.io",
-   "location": "Israel",
-   "exp": null,
-   "posted": "2026-11-26",
-   "url": "https://www.start.io/career/co/rd/5D.576/data-scientist/all",
-   "field": "Data Science, ML & Algorithms",
-   "language": ""
-  },
-  {
-   "id": "89473",
-   "title": "Team8 Cyber Stealth Startup - AI Engineer",
-   "company": "Team8",
-   "location": "Tel Aviv",
-   "exp": null,
-   "posted": "2026-11-26",
-   "url": "https://team8.vc/career/company/team8-cyber-stealth-startup-ai-engineer/",
-   "field": "Data Science, ML & Algorithms",
-   "language": ""
-  },
-  {
-   "id": "89472",
-   "title": "Senior C++ Software Engineer",
-   "company": "Cisco",
-   "location": "Caesarea",
-   "exp": 5,
-   "posted": "2026-11-26",
-   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Caesarea-Israel/Senior-C---Software-Engineer_2023689/apply",
-   "field": "Software Engineering",
-   "language": ""
-  },
-  {
-   "id": "89462",
-   "title": "Clinical AI Scientist",
-   "company": "GE HealthCare",
-   "location": "Haifa",
-   "exp": 1,
-   "posted": "2026-11-26",
-   "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Haifa-HEALTHCARE-HA-IL-2/Clinical-AI-Scientist_R4050062-1/apply",
-   "field": "Data Science, ML & Algorithms",
-   "language": "English"
-  },
-  {
-   "id": "89459",
-   "title": "Junior Software Engineer",
-   "company": "Infinidat",
-   "location": "Herzliya",
-   "exp": null,
-   "posted": "2026-11-26",
-   "url": "https://www.linkedin.com/jobs/view/4493817760/",
-   "field": "Software Engineering",
-   "language": ""
-  },
-  {
-   "id": "89453",
-   "title": "Senior Software Engineer",
-   "company": "Ness Technologies | נס טכנולוגיות",
-   "location": "Tel Aviv",
-   "exp": 5,
-   "posted": "2026-11-26",
-   "url": "https://www.linkedin.com/jobs/view/4495510123/",
-   "field": "Software Engineering",
-   "language": ""
-  },
-  {
    "id": "89452",
    "title": "Senior Product Manager",
    "company": "SecondNature",
@@ -1991,193 +1881,6 @@
    "posted": "2026-11-27",
    "url": "https://secondnature.ai/?pagename=careers&comeet_cat=israel&comeet_pos=B6.37F&comeet_all=all",
    "field": "Product Management",
-   "language": ""
-  },
-  {
-   "id": "89451",
-   "title": "Data Systems Analyst",
-   "company": "Abra IT",
-   "location": "Center District",
-   "exp": 3,
-   "posted": "2026-11-26",
-   "url": "https://www.comeet.com/jobs/abra_rnd/15.007/data-systems-analyst/6E.570",
-   "field": "Data Analytics & BI",
-   "language": ""
-  },
-  {
-   "id": "89444",
-   "title": "Senior Full Stack Engineer",
-   "company": "Zadara",
-   "location": "Tel Aviv",
-   "exp": 5,
-   "posted": "2026-11-26",
-   "url": "https://jobs.lever.co/Zadara/e2f14e9c-a44c-4255-8024-8863e58fab6c",
-   "field": "Software Engineering",
-   "language": "English/Hebrew"
-  },
-  {
-   "id": "89441",
-   "title": "Junior Battery Data Analyst",
-   "company": "SolarEdge",
-   "location": "Modi'in",
-   "exp": null,
-   "posted": "2026-11-26",
-   "url": "https://www.comeet.com/jobs/SolarEdge/71.00A/junior-battery-data-analytics--algorithm-engineer/4E.575",
-   "field": "Data Analytics & BI",
-   "language": ""
-  },
-  {
-   "id": "89438",
-   "title": "Backend Platform Engineer",
-   "company": "Riverside.fm",
-   "location": "Tel Aviv",
-   "exp": 5,
-   "posted": "2026-11-26",
-   "url": "https://careers.riverside.com/careers/backend-platform-engineer",
-   "field": "Software Engineering",
-   "language": ""
-  },
-  {
-   "id": "89433",
-   "title": "AI software Graduate Developer",
-   "company": "CEVA",
-   "location": "Ra'anana",
-   "exp": null,
-   "posted": "2026-11-26",
-   "url": "https://www.ceva-ip.com/career/position/5E.570/",
-   "field": "Software Engineering",
-   "language": ""
-  },
-  {
-   "id": "89432",
-   "title": "Senior Signal Processing Algorithm Developer",
-   "company": "Mobileye",
-   "location": "Petach Tikva",
-   "exp": 5,
-   "posted": "2026-11-26",
-   "url": "https://jobs.eu.lever.co/mobileye/b5f72105-89cb-49a4-ac8a-2422a6142db1",
-   "field": "Data Science, ML & Algorithms",
-   "language": ""
-  },
-  {
-   "id": "89431",
-   "title": "Data Engineer",
-   "company": "Orion Security",
-   "location": "Israel",
-   "exp": 3,
-   "posted": "2026-11-26",
-   "url": "https://job-boards.eu.greenhouse.io/orioncscybersecurityltd/jobs/5049461101",
-   "field": "Data Engineering",
-   "language": ""
-  },
-  {
-   "id": "89428",
-   "title": "Software Engineer (Coralogix AI)",
-   "company": "Coralogix",
-   "location": "Ramat Gan",
-   "exp": 4,
-   "posted": "2026-11-26",
-   "url": "https://www.linkedin.com/jobs/view/4495269629/",
-   "field": "Software Engineering",
-   "language": ""
-  },
-  {
-   "id": "89423",
-   "title": "Senior Algorithm Engineer - Computer Vision & AI",
-   "company": "Medtronic",
-   "location": "Herzliya",
-   "exp": 5,
-   "posted": "2026-11-26",
-   "url": "https://www.linkedin.com/jobs/view/4495523122/",
-   "field": "Data Science, ML & Algorithms",
-   "language": ""
-  },
-  {
-   "id": "89417",
-   "title": "Forward Deployment Specialist",
-   "company": "Okoora",
-   "location": "Ramat Gan",
-   "exp": 3,
-   "posted": "2026-11-26",
-   "url": "https://www.linkedin.com/jobs/view/4495029720/",
-   "field": "Data Analytics & BI",
-   "language": "English"
-  },
-  {
-   "id": "89418",
-   "title": "Field Application Engineer",
-   "company": "Enercon Technologies Group",
-   "location": "Netanya",
-   "exp": 2,
-   "posted": "2026-11-26",
-   "url": "https://www.comeet.com/jobs/enercon/A4.00D/field-application-engineer/95.479",
-   "field": "Solutions & Sales Engineering",
-   "language": "English"
-  },
-  {
-   "id": "89410",
-   "title": "Senior Data Scientist",
-   "company": "Shield",
-   "location": "Ramat Gan",
-   "exp": 4,
-   "posted": "2026-11-26",
-   "url": "https://www.linkedin.com/jobs/view/4495277419/",
-   "field": "Data Science, ML & Algorithms",
-   "language": ""
-  },
-  {
-   "id": "89405",
-   "title": "Lumia Security- AI Engineer",
-   "company": "Lumia Security",
-   "location": "Tel Aviv",
-   "exp": 4,
-   "posted": "2026-11-26",
-   "url": "https://team8.vc/career/lumia/lumia-security-ai-engineer/",
-   "field": "Data Science, ML & Algorithms",
-   "language": ""
-  },
-  {
-   "id": "89395",
-   "title": "Data Analyst",
-   "company": "EverC",
-   "location": "Israel",
-   "exp": 4,
-   "posted": "2026-11-26",
-   "url": "https://www.comeet.com/jobs/g2risksolutions/C9.003/data-analyst/8E.576",
-   "field": "Data Analytics & BI",
-   "language": ""
-  },
-  {
-   "id": "89391",
-   "title": "Solution Engineer - Base44",
-   "company": "Wix",
-   "location": "Tel Aviv",
-   "exp": 3,
-   "posted": "2026-11-26",
-   "url": "https://jobs.smartrecruiters.com/Wix2/744000163856678-solution-engineer-base44",
-   "field": "Solutions & Sales Engineering",
-   "language": ""
-  },
-  {
-   "id": "89382",
-   "title": "Associate Forward Deployed Engineer - Delivery",
-   "company": "DoiT International",
-   "location": "Israel",
-   "exp": 2,
-   "posted": "2026-11-26",
-   "url": "https://job-boards.greenhouse.io/doitintl/jobs/8202661003",
-   "field": "Solutions & Sales Engineering",
-   "language": ""
-  },
-  {
-   "id": "89355",
-   "title": "Senior AI Researcher – Computational Pathology",
-   "company": "Immunai",
-   "location": "Ramat Gan",
-   "exp": 3,
-   "posted": "2026-11-26",
-   "url": "https://www.comeet.com/jobs/immunai/37.009/senior-ai-researcher--computational-pathology/7E.572",
-   "field": "Data Science, ML & Algorithms",
    "language": ""
   },
   {
@@ -2192,72 +1895,6 @@
    "language": ""
   },
   {
-   "id": "89350",
-   "title": "Software Engineer",
-   "company": "Equashield",
-   "location": "",
-   "exp": 2,
-   "posted": "2026-11-26",
-   "url": "https://www.linkedin.com/jobs/view/4495019550/",
-   "field": "Software Engineering",
-   "language": ""
-  },
-  {
-   "id": "89349",
-   "title": "Senior Backend Engineer",
-   "company": "Airis Labs",
-   "location": "Tel Aviv",
-   "exp": 5,
-   "posted": "2026-11-26",
-   "url": "https://www.linkedin.com/jobs/view/4495012115/",
-   "field": "Software Engineering",
-   "language": ""
-  },
-  {
-   "id": "89339",
-   "title": "Senior Product Manager",
-   "company": "Coralogix",
-   "location": "Ramat Gan",
-   "exp": 3,
-   "posted": "2026-11-26",
-   "url": "https://www.linkedin.com/jobs/view/4495270583/",
-   "field": "Product Management",
-   "language": ""
-  },
-  {
-   "id": "89333",
-   "title": "SW Engineer - 5G PHY-FW Group",
-   "company": "Sony Semiconductor",
-   "location": "Hod Hasharon",
-   "exp": 3,
-   "posted": "2026-11-26",
-   "url": "https://www.altairsemi.com/careers/7E.574/",
-   "field": "Software Engineering",
-   "language": ""
-  },
-  {
-   "id": "89327",
-   "title": "Senior Mobile SDK Engineer",
-   "company": "Coralogix",
-   "location": "Ramat Gan",
-   "exp": 5,
-   "posted": "2026-11-26",
-   "url": "https://www.linkedin.com/jobs/view/4495277092/",
-   "field": "Software Engineering",
-   "language": ""
-  },
-  {
-   "id": "89314",
-   "title": "Databricks Expert",
-   "company": "Varonis",
-   "location": "Herzliya",
-   "exp": 4,
-   "posted": "2026-11-26",
-   "url": "https://www.linkedin.com/jobs/view/4495521181/",
-   "field": "Data Engineering",
-   "language": ""
-  },
-  {
    "id": "89299",
    "title": "Lumia Security- AI Engineer",
    "company": "Team8",
@@ -2266,83 +1903,6 @@
    "posted": "2026-11-27",
    "url": "https://team8.vc/career/company/lumia-security-ai-engineer/",
    "field": "Data Science, ML & Algorithms",
-   "language": ""
-  },
-  {
-   "id": "89296",
-   "title": "Splunk Solutions Engineer - Israel",
-   "company": "Cisco",
-   "location": "Netanya",
-   "exp": 3,
-   "posted": "2026-11-26",
-   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/South-Netanya-Israel/Splunk-Solutions-Engineer---Israel_2030848/apply",
-   "field": "Solutions & Sales Engineering",
-   "language": "English/Hebrew"
-  },
-  {
-   "id": "89281",
-   "title": "Product Monetization Manager",
-   "company": "Rounds",
-   "location": "Tel Aviv",
-   "exp": 2,
-   "posted": "2026-11-26",
-   "url": "https://www.linkedin.com/jobs/view/4495547252/",
-   "field": "Product Management",
-   "language": ""
-  },
-  {
-   "id": "89280",
-   "title": "Senior Algorithms Researcher",
-   "company": "Via",
-   "location": "Tel Aviv",
-   "exp": 5,
-   "posted": "2026-11-26",
-   "url": "https://job-boards.greenhouse.io/via/jobs/8963005002",
-   "field": "Data Science, ML & Algorithms",
-   "language": ""
-  },
-  {
-   "id": "89277",
-   "title": "Senior SAP Solution Architect",
-   "company": "Lightrun",
-   "location": "Tel Aviv",
-   "exp": 5,
-   "posted": "2026-11-26",
-   "url": "https://job-boards.eu.greenhouse.io/lightrun/jobs/5049634101",
-   "field": "Solutions & Sales Engineering",
-   "language": ""
-  },
-  {
-   "id": "89273",
-   "title": "Backend Engineer",
-   "company": "Coralogix",
-   "location": "Ramat Gan",
-   "exp": 5,
-   "posted": "2026-11-26",
-   "url": "https://www.linkedin.com/jobs/view/4495266619/",
-   "field": "Software Engineering",
-   "language": ""
-  },
-  {
-   "id": "89259",
-   "title": "Backend Engineer",
-   "company": "LSports",
-   "location": "Ashkelon",
-   "exp": 5,
-   "posted": "2026-11-26",
-   "url": "https://www.lsports.eu/careers/backend-engineer",
-   "field": "Software Engineering",
-   "language": ""
-  },
-  {
-   "id": "89006",
-   "title": "Senior AI and LLM Solutions Software Engineer",
-   "company": "NVIDIA",
-   "location": "Yokne'am",
-   "exp": 5,
-   "posted": "2026-11-26",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/en-GB/NVIDIAExternalCareerSite/job/Israel-Yokneam/Senior-AI-and-LLM-Solutions-Software-Engineer_JR2029870?locationHierarchy1=2fcb99c455831013ea52bbe14cf9326c",
-   "field": "Software Engineering",
    "language": ""
   }
  ]
