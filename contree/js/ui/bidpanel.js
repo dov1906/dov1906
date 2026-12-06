@@ -49,20 +49,30 @@ export class BidPanel {
   holdRepeat(btn, dir) {
     let t = null;
     const stop = () => { clearTimeout(t); clearInterval(t); t = null; };
+    // Le défilement s'arrête au relâché, où qu'il ait lieu (un bouton devenu inactif ne reçoit plus pointerup),
+    // et dès qu'on atteint une borne.
+    const tick = () => { if (!this.step(dir)) stop(); };
     btn.addEventListener('pointerdown', (e) => {
+      if (e.button > 0) return;
       e.preventDefault();
-      this.step(dir);
       stop();
-      t = setTimeout(() => { t = setInterval(() => this.step(dir), 110); }, 380);
+      if (!this.step(dir)) return;
+      t = setTimeout(() => { t = setInterval(tick, 110); }, 380);
     });
-    for (const ev of ['pointerup', 'pointerleave', 'pointercancel']) btn.addEventListener(ev, stop);
+    for (const ev of ['pointerup', 'pointercancel', 'blur']) window.addEventListener(ev, stop);
+    btn.addEventListener('pointerleave', stop);
+    btn.addEventListener('contextmenu', (e) => e.preventDefault());
     btn.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); this.step(dir); } });
   }
 
+  /** Avance d'un cran ; renvoie false si on est déjà à la borne. */
   step(dir) {
-    if (!this.values.length) return;
-    this.index = Math.max(0, Math.min(this.values.length - 1, this.index + dir));
+    if (!this.values.length) return false;
+    const i = Math.max(0, Math.min(this.values.length - 1, this.index + dir));
+    if (i === this.index) return false;
+    this.index = i;
     this.render();
+    return true;
   }
 
   get value() { return this.values[this.index] ?? null; }

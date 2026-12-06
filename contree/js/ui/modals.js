@@ -125,7 +125,7 @@ export function showScoreSheet(v, mySeat) {
     h('td.num.them', String(r.score[1 - my]))));
   const content = h('div',
     h('h2', 'Feuille de marque'),
-    h('div.sub', v.config.deals ? `Défi en ${v.config.deals.length} donne${v.config.deals.length > 1 ? 's' : ''}` : `Partie en ${v.config.target} points`),
+    h('div.sub', v.config.series ? `Défi en ${v.config.series} donne${v.config.series > 1 ? 's' : ''}` : `Partie en ${v.config.target} points`),
     v.history.length ? h('table.grid.score-table',
       h('thead', h('tr', h('th', '#'), h('th', 'Contrat'), h('th', ''), h('th.num.us', 'Nous'), h('th.num.them', 'Eux'))),
       h('tbody', ...rows,
