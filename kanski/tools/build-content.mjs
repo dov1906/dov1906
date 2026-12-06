@@ -35,16 +35,22 @@ async function encrypt(obj, name) {
 
 // Blocs du parcours (le pilote ne contient que le glaucome ; les autres s'affichent « bientôt »)
 const BLOCS = [
-  { id: 'bases', titre: "Bases de l'examen", sousTitre: 'Chapitre 1 · techniques d\'examen' },
-  { id: 'annexes', titre: 'Annexes et orbite', sousTitre: 'Paupières, lacrymal, orbite', prevu: 71 },
-  { id: 'surface', titre: 'Surface oculaire', sousTitre: 'Chapitres 5 et 6 · sécheresse, conjonctive (cornée à venir)' },
+  { id: 'bases', titre: "Bases de l'examen", sousTitre: "Chapitre 1 · techniques d'examen" },
+  { id: 'paupieres', titre: 'Paupières', sousTitre: 'Chapitre 2' },
+  { id: 'orbite', titre: 'Voies lacrymales et orbite', sousTitre: 'Chapitres 3 et 4' },
+  { id: 'surface', titre: 'Surface oculaire', sousTitre: 'Chapitres 5 et 6 · sécheresse, conjonctive' },
+  { id: 'cornee', titre: 'Cornée et sclère', sousTitre: 'Chapitres 7 à 9 · cornée, chirurgie réfractive, sclère' },
   { id: 'cristallin', titre: 'Cristallin', sousTitre: 'Chapitre 10 · cataracte et chirurgie' },
   { id: 'glaucome', titre: 'Glaucome', sousTitre: 'Chapitre 11' },
-  { id: 'uveites', titre: 'Uvéites', sousTitre: 'Chapitre 12', prevu: 45 },
-  { id: 'retine-med', titre: 'Rétine médicale', sousTitre: 'Vasculaire, macula, dystrophies', prevu: 84 },
-  { id: 'retine-chir', titre: 'Rétine chirurgicale', sousTitre: 'Décollement, vitré, traumatologie', prevu: 30 },
-  { id: 'neuro', titre: 'Neuro-ophtalmologie', sousTitre: 'Et strabisme', prevu: 62 },
-  { id: 'tumeurs', titre: 'Tumeurs et médicaments', sousTitre: 'Chapitres 20 et 21', prevu: 38 },
+  { id: 'uveites', titre: 'Uvéites', sousTitre: 'Chapitre 12' },
+  { id: 'retine-vasc', titre: 'Rétine vasculaire', sousTitre: 'Chapitre 13 · diabète, occlusions, prématurité' },
+  { id: 'macula', titre: 'Macula', sousTitre: 'Chapitre 14 · DMLA et maculopathies acquises' },
+  { id: 'dystrophies', titre: 'Dystrophies rétiniennes', sousTitre: 'Chapitre 15 · formes héréditaires' },
+  { id: 'retine-chir', titre: 'Décollement de rétine et vitré', sousTitre: 'Chapitres 16 et 17' },
+  { id: 'strabisme', titre: 'Strabisme', sousTitre: 'Chapitre 18' },
+  { id: 'neuro', titre: 'Neuro-ophtalmologie', sousTitre: 'Chapitre 19' },
+  { id: 'tumeurs', titre: 'Tumeurs et médicaments', sousTitre: 'Chapitres 20 et 21 · tumeurs, effets des traitements' },
+  { id: 'trauma', titre: 'Traumatologie', sousTitre: 'Chapitre 22' },
 ];
 
 // Emplacement des figures : num -> { page, box: [x0, y0, x1, y1] en points, origine en haut à gauche }
