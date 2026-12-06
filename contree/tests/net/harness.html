@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head><meta charset="utf-8"><title>Harnais réseau</title></head>
+<body>
+<pre id="log"></pre>
+<script type="module">
+import { createRoom, joinRoom } from '../../js/net/room.js';
+
+const q = new URLSearchParams(location.search);
+const role = q.get('role');
+const code = q.get('code');
+const id = q.get('id') || role;
+const log = (...a) => { document.getElementById('log').textContent += a.join(' ') + '\n'; };
+const ai = { decide: async (v) => v.legal.find((a) => a.type === 'pass') || v.legal[0] };
+const net = window.__net = { role, status: null, lobby: null, view: null, views: 0, reactions: [] };
+
+if (role === 'host') {
+  const room = await createRoom({ code, playerId: id, name: 'Hôte', ai, hostOptions: { pace: { bid: 30, play: 30, trickPause: 30, dealPause: 30 } } });
+  net.room = room;
+  room.connection.on('status', (s) => { net.status = s; });
+  room.connection.on('lobby', (l) => { net.lobby = l; });
+  let busy = false;
+  room.connection.on('view', async (v) => {
+    net.view = v; net.views++;
+    if (busy || q.get('autoplay') === '0') return;
+    busy = true;
+    await new Promise((r) => setTimeout(r, 20));
+    const cur = room.connection.current();
+    if (cur && cur.legal.length) {
+      const open = cur.phase === 'bidding' && !cur.bidding.highest && cur.legal.find((a) => a.type === 'bid' && a.value === 80);
+      room.connection.act(open || cur.legal.find((a) => a.type === 'pass') || cur.legal[0]);
+    } else if (cur && cur.phase === 'handEnd' && cur.awaitingReady.includes(cur.seat)) room.connection.ready();
+    busy = false;
+  });
+  log('hôte prêt', room.code);
+} else {
+  const c = await joinRoom(code, { playerId: id, name: 'Client ' + id });
+  net.client = c;
+  c.on('status', (s) => { net.status = s; log('statut', JSON.stringify(s)); });
+  c.on('lobby', (l) => { net.lobby = l; });
+  c.on('view', (v) => { net.view = v; net.views++; });
+  c.on('reaction', (r) => net.reactions.push(r));
+  log('client prêt');
+}
+</script>
+</body>
+</html>

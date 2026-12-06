@@ -1,0 +1,9 @@
+{
+  "name": "contree",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/engine/*.test.js tests/ai/*.test.js tests/net/*.test.js",
+    "serve": "node tools/serve.js"
+  }
+}
