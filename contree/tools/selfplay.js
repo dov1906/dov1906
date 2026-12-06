@@ -19,7 +19,10 @@ function playHand(seed, levels, budget, aiSeed) {
     const seat = currentActor(state);
     const view = viewFor(state, seat);
     const spec = levels[seat & 1];
-    const [lvl, ...mods] = spec.split(':');
+    // spec : niveau[:mN] ou enchères>jeu (ex. expert>confirme) pour isoler les enchères
+    const [lvlSpec, ...mods] = spec.split(':');
+    const [bidLvl, playLvl = bidLvl] = lvlSpec.split('>');
+    const lvl = state.phase === 'bidding' ? bidLvl : playLvl;
     const extra = {};
     for (const m of mods) if (m.startsWith('m')) extra.margin = Number(m.slice(1));
     const t0 = performance.now();

@@ -5,6 +5,7 @@ import { cardPoints, rankStrength } from '../engine/cards.js';
 
 export const SUIT_MASK = [0xff, 0xff00, 0xff0000, 0xff000000 | 0];
 const INF = 1 << 20;
+export const ABORT = new Error('limite de nœuds atteinte');
 
 const lowBitIndex = (m) => 31 - Math.clz32(m & -m);
 
@@ -49,6 +50,7 @@ export class Solver {
     this.ttVal = new Int32Array(1 << this.ttBits);
     this.gen = 1;
     this.nodes = 0;
+    this.nodeLimit = Infinity;
     this.eqUp = new Int32Array(32);
     // tampons de tri par profondeur
     this.buf = Array.from({ length: 40 }, () => new Int32Array(8));
@@ -153,7 +155,7 @@ export class Solver {
     const h = this.h;
     const remaining = h[0] | h[1] | h[2] | h[3];
     if (remaining === 0) return 0;
-    this.nodes++;
+    if (++this.nodes > this.nodeLimit) throw ABORT;
     if (popcount(remaining) === 4) return this.lastTrick(leader);
     const slot = this.ttSlot(remaining, leader);
     const hit = this.ttGen[slot] === this.gen && this.ttKey[slot] === remaining && (this.ttVal[slot] >>> 29) === leader;
@@ -317,7 +319,7 @@ export class Solver {
    * Retourne [{ card, value }] où value = valeur pour maxTeam des cartes restantes
    * (pli en cours compris).
    */
-  evaluateMoves(hands, trick, seat, onlyCards = null) {
+  evaluateMoves(hands, trick, seat, onlyCards = null, window = 0) {
     this.setHands(hands);
     const pos = trick.length;
     let led = -1, winSeat = -1, winCard = -1, hiTrump = -1, tpts = 0;
@@ -328,15 +330,35 @@ export class Solver {
       tpts += this.pts[t.card];
     }
     const legal = this.legalMask(seat, pos, led, winSeat, hiTrump);
+    // Ordre : le coup le plus prometteur d'abord, pour que la fenêtre serve.
+    let order;
+    if (pos === 0) {
+      const n = this.orderLead(seat, 39, -1);
+      order = Array.from(this.buf[39].subarray(0, n));
+      // orderLead ignore les cartes équivalentes : les rajouter en fin de liste
+      for (const c of cardsOf(legal)) if (!order.includes(c)) order.push(c);
+    } else {
+      const n = this.orderFollow(legal, seat, led, winSeat, winCard, 39);
+      order = Array.from(this.buf[39].subarray(0, n));
+      for (const c of cardsOf(legal)) if (!order.includes(c)) order.push(c);
+    }
+    const maxing = (seat & 1) === this.maxTeam;
     const res = [];
-    for (const c of cardsOf(legal)) {
+    let best = null;
+    for (const c of order) {
       if (onlyCards && !onlyCards.includes(c)) continue;
-      res.push({ card: c, value: this.valueAfter(seat, c, pos, led, winSeat, winCard, hiTrump, tpts) });
+      let alpha = -INF, beta = INF;
+      if (window > 0 && best !== null) {
+        if (maxing) alpha = best - window; else beta = best + window;
+      }
+      const v = this.valueAfter(seat, c, pos, led, winSeat, winCard, hiTrump, tpts, alpha, beta);
+      res.push({ card: c, value: v });
+      if (best === null || (maxing ? v > best : v < best)) best = v;
     }
     return res;
   }
 
-  valueAfter(seat, c, pos, led, winSeat, winCard, hiTrump, tpts) {
+  valueAfter(seat, c, pos, led, winSeat, winCard, hiTrump, tpts, alpha = -INF, beta = INF) {
     const h = this.h;
     const tr = this.trump;
     if (pos === 0) { led = c >> 3; winSeat = seat; winCard = c; hiTrump = (c >> 3) === tr ? c : -1; }
@@ -350,9 +372,9 @@ export class Solver {
     if (pos === 3) {
       const last = (h[0] | h[1] | h[2] | h[3]) === 0;
       const g = this.trickValue(winSeat, np, last);
-      v = g + this.search(winSeat, -INF, INF, 0);
+      v = g + this.search(winSeat, alpha - g, beta - g, 0);
     } else {
-      v = this.follow(pos + 1, (seat + 1) & 3, led, winSeat, winCard, hiTrump, np, -INF, INF, 0);
+      v = this.follow(pos + 1, (seat + 1) & 3, led, winSeat, winCard, hiTrump, np, alpha, beta, 0);
     }
     h[seat] ^= 1 << c;
     return v;

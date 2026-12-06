@@ -1,7 +1,7 @@
 // Niveau Expert : Monte-Carlo à information parfaite (PIMC).
 // Tirage de mondes compatibles avec ce qui est connu, résolution exacte de chacun,
 // choix du coup qui maximise l'espérance de l'écart de score de la donne.
-import { Solver, maskOf } from './solver.js';
+import { Solver, maskOf, ABORT } from './solver.js';
 import { analyse } from './knowledge.js';
 import { sampleWorlds } from './sampler.js';
 import { bidLikelihood, hasBeloteIn } from './bidding.js';
@@ -10,6 +10,11 @@ import { teamOf, cardPoints, suitOf, rankOf, RK, RQ } from '../engine/cards.js';
 import { RULES, CAPOT, GENERALE } from '../engine/ruleset.js';
 
 const now = () => (typeof performance !== 'undefined' ? performance.now() : Date.now());
+
+// Fenêtre autour du meilleur coup : au-delà, un coup est simplement « nettement moins bon ».
+export const ROOT_WINDOW = 36;
+// Ordre de grandeur de la vitesse du solveur (nœuds par milliseconde, ordinateur de bureau).
+const NODES_PER_MS = 25000;
 
 let sharedSolver = null;
 const solver = () => (sharedSolver ||= new Solver());
@@ -92,6 +97,7 @@ export function expertPlay(view, rng, budgetMs = 900) {
   const cache = new Map();
 
   const minWorlds = 4;
+  let aborted = 0;
   const hardCap = budgetMs * 2.2;
   const enough = () => {
     const el = now() - t0;
@@ -102,7 +108,18 @@ export function expertPlay(view, rng, budgetMs = 900) {
     for (const hands of batch) {
       let res = cache.get(hands);
       if (!res) {
-        res = sv.evaluateMoves(hands.map(maskOf), view.play.trick, view.seat);
+        // Un monde ne doit pas dépasser ~1 budget à lui seul.
+        sv.nodes = 0;
+        sv.nodeLimit = Math.max(200000, budgetMs * NODES_PER_MS);
+        try {
+          res = sv.evaluateMoves(hands.map(maskOf), view.play.trick, view.seat, null, mode === 'points' ? ROOT_WINDOW : 0);
+        } catch (e) {
+          if (e !== ABORT) throw e;
+          res = null;
+        } finally {
+          sv.nodeLimit = Infinity;
+        }
+        if (!res) { aborted++; if (aborted >= 2) break; continue; }
         cache.set(hands, res);
       }
       const belTeam = mode === 'points' ? beloteTeamIn(view, k, hands) : -1;
@@ -125,8 +142,9 @@ export function expertPlay(view, rng, budgetMs = 900) {
       worlds++;
       if (enough() || worlds >= maxWorlds) break;
     }
-    if (tricksLeft === 1) break;
+    if (tricksLeft === 1 || aborted >= 2) break;
   }
+  if (worlds === 0) return pick(heur);
 
   let best = cards[0], bestU = -Infinity;
   for (const x of cards) {
@@ -147,10 +165,11 @@ function biddingKnowledge(view) {
   return k;
 }
 
-export const DD_BIAS = 6; // optimisme du double mort pour le camp qui annonce
+export const DD_BIAS = 6;
+ // optimisme du double mort pour le camp qui annonce
 
 /** Estimation Monte-Carlo des points de mon équipe avec l'atout `suit`. */
-export function mcEstimate(view, rng, suit, n = 10, budgetMs = 350) {
+export function mcEstimate(view, rng, suit, n = 10, budgetMs = 250) {
   const t0 = now();
   const k = biddingKnowledge(view);
   const like = (hands) => {
@@ -165,16 +184,17 @@ export function mcEstimate(view, rng, suit, n = 10, budgetMs = 350) {
   let tot = 0, cnt = 0;
   for (const hands of worlds) {
     sv.setup(suit, myTeam, 'points');
-    tot += sv.solve(hands.map(maskOf), leader);
-    cnt++;
-    if (cnt >= 4 && now() - t0 > budgetMs) break;
+    const v = boundedSolve(sv, hands, leader, budgetMs);
+    if (v !== null) { tot += v; cnt++; }
+    if (now() - t0 > budgetMs) break;
   }
+  if (cnt < 3) return null;
   const bel = hasBeloteIn(view.hand, suit) ? RULES.beloteValue : 0;
   return tot / cnt + bel - DD_BIAS;
 }
 
 /** Probabilité que mon équipe fasse tous les plis avec l'atout `suit`. */
-export function capotProbability(view, rng, suit, n = 10, budgetMs = 250) {
+export function capotProbability(view, rng, suit, n = 10, budgetMs = 200) {
   const t0 = now();
   const k = biddingKnowledge(view);
   const worlds = sampleWorlds(k, rng, n);
@@ -184,11 +204,24 @@ export function capotProbability(view, rng, suit, n = 10, budgetMs = 250) {
   let ok = 0, cnt = 0;
   for (const hands of worlds) {
     sv.setup(suit, myTeam, 'tricks');
-    if (sv.solve(hands.map(maskOf), leader) === 8) ok++;
-    cnt++;
-    if (cnt >= 4 && now() - t0 > budgetMs) break;
+    const v = boundedSolve(sv, hands, leader, budgetMs);
+    if (v !== null) { cnt++; if (v === 8) ok++; }
+    if (now() - t0 > budgetMs) break;
   }
-  return ok / cnt;
+  return cnt >= 3 ? ok / cnt : 0;
+}
+
+function boundedSolve(sv, hands, leader, budgetMs) {
+  sv.nodes = 0;
+  sv.nodeLimit = Math.max(100000, budgetMs * NODES_PER_MS * 0.5);
+  try {
+    return sv.solve(hands.map(maskOf), leader);
+  } catch (e) {
+    if (e !== ABORT) throw e;
+    return null;
+  } finally {
+    sv.nodeLimit = Infinity;
+  }
 }
 
 export { cardPoints, suitOf, rankOf };
