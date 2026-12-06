@@ -116,7 +116,7 @@ export function defiResult({ header, run, record, go, onReplay }) {
   const render = () => {
     const r = run ? run.r : record;
     const p = run ? run.pending() : { analyses: 0, refs: 0 };
-    if (run && !p.analyses && !p.refs && !r.finished) { run.finish(); return; } // finish() rappelle render
+    if (run && !p.analyses && !p.refs && !r.finished) run.finish(); // archive la série (et rappelle render si abonné)
     const s = r.summary || summarize(r.hands.filter((x) => x.diff !== null));
     const waiting = p.analyses + p.refs > 0;
     const lvl = levelOf(s);
