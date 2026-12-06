@@ -643,7 +643,7 @@ table.grid td.num, table.grid th.num { text-align: right; font-variant-numeric: 
 @keyframes spin { to { transform: rotate(360deg); } }
 
 .defi-level .big { font-family: var(--serif); font-size: 2.3rem; font-weight: 700; color: var(--accent); margin: 2px 0 4px; }
-.defi-scale { position: relative; margin: 36px 6px 34px; }
+.defi-scale { position: relative; margin: 36px 6px 48px; }
 .defi-scale .bar { height: 10px; border-radius: 99px; background: linear-gradient(90deg, #3ccf7a, #f2c14e 45%, #e5484d); opacity: .85; }
 .defi-scale .fill { display: none; }
 .defi-scale .marks span {
@@ -653,6 +653,8 @@ table.grid td.num, table.grid th.num { text-align: right; font-variant-numeric: 
 .defi-scale .marks span::before {
   content: ""; position: absolute; left: 50%; top: -18px; width: 2px; height: 14px; background: rgba(255, 255, 255, .55);
 }
+.defi-scale .marks span.low { top: 30px; }
+.defi-scale .marks span.low::before { top: -34px; height: 30px; }
 .defi-scale .you {
   position: absolute; top: -26px; transform: translateX(-50%);
   background: #fff; color: #16161d; font-weight: 800; font-size: .78rem;

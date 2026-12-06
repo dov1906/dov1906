@@ -1,5 +1,5 @@
 // Calibrage de la note du défi : chaque niveau d'IA joue à la place du joueur (siège 0), avec
-// des Experts aux trois autres places, et on mesure exactement ce que mesure le défi :
+// des Experts (humains, sans simulation) aux trois autres places, et on mesure exactement ce que mesure le défi :
 // points perdus par donne (analyse Expert de chaque carte) et écart duplicate avec l'Expert.
 // Usage : node tools/defi-calibrate.js [donnes=60] [budgetBotsMs=250] [budgetAnalyseMs=400] [threads=4]
 import { Worker, isMainThread, parentPort, workerData } from 'node:worker_threads';
@@ -7,17 +7,17 @@ import { fileURLToPath } from 'node:url';
 import { decideSync, analyzeSync } from '../js/ai/brain.js';
 import { playDealSync, seriesDeals, summarize, handDiff } from '../js/defi/core.js';
 
-const LEVELS = ['debutant', 'confirme', 'expert'];
+const LEVELS = ['debutant', 'confirme', 'expert', 'machine'];
 
 function runDeal(deal, i, botMs, anMs) {
-  const bot = (v, seat, tag) => decideSync(v, 'expert', { budgetMs: botMs, rng: `${tag}-${i}-${seat}-${v.handNo}-${v.play?.tricks.length ?? 'b'}-${v.play?.trick.length ?? v.bidding?.history.length}` });
+  const bot = (v, seat, tag) => decideSync(v, 'expert', { rng: `${tag}-${i}-${seat}-${v.handNo}-${v.play?.tricks.length ?? 'b'}-${v.play?.trick.length ?? v.bidding?.history.length}` });
   const ref = handDiff(playDealSync(deal, (v, seat) => bot(v, seat, 'ref')));
   const out = { ref, levels: {} };
   for (const lvl of LEVELS) {
     const decisions = [];
     const res = playDealSync(deal, (v, seat) => {
       if (seat !== 0) return bot(v, seat, 'ref');
-      const a = lvl === 'expert' ? bot(v, seat, 'me') : decideSync(v, lvl, { rng: `me-${i}-${v.play?.tricks.length}` });
+      const a = lvl === 'expert' ? bot(v, seat, 'me') : decideSync(v, lvl, { budgetMs: botMs, rng: `me-${i}-${v.play?.tricks.length}` });
       if (v.legal.length > 1) decisions.push({ phase: v.phase, action: a, analysis: analyzeSync(v, { budgetMs: anMs, rng: `an-${i}` }) });
       return a;
     });

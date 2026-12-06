@@ -1,4 +1,4 @@
-// Écrans du défi : choix de la série, résultat, revue coup par coup avec l'avis de l'Expert.
+// Écrans du défi : choix de la série, résultat, revue coup par coup avec l'analyse.
 import { h, toast } from '../ui/dom.js';
 import { cardUrl, suitColor, SUIT_PATHS } from '../ui/cards-svg.js';
 import { getSettings } from '../ui/settings.js';
@@ -44,8 +44,8 @@ export function defiMenu({ header, onStart, onResume, onAbandon, go }) {
       header('Défis'),
       h('div.card-panel.defi-intro',
         h('p', 'Les ', h('b', 'mêmes cartes pour tout le monde'), ' aujourd\'hui. Tu joues avec un partenaire Expert contre deux Experts.'),
-        h('p', 'Pendant que tu joues, l\'Expert ', h('b', 'rejoue chaque donne à ta place'), ' et ', h('b', 'analyse chacun de tes coups'),
-          ' : à la fin, tu as ta note, et tu vois coup par coup ce qu\'il aurait fait. Tu peux lui dire quand il se trompe.')),
+        h('p', 'Pendant que tu joues, l\'Expert ', h('b', 'rejoue chaque donne à ta place'), ' et l\'analyse (le calcul de la Machine) ', h('b', 'juge chacun de tes coups'),
+          ' : à la fin, tu as ta note, et tu vois coup par coup ce qui rapportait le plus. Tu peux dire quand l\'analyse se trompe.')),
       run ? h('div.card-panel',
         h('h2', played(run) >= run.n ? 'Série terminée, analyse à finir' : 'Défi en cours'),
         h('p.muted', `${run.n === 1 ? 'Problème' : run.key.startsWith('libre') ? 'Entraînement' : 'Défi'} du ${dateLabel(run.key)} · ${played(run)}/${run.n} donne${run.n > 1 ? 's' : ''} jouée${run.n > 1 ? 's' : ''}`),
@@ -74,9 +74,9 @@ export function defiMenu({ header, onStart, onResume, onAbandon, go }) {
         h('p.muted.small', 'En gris : séries d\'entraînement ou défi rejoué (non comptés).')) : null,
       h('div.card-panel',
         h('h2', 'Comment est calculée la note'),
-        h('p.small', h('b', 'Points perdus par donne'), ' : à chaque carte que tu joues, l\'Expert simule des centaines de répartitions possibles des cartes cachées et estime ce que rapporte chaque carte. Si une autre carte rapportait en moyenne 12 points de plus, tu perds 12 points sur ce coup.'),
+        h('p.small', h('b', 'Points perdus par donne'), ' : à chaque carte que tu joues, l\'analyse (le calcul de la Machine, qui ne joue pas contre toi) simule des centaines de répartitions possibles des cartes cachées et estime ce que rapporte chaque carte. Si une autre carte rapportait en moyenne 12 points de plus, tu perds 12 points sur ce coup.'),
         h('p.small', h('b', 'vs Expert'), ' : l\'Expert rejoue les mêmes donnes à ta place ; on compare vos scores. Cette mesure inclut les enchères, mais varie beaucoup sur peu de donnes.'),
-        h('p.small', `Repères mesurés sur 120 donnes : l'IA Expert perd ${LEVEL_REFS.expert} pts/donne (c'est le bruit de la mesure : deux tirages de l'Expert ne jouent pas toujours pareil), l'IA Confirmé ${LEVEL_REFS.confirme}, l'IA Débutant ${LEVEL_REFS.debutant}.`),
+        h('p.small', `Repères mesurés sur 120 donnes : la Machine perd ${LEVEL_REFS.machine} pts/donne (c'est le bruit de la mesure : deux tirages ne jouent pas toujours pareil), l'IA Expert ${LEVEL_REFS.expert}, l'IA Confirmé ${LEVEL_REFS.confirme}, l'IA Débutant ${LEVEL_REFS.debutant}. L'Expert joue en humain : il gagne plus de points que le Confirmé, sans jouer comme la Machine.`),
         h('p.small', 'Niveaux : ', LEVELS.slice(0, 4).map((l) => `${l.label} ≤ ${l.max}`).join(' · '), ' pts perdus/donne, Débutant au-delà.'),
         notesCount() ? h('button.btn.block', { on: { click: () => exportNotes() } }, `Envoyer mes remarques à Claude (${notesCount()})`) : null)));
   return el;
@@ -108,7 +108,7 @@ export function defiResult({ header, run, record, go, onReplay }) {
     header(r0.n === 1 ? 'Problème du jour' : r0.key.startsWith('libre') ? 'Série d\'entraînement' : `Défi du ${dateLabel(r0.key)}`, '#/defi'),
     status, level, metrics,
     h('div.actions',
-      h('button.btn.primary.block', { on: { click: () => go('#/defi/revue') } }, 'Revoir mes coups avec l\'Expert'),
+      h('button.btn.primary.block', { on: { click: () => go('#/defi/revue') } }, 'Revoir mes coups avec l\'analyse'),
       shareBtn,
       onReplay && r0.n > 0 ? h('button.btn.block', { on: { click: onReplay } }, 'Rejouer cette série (non classée)') : null,
       h('button.btn.block', { on: { click: () => go('#/defi') } }, 'Retour aux défis')));
@@ -127,7 +127,7 @@ export function defiResult({ header, run, record, go, onReplay }) {
     shareBtn.style.display = waiting ? 'none' : '';
     replace(status, waiting ? h('div.card-panel.center',
       h('div.spinner'),
-      h('p', 'L\'Expert termine son analyse…'),
+      h('p', 'Analyse de tes coups en cours…'),
       h('p.muted.small', [p.analyses ? `${p.analyses} coup${p.analyses > 1 ? 's' : ''} à analyser` : null, p.refs ? `${p.refs} donne${p.refs > 1 ? 's' : ''} à rejouer à ta place` : null].filter(Boolean).join(' · ')),
       h('p.muted.small', 'Tu peux déjà revoir tes coups : les analyses arrivent au fur et à mesure.')) : null);
     replace(level, h('div.card-panel.center.defi-level',
@@ -138,7 +138,7 @@ export function defiResult({ header, run, record, go, onReplay }) {
     replace(metrics, h('div.card-panel',
       h('table.grid.defi-metrics', h('tbody',
         metric('Points perdus au jeu de la carte', `${fmt(s.lossPerHand)} / donne`, `${plural(s.plays, 'coup')} analysé${s.plays > 1 ? 's' : ''}`),
-        metric('Cartes jouées comme l\'Expert', pct(s.playAgree), s.bigMistakes ? `${s.bigMistakes} grosse${s.bigMistakes > 1 ? 's' : ''} erreur${s.bigMistakes > 1 ? 's' : ''} (≥ 20 pts)` : 'aucune grosse erreur'),
+        metric('Cartes jouées comme l\'analyse', pct(s.playAgree), s.bigMistakes ? `${s.bigMistakes} grosse${s.bigMistakes > 1 ? 's' : ''} erreur${s.bigMistakes > 1 ? 's' : ''} (≥ 20 pts)` : 'aucune grosse erreur'),
         metric('Enchères comme l\'Expert', pct(s.bidAgree), plural(s.bids, 'décision')),
         metric('Ton score (ton équipe − l\'autre)', signed(s.diff), `sur ${s.hands} donne${s.hands > 1 ? 's' : ''}`),
         metric('L\'Expert à ta place', s.refHands ? signed(s.ref) : '…', s.refHands ? `écart ${signed(s.dup, 1)} pts / donne` : 'en cours'))),
@@ -167,10 +167,10 @@ export function defiReview({ header, run, record, go }) {
       h('button', { 'aria-pressed': String(all), on: { click: () => { all = true; full(); } } }, 'Tous mes coups'));
     blocks = r.hands.map((hd, i) => ({ sig: sig(hd), el: handBlock(r, hd, i, all) || h('div') }));
     replace(box,
-      header('Revue avec l\'Expert', run ? '#/defi/resultat' : '#/defi'),
+      header('Revue de tes coups', run ? '#/defi/resultat' : '#/defi'),
       h('div.card-panel',
-        h('p.small', 'Pour chaque coup où tu t\'écartes de l\'Expert : ce qu\'il aurait joué et combien ça vaut en moyenne. ',
-          'S\'il se trompe, dis-le (bouton ', h('b', 'L\'Expert se trompe'), ') et explique pourquoi : tes remarques servent à l\'améliorer.'),
+        h('p.small', 'Pour chaque coup où tu t\'écartes de l\'analyse : la carte qui rapportait le plus et combien ça vaut en moyenne. ',
+          'Si elle se trompe, dis-le (bouton ', h('b', 'L\'analyse se trompe'), ') et explique pourquoi : tes remarques servent à régler les IA.'),
         toggle,
         h('button.btn.block', { style: { marginTop: '10px' }, on: { click: () => exportNotes(r) } }, 'Envoyer mes remarques à Claude')),
       ...blocks.map((b) => b.el));
@@ -213,9 +213,10 @@ function scale(x) {
   return h('div.defi-scale',
     h('div.bar', h('div.fill', { style: { width: pos(x) } })),
     h('div.marks',
-      h('span', { style: { left: pos(LEVEL_REFS.expert) } }, 'IA Expert'),
+      h('span', { style: { left: pos(LEVEL_REFS.machine) } }, 'Machine'),
+      h('span.low', { style: { left: pos(LEVEL_REFS.expert) } }, 'IA Expert'),
       h('span', { style: { left: pos(LEVEL_REFS.confirme) } }, 'IA Confirmé'),
-      h('span', { style: { left: pos(LEVEL_REFS.debutant) } }, 'IA Débutant')),
+      h('span.low', { style: { left: pos(LEVEL_REFS.debutant) } }, 'IA Débutant')),
     h('div.you', { style: { left: pos(x) } }, 'toi'));
 }
 
@@ -225,7 +226,7 @@ async function share(r, s, lvl) {
   const text = [
     `Contrée — ${title}`,
     `Niveau : ${lvl.label}`,
-    `Points perdus : ${fmt(s.lossPerHand)} / donne · cartes comme l'Expert ${pct(s.playAgree)}`,
+    `Points perdus : ${fmt(s.lossPerHand)} / donne · cartes comme l'analyse ${pct(s.playAgree)}`,
     s.dup !== null ? `Face à l'Expert à ma place : ${signed(s.dup, 1)} pts / donne` : null,
     url,
   ].filter(Boolean).join('\n');
@@ -260,7 +261,7 @@ function handBlock(r, hd, i, all) {
     h('h2', `Donne ${i + 1}`),
     h('div.small', { html: `${contract} · toi : <b>${signed(hd.diff)}</b>` }),
     h('div.small.muted', { html: refLine }),
-    items.length ? items : h('p.muted.small', hd.decisions.some((d) => !d.analysis && !d.forced) ? 'Analyse en cours…' : 'Aucun écart avec l\'Expert sur cette donne. 👌'));
+    items.length ? items : h('p.muted.small', hd.decisions.some((d) => !d.analysis && !d.forced) ? 'Analyse en cours…' : 'Aucun écart avec l\'analyse sur cette donne. 👌'));
 }
 
 function decisionCard(r, i, j, d, loss, differs) {
@@ -286,13 +287,13 @@ function decisionCard(r, i, j, d, loss, differs) {
   const hand = h('div.hand-row', ...sortHand(v.hand, trump).map((c) => {
     const mine = d.action.type === 'play' && d.action.card === c;
     const exp = best?.type === 'play' && best.card === c;
-    return miniCard(c, [mine && !exp ? 'mine' : '', exp ? 'best' : ''].filter(Boolean).join('.'), exp ? 'Expert' : mine ? 'toi' : null);
+    return miniCard(c, [mine && !exp ? 'mine' : '', exp ? 'best' : ''].filter(Boolean).join('.'), exp ? 'analyse' : mine ? 'toi' : null);
   }));
   let verdict;
   if (!a) verdict = h('p.muted.small', 'Analyse en cours…');
-  else if (a.failed || !best) verdict = h('p.muted.small', 'L\'Expert n\'a pas pu analyser ce coup.');
-  else if (!differs) verdict = h('p.small.ok', { html: `Tu as joué comme l'Expert : <b>${actionHtml(d.action)}</b>.` });
-  else if (d.phase === 'playing') verdict = h('p.small', { html: `Tu as joué <b>${actionHtml(d.action)}</b> · l'Expert préfère <b>${actionHtml(best)}</b>, environ <b class="bad">${fmt(loss, 0)} pts</b> de mieux en moyenne.` });
+  else if (a.failed || !best) verdict = h('p.muted.small', 'Ce coup n\'a pas pu être analysé.');
+  else if (!differs) verdict = h('p.small.ok', { html: `Tu as joué comme l'analyse : <b>${actionHtml(d.action)}</b>.` });
+  else if (d.phase === 'playing') verdict = h('p.small', { html: `Tu as joué <b>${actionHtml(d.action)}</b> · l'analyse préfère <b>${actionHtml(best)}</b>, environ <b class="bad">${fmt(loss, 0)} pts</b> de mieux en moyenne.` });
   else verdict = h('p.small', { html: `Tu as choisi de <b>${actionHtml(d.action)}</b> · l'Expert aurait choisi de <b>${actionHtml(best)}</b>.` });
   const values = d.phase === 'playing' && a?.values?.length > 1 ? h('div.values',
     ...a.values.filter((x, k) => k < 4 || x.card === d.action.card || x.card === best?.card).map((x) => h('span' + (x.card === d.action.card ? '.mine' : '') + (x.card === best?.card ? '.best' : ''),
@@ -306,8 +307,8 @@ function decisionCard(r, i, j, d, loss, differs) {
     agreeBtn.setAttribute('aria-pressed', String(verdict === 'right'));
     wrongBtn.setAttribute('aria-pressed', String(verdict === 'wrong'));
   };
-  const agreeBtn = h('button', { 'aria-pressed': String(note?.verdict === 'right'), on: { click: () => setVerdict('right') } }, '👍 L\'Expert a raison');
-  const wrongBtn = h('button', { 'aria-pressed': String(note?.verdict === 'wrong'), on: { click: () => setVerdict('wrong') } }, '👎 L\'Expert se trompe');
+  const agreeBtn = h('button', { 'aria-pressed': String(note?.verdict === 'right'), on: { click: () => setVerdict('right') } }, '👍 L\'analyse a raison');
+  const wrongBtn = h('button', { 'aria-pressed': String(note?.verdict === 'wrong'), on: { click: () => setVerdict('wrong') } }, '👎 L\'analyse se trompe');
   return h('div.decision' + (differs ? '.differs' : ''),
     h('div.dtitle', h('b', title), differs && loss !== null && d.phase === 'playing' ? h('span.badge-loss', `−${fmt(loss, 0)}`) : differs ? h('span.badge-loss.bid', 'écart') : null),
     context,
@@ -334,7 +335,7 @@ export async function exportNotes(onlyRecord = null) {
     if (onlyRecord && rec !== onlyRecord) continue;
     const v = d?.view;
     items.push({
-      serie: `${key}/${size}`, donne: +i + 1, coup: +j + 1, avis: n.verdict === 'wrong' ? 'l\'Expert se trompe' : 'l\'Expert a raison', remarque: n.text || '',
+      serie: `${key}/${size}`, donne: +i + 1, coup: +j + 1, avis: n.verdict === 'wrong' ? 'l\'analyse se trompe' : 'l\'analyse a raison', remarque: n.text || '',
       ...(d ? {
         phase: d.phase,
         main: v.hand.map(cardName),
@@ -350,7 +351,7 @@ export async function exportNotes(onlyRecord = null) {
     });
   }
   if (!items.length) { toast('Aucune remarque pour l\'instant : utilise les boutons 👍 / 👎 dans la revue.'); return; }
-  const text = 'Remarques sur l\'IA Expert (Contrée)\n' + JSON.stringify({ format: 'contree-remarques', v: 1, items }, null, 1);
+  const text = 'Remarques sur les IA (Contrée)\n' + JSON.stringify({ format: 'contree-remarques', v: 1, items }, null, 1);
   try {
     await navigator.clipboard.writeText(text);
     toast('Remarques copiées : colle-les dans ta conversation avec Claude');

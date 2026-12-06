@@ -896,7 +896,7 @@ export class GameScreen {
         p.avatar.append(h('div.taker-chip', { html: `${bidLabel(v.contract.value)}${suitIcon(v.contract.suit, 10)}` }));
       }
       p.nm.textContent = name;
-      const level = pl.kind === 'bot' ? ({ debutant: 'Débutant', confirme: 'Confirmé', expert: 'Expert' }[pl.level] || 'IA') : '';
+      const level = pl.kind === 'bot' ? ({ debutant: 'Débutant', confirme: 'Confirmé', expert: 'Expert', machine: 'Machine' }[pl.level] || 'IA') : '';
       const tk = v.play && v.phase !== 'bidding' ? `<span class="tk">${tricksBy[s]} pli${tricksBy[s] > 1 ? 's' : ''}</span>` : '';
       p.meta.innerHTML = [level, tk].filter(Boolean).join(' · ') || (teamOf(s) === teamOf(this.mySeat()) ? 'Partenaire' : 'Adversaire');
       if (s === this.mySeat() && v.seat >= 0) p.meta.innerHTML = tk || 'Vous';
@@ -1036,7 +1036,7 @@ export class GameScreen {
   renderBeloteToggle() {
     const on = this.beloteOn;
     this.beloteChk.setAttribute('aria-pressed', String(on));
-    this.beloteChk.innerHTML = `<span class="box">${on ? '✓' : ''}</span><span>Annoncer la belote</span>`;
+    this.beloteChk.innerHTML = `<span class="box">${on ? '✓' : ''}</span><span>Belote</span>`;
     this.beloteChk.title = on ? 'Décocher pour jouer roi et dame sans annoncer' : 'Cocher pour annoncer belote et rebelote';
   }
 

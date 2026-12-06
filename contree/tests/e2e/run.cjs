@@ -174,7 +174,7 @@ async function defiTest(browser) {
   await pl.page.waitForSelector('.defi-level .big', { timeout: 60000 });
   for (let i = 0; i < 90 && await pl.page.$('.spinner'); i++) await sleep(1000);
   const level = (await pl.page.textContent('.defi-level .big')).trim();
-  assert.ok(['Expert', 'Très fort', 'Confirmé', 'Intermédiaire', 'Débutant'].includes(level), 'un niveau est donné');
+  assert.ok(['Machine', 'Expert', 'Confirmé', 'Intermédiaire', 'Débutant'].includes(level), 'un niveau est donné');
   const saved = await pl.page.evaluate(() => JSON.parse(localStorage.getItem('contree.defi.results') || '[]'));
   assert.equal(saved.length, 1, 'résultat enregistré');
   await pl.page.click('text=Revoir mes coups');

@@ -106,21 +106,23 @@ export function summarize(hands) {
 /**
  * Niveau estimé à partir des points perdus au jeu de la carte (la mesure la plus stable ;
  * l'écart duplicate, qui inclut les enchères, varie trop sur 10 ou 20 donnes pour noter).
- * Repères mesurés par tools/defi-calibrate.js sur 120 donnes (bots 250 ms, analyse 500 ms) :
- *   IA Expert 11,0 · IA Confirmé 30,1 · IA Débutant 49,7 points perdus par donne.
- * L'Expert lui-même « perd » ~11 points : c'est le bruit de la mesure (deux tirages différents).
+ * Repères mesurés par tools/defi-calibrate.js sur 120 donnes (bots Expert, analyse 500 ms) :
+ *   IA Machine 14,5 · IA Expert 31,2 · IA Confirmé 36,9 · IA Débutant 55,6 points perdus par donne.
+ * L'analyse est le calcul de la Machine : elle « perd » elle-même ~15 points (bruit de la mesure,
+ * deux tirages différents). L'Expert, qui joue en humain sans simuler, est plus fort que le Confirmé
+ * en points réels (+5 par donne en duplicate) mais pas beaucoup plus proche de la Machine.
  */
-export const LEVEL_REFS = { expert: 11, confirme: 30, debutant: 50 };
+export const LEVEL_REFS = { machine: 15, expert: 31, confirme: 37, debutant: 56 };
 
 export const LEVELS = [
-  { max: 14, label: 'Expert', note: 'Tu joues la carte comme l\'Expert.' },
-  { max: 22, label: 'Très fort', note: 'Très peu de points laissés en route.' },
-  { max: 34, label: 'Confirmé', note: 'Solide, avec quelques coups coûteux.' },
-  { max: 48, label: 'Intermédiaire', note: 'Des points perdus régulièrement.' },
+  { max: 20, label: 'Machine', note: 'Tu joues la carte comme le calcul de la Machine.' },
+  { max: 32, label: 'Expert', note: 'Au niveau de l\'Expert : très peu de points laissés en route.' },
+  { max: 40, label: 'Confirmé', note: 'Solide, avec quelques coups coûteux.' },
+  { max: 50, label: 'Intermédiaire', note: 'Des points perdus régulièrement.' },
   { max: Infinity, label: 'Débutant', note: 'Beaucoup de points laissés en route.' },
 ];
 
-export const SCALE_MAX = 60;
+export const SCALE_MAX = 65;
 
 export function levelOf(summary) {
   return LEVELS.find((l) => summary.lossPerHand <= l.max);

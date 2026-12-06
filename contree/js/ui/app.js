@@ -16,11 +16,20 @@ import { defiMenu, defiResult, defiReview, summaryExtra } from '../defi/screens.
 
 const app = document.getElementById('app');
 const SOLO_KEY = 'contree.solo';
-const LEVELS = [
+const ALL_LEVELS = [
   ['debutant', 'Débutant'],
   ['confirme', 'Confirmé'],
   ['expert', 'Expert'],
+  ['machine', 'Machine'],
 ];
+/** Niveaux proposés : la Machine seulement si elle est activée dans les réglages. */
+const levels = () => ALL_LEVELS.filter(([id]) => id !== 'machine' || getSettings().showMachine);
+const LEVEL_HELP = {
+  debutant: 'Débutant : regarde surtout sa main, joue des réflexes simples et se trompe souvent.',
+  confirme: 'Confirmé : compte les cartes tombées, sait qui est maître, tire les atouts, charge son partenaire.',
+  expert: 'Expert : joue comme un très bon joueur, en direct : il lit les enchères et les défausses, coupe au plus juste, garde ses atouts et compte la fin de donne. Aucune simulation, il ne voit jamais votre jeu.',
+  machine: 'Machine : simule des centaines de donnes possibles à chaque carte. Bien plus forte qu\'un humain.',
+};
 const BOT_NAMES = { 1: 'Ouest', 2: 'Nord', 3: 'Est' };
 
 let screen = null;      // écran courant { destroy() }
@@ -216,15 +225,16 @@ function scoreOf(saved, team) {
 
 function soloScreen() {
   const st = getSettings();
-  let level = st.botLevel;
+  let level = levels().some(([id]) => id === st.botLevel) ? st.botLevel : 'expert';
   let target = st.target;
+  const help = h('p.muted.small', LEVEL_HELP[level]);
   const el = h('div.screen.felt',
     h('div.wrap',
       header('Partie contre l\'ordinateur'),
       h('div.card-panel',
         h('h2', 'Niveau de l\'IA'),
-        seg(LEVELS, level, (v) => { level = v; }),
-        h('p.muted.small', 'Expert : l\'IA simule des centaines de donnes possibles à chaque carte, sans jamais voir votre jeu.')),
+        seg(levels(), level, (v) => { level = v; help.textContent = LEVEL_HELP[v]; }),
+        help),
       h('div.card-panel',
         h('h2', 'Partie en'),
         seg(RULES.targetScores.map((t) => [t, `${t} pts`]), target, (v) => { target = v; })),
@@ -469,7 +479,8 @@ function settingsScreen() {
       row('Marquer les atouts', 'Les atouts de ta main sont légèrement grisés.', switchEl(st.markTrumps !== false, (v) => setSettings({ markTrumps: v }))),
       row('Belote cochée par défaut', 'Pendant la donne, décoche la case « Annoncer la belote » pour jouer roi et dame sans rien dire.', switchEl(st.autoBelote, (v) => setSettings({ autoBelote: v }))),
       row('Toucher deux fois pour jouer', 'Évite les erreurs de doigt', switchEl(st.confirmPlay, (v) => setSettings({ confirmPlay: v }))),
-      row('Bouton « Conseil » en solo', null, switchEl(st.showHints, (v) => setSettings({ showHints: v })))),
+      row('Bouton « Conseil » en solo', null, switchEl(st.showHints, (v) => setSettings({ showHints: v }))),
+      row('Niveau « Machine »', 'L\'ancien Expert : il simule des centaines de donnes à chaque carte. Bien plus fort qu\'un humain, proposé seulement si tu l\'actives.', switchEl(!!st.showMachine, (v) => setSettings({ showMachine: v })))),
     h('div.card-panel', h('h2', 'Son et vibrations'),
       row('Sons', null, switchEl(st.sound, (v) => { setSettings({ sound: v }); if (v) { unlockAudio(); sfx.belote(); } })),
       row('Vibrations', null, switchEl(st.vibrate, (v) => setSettings({ vibrate: v })))),
@@ -480,7 +491,7 @@ function statsScreen() {
   const s = getStats();
   const pct = (a, b) => (b ? Math.round((100 * a) / b) + ' %' : '—');
   const stat = (v, label) => h('div.stat', h('b', String(v)), h('span', label));
-  const lv = LEVELS.map(([id, label]) => {
+  const lv = ALL_LEVELS.map(([id, label]) => {
     const b = s.byLevel[id];
     return b ? h('tr', h('td', label), h('td.num', String(b.games)), h('td.num', String(b.wins)), h('td.num', pct(b.wins, b.games))) : null;
   }).filter(Boolean);
@@ -550,7 +561,7 @@ function onlineScreen() {
       h('div.field', codeInput), joinBtn),
     h('div.card-panel', h('h2', 'Créer une table'),
       h('div.field', h('label', 'Partie en'), seg(RULES.targetScores.map((t) => [t, `${t}`]), target, (v) => { target = v; })),
-      h('div.field', h('label', 'Niveau des bots (sièges libres)'), seg(LEVELS, botLevel, (v) => { botLevel = v; })),
+      h('div.field', h('label', 'Niveau des bots (sièges libres)'), seg(levels(), botLevel, (v) => { botLevel = v; })),
       h('div.field', h('label', 'Temps par coup'), seg([[0, 'Illimité'], [30000, '30 s'], [60000, '60 s']], turn, (v) => { turn = v; })),
       h('div', { style: { height: '6px' } }),
       createBtn),

@@ -15,6 +15,7 @@ export const DEFAULT_SETTINGS = {
   markTrumps: true,         // atouts légèrement grisés dans la main
   confirmPlay: false,       // toucher deux fois pour jouer
   botLevel: 'expert',
+  showMachine: false,       // propose le niveau « Machine » (l'ancien Expert qui simule)
   target: 1000,
   showHints: true,
 };

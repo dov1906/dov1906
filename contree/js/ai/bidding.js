@@ -9,7 +9,7 @@ import { suitOf, rankOf, teamOf, partnerOf, RK, RQ } from '../engine/cards.js';
 import { RULES, CAPOT, GENERALE } from '../engine/ruleset.js';
 
 export const PARAMS = {
-  margin: { debutant: 25, confirme: 17, expert: 15 },
+  margin: { debutant: 25, confirme: 17, expert: 16, machine: 15 },
   oppPenalty: 6,
   // Calibration (tools/bias.js, 3000 donnes) : points réellement faits par le jeu Confirmé
   // ≈ calA + calB × estimation brute de la meilleure couleur (régression vers la moyenne).

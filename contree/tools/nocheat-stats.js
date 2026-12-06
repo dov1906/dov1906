@@ -1,4 +1,4 @@
-// Statistique anti-triche : quand l'Expert annonce sans le valet d'atout, qui a le valet ?
+// Statistique anti-triche : quand la Machine annonce sans le valet d'atout, qui a le valet ?
 // Si l'IA voyait les cartes, son partenaire l'aurait bien plus souvent que le hasard (≈ 1/3).
 // node tools/nocheat-stats.js [donnes=200] [début=0]
 import { createGame, applyAction, currentActor } from '../js/engine/game.js';
@@ -15,7 +15,7 @@ for (let d = FROM; d < FROM + N; d++) {
   while (state.phase === 'bidding') {
     const seat = currentActor(state);
     const v = viewFor(state, seat);
-    const a = decideSync(v, 'expert', { rng: `st/${d}/${v.bidding.history.length}` });
+    const a = decideSync(v, 'machine', { rng: `st/${d}/${v.bidding.history.length}` });
     if (a.type === 'bid' && a.value < 250) {
       const jack = a.suit * 8 + JACK;
       if (!state.hands[seat].includes(jack)) {

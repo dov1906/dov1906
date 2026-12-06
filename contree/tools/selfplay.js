@@ -26,7 +26,10 @@ function playHand(seed, levels, budget, aiSeed) {
     const extra = {};
     // mods : mN marge, wN mondes simulés aux enchères, sN couleurs simulées, kX poids de la simulation
     const MODS = { m: 'margin', w: 'bidWorlds', s: 'mcSuits', k: 'mcWeight', c: 'contreMc', b: 'budgetMs' };
-    for (const m of mods) if (MODS[m[0]]) extra[MODS[m[0]]] = Number(m.slice(1));
+    for (const m of mods) {
+      if (m[0] === 'f') { const [k, x = '1'] = m.slice(1).split('='); (extra.flags ??= {})[k] = Number(x); continue; } // :fnom=0|1 (Expert humain)
+      if (MODS[m[0]]) extra[MODS[m[0]]] = Number(m.slice(1));
+    }
     const t0 = performance.now();
     const a = decideSync(view, lvl, { rng: rngs[seat], budgetMs: budget, throwErrors: true, ...extra });
     const dt = performance.now() - t0;
