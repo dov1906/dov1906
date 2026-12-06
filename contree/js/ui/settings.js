@@ -12,6 +12,7 @@ export const DEFAULT_SETTINGS = {
   sound: true,
   vibrate: true,
   autoBelote: true,
+  markTrumps: true,         // atouts légèrement grisés dans la main
   confirmPlay: false,       // toucher deux fois pour jouer
   botLevel: 'expert',
   target: 1000,

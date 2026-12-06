@@ -81,7 +81,7 @@ export class BidPanel {
     const b = view.bidding;
     const legal = view.legal;
     const key = `${view.handNo}-${b.history.length}`;
-    this.renderHistory(b, view.seat, nameOf);
+    this.renderHistory(b, view.seat, nameOf, view.dealer);
     if (b.contre !== null) {
       this.title.innerHTML = `<span class="hot">${nameOf(b.contre)} vous contre !</span><span class="cur">${bidText({ type: 'bid', ...b.highest }, 14)} · ${nameOf(b.highest.seat)}</span>`;
       this.stepper.style.display = 'none';
@@ -110,16 +110,34 @@ export class BidPanel {
     this.el.classList.add('show');
   }
 
-  renderHistory(b, mySeat, nameOf) {
-    this.history.innerHTML = '';
-    const items = b.history.slice(-8);
-    items.forEach((e, i) => {
-      const last = i === items.length - 1;
-      this.history.append(h('span.chip' + (e.type === 'pass' ? '.pass' : '') + (last ? '.last' : '') + (e.seat === mySeat ? '.me' : ''),
-        h('span.who', e.seat === mySeat ? 'Vous' : nameOf(e.seat)), h('span', { html: bidText(e, 13) })));
+  /**
+   * Tableau des enchères, une colonne par joueur dans l'ordre de parole, un tour par ligne
+   * (comme sur une feuille) : on voit d'un coup d'œil qui a dit quoi. Bleu : nous ; orange : eux.
+   */
+  renderHistory(b, mySeat, nameOf, dealer) {
+    const first = (dealer + 1) & 3;
+    const order = [0, 1, 2, 3].map((i) => (first + i) & 3);
+    const team = (s) => ((s & 1) === (mySeat & 1) ? 'us' : 'them');
+    const head = h('div.bp-row-h', ...order.map((s) => h('div.bp-cell.head.' + team(s), s === mySeat ? 'Vous' : nameOf(s))));
+    const rows = [];
+    let row = null;
+    const lastIdx = b.history.length - 1;
+    b.history.forEach((e, i) => {
+      const col = order.indexOf(e.seat);
+      if (!row || col === 0 || row.cells[col]) { row = { cells: [null, null, null, null] }; rows.push(row); }
+      row.cells[col] = { e, last: i === lastIdx };
     });
-    if (!items.length) this.history.append(h('span.chip.empty', 'Vous parlez en premier'));
-    this.history.scrollLeft = this.history.scrollWidth;
+    // Case « à vous » : là où ira ma prochaine annonce.
+    const myCol = order.indexOf(mySeat);
+    if (!rows.length || rows[rows.length - 1].cells[myCol] || myCol < rows[rows.length - 1].cells.findLastIndex((c) => c)) rows.push({ cells: [null, null, null, null] });
+    rows[rows.length - 1].cells[myCol] = rows[rows.length - 1].cells[myCol] || { me: true };
+    const body = rows.slice(-3).map((r) => h('div.bp-row-h', ...r.cells.map((c, j) => {
+      if (!c) return h('div.bp-cell.empty');
+      if (c.me) return h('div.bp-cell.turn.' + team(order[j]), '?');
+      const kind = c.e.type === 'pass' ? '.pass' : c.e.type === 'bid' ? '.bid' : '.hot';
+      return h('div.bp-cell' + kind + '.' + team(order[j]) + (c.last ? '.last' : ''), { html: bidText(c.e, 13) });
+    })));
+    this.history.replaceChildren(head, ...body);
   }
 
   render() {
