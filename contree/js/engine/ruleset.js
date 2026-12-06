@@ -15,6 +15,8 @@ export const RULES = Object.freeze({
   failBase: 162,          // ce que marque la défense quand le contrat chute (+ contrat × coef)
   beloteValue: 20,
   beloteCountsForContract: true,
+  // Sous-coupe obligatoire ? false : qui ne peut pas surcouper joue la carte qu'il veut (règle de la maison).
+  sousCoupe: false,
   targetScores: Object.freeze([1000, 1500, 2000]),
   defaultTarget: 1000,
 });

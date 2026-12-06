@@ -41,10 +41,11 @@ test('couper si l\'adversaire est maître, carte libre si le partenaire est maî
   assert.equal(legalCards(hand, [{ seat: 0, card: c(H, 'A') }, { seat: 1, card: c(H, '7') }], S, 2).length, 3);
 });
 
-test('surcouper si possible, sinon sous-couper', () => {
+test('surcouper si possible, sinon carte libre (pas de sous-coupe obligatoire)', () => {
   const trick = [{ seat: 0, card: c(H, 'A') }, { seat: 1, card: c(S, '9') }];
   assert.deepEqual(legalCards([c(S, 'V'), c(S, '7'), c(D, 'A')], trick, S, 2), [c(S, 'V')]);
-  assert.deepEqual(legalCards([c(S, 'A'), c(S, '7'), c(D, 'A')], trick, S, 2).sort(), [c(S, 'A'), c(S, '7')].sort());
+  const hand = [c(S, 'A'), c(S, '7'), c(D, 'A')];
+  assert.deepEqual(legalCards(hand, trick, S, 2).sort(), [...hand].sort());
 });
 
 function forceDeal(seed = 'x') {

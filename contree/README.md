@@ -10,6 +10,8 @@ Jeu de belote contrée dans le navigateur, sur téléphone, tablette ou ordinate
 
 Règles du mode « Contrée » de belote.com : enchères de 80 à 160, Capot et Générale, contre et surcontre,
 belote-rebelote, pas d'annonces. Partie en 1000, 1500 ou 2000 points.
+Une différence, règle de la maison : **pas de sous-coupe obligatoire**. Qui ne peut pas surcouper joue la carte
+qu'il veut (`sousCoupe` dans `js/engine/ruleset.js` pour revenir à la règle officielle).
 
 Adresse : <https://dov1906.github.io/dov1906/contree/>
 

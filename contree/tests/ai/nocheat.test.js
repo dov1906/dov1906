@@ -65,8 +65,10 @@ test('enchères de l\'Expert : même décision quelles que soient les cartes cac
       const v = viewFor(state, seat);
       const alt = viewFor(reshuffleHidden(state, seat, rng), seat);
       const seed = `ncb/${d}/${v.bidding.history.length}`;
-      const a = decideSync(v, 'expert', { rng: seed, throwErrors: true });
-      const b = decideSync(alt, 'expert', { rng: seed, throwErrors: true });
+      // Sans limite de temps : le nombre de tirages ne dépend plus de la vitesse de la machine.
+      const opts = { rng: seed, throwErrors: true, bidBudgetMs: 1e6 };
+      const a = decideSync(v, 'expert', opts);
+      const b = decideSync(alt, 'expert', opts);
       assert.deepEqual(b, a);
       n++;
       ({ state } = applyAction(state, seat, a));

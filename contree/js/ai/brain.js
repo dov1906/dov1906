@@ -23,8 +23,8 @@ export function decideSync(view, level = 'confirme', opts = {}) {
     if (view.phase === 'bidding') {
       const helpers = { margin: opts.margin, mcSuits: opts.mcSuits, mcWeight: opts.mcWeight, contreMc: opts.contreMc };
       if (level === 'expert') {
-        helpers.mcEstimate = (s, taker) => mcEstimate(view, rng, s, opts.bidWorlds ?? 10, 250, taker);
-        helpers.capotProb = (s) => capotProbability(view, rng, s, 10);
+        helpers.mcEstimate = (s, taker) => mcEstimate(view, rng, s, opts.bidWorlds ?? 10, opts.bidBudgetMs ?? 250, taker);
+        helpers.capotProb = (s) => capotProbability(view, rng, s, 10, opts.bidBudgetMs ?? 200);
       } else if (level === 'confirme') {
         helpers.capotProb = (s) => capotProbability(view, rng, s, 6);
       }

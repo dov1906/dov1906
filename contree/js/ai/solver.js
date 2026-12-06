@@ -2,6 +2,7 @@
 // Mains en masques de 32 bits (bit = identifiant de carte), table de transposition
 // aux débuts de pli, clé = cartes restantes + entameur.
 import { cardPoints, rankStrength } from '../engine/cards.js';
+import { RULES } from '../engine/ruleset.js';
 
 export const SUIT_MASK = [0xff, 0xff00, 0xff0000, 0xff000000 | 0];
 const INF = 1 << 20;
@@ -131,7 +132,7 @@ export class Solver {
     if (!trumps) return hand;
     if (hiTrump < 0) return trumps;
     const over = trumps & this.higher[hiTrump];
-    return over || trumps;
+    return over || (RULES.sousCoupe ? trumps : hand);
   }
 
   trickValue(winSeat, tpts, last) {

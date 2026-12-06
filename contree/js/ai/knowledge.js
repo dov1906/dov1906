@@ -2,6 +2,7 @@
 // belote annoncée. Aucune information cachée n'est utilisée.
 import { suitOf, rankOf, rankStrength, teamOf, trickPower, RK, RQ } from '../engine/cards.js';
 import { winningIndex } from '../engine/rules.js';
+import { RULES } from '../engine/ruleset.js';
 
 export const ALL = 0xffffffff | 0;
 
@@ -42,7 +43,10 @@ export function analyse(view) {
         const partnerWins = teamOf(w.seat) === teamOf(seat);
         if (partnerWins) continue;
         if (s !== trump) {
-          voids[seat][trump] = true;
+          // Sans sous-coupe obligatoire, défausser sur une coupe adverse dit seulement « pas d'atout
+          // plus fort » ; sur une carte non coupée, il fallait couper : plus d'atout.
+          if (hiTrump >= 0 && !RULES.sousCoupe) trumpCap[seat] = Math.min(trumpCap[seat], hiTrump);
+          else voids[seat][trump] = true;
         } else if (hiTrump >= 0 && rankStrength(card, trump) < hiTrump) {
           trumpCap[seat] = Math.min(trumpCap[seat], hiTrump);
         }
