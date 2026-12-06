@@ -52,6 +52,8 @@ export function afterTransition(el, ms) {
 }
 
 export function vibrate(pattern) {
+  // Le navigateur refuse (et le signale) avant le premier geste de l'utilisateur.
+  if (navigator.userActivation && !navigator.userActivation.hasBeenActive) return;
   try { navigator.vibrate?.(pattern); } catch { /* ignoré */ }
 }
 

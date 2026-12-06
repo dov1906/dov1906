@@ -21,6 +21,7 @@ function save(s) {
 export function resetStats() { save({ ...EMPTY }); }
 
 export function recordHand(result, mySeat) {
+  if (!result || result.passed) return;
   const s = getStats();
   const my = teamOf(mySeat);
   s.hands += 1;

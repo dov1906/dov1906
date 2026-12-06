@@ -1,5 +1,5 @@
 // Tests de bout en bout dans un vrai navigateur (Playwright + Chromium).
-// Usage : node tests/e2e/run.cjs [solo|online|all]
+// Usage : node tests/e2e/run.cjs [solo|defi|online|all]
 // Lance un serveur statique et un relais MQTT local, puis joue de vraies parties par l'interface.
 const { chromium, devices } = require('playwright');
 const { spawn } = require('node:child_process');
@@ -55,11 +55,12 @@ async function step(pl, bidder = false) {
     // Vrais clics dans le panneau d'enchères.
     const hasBid = await pl.page.evaluate(() => !!window.__contree.session.conn.current().bidding.highest);
     const contre = await pl.page.$('.bid-panel .btn.surcontre');
-    if (contre) await pl.page.click('.bid-panel .btn:not(.surcontre)');
+    if (contre) await pl.page.click('.bid-panel .btn.pass');
     else if (bidder && !hasBid) {
+      // Valeur réglée avec « + », puis la couleur annonce directement.
+      await pl.page.click('.bid-panel .bp-step >> nth=1');
       await pl.page.click('.bid-suits button >> nth=1');
-      await pl.page.click('.bid-panel .btn.primary');
-    } else await pl.page.click('.bid-panel .btn:has-text("Passer")');
+    } else await pl.page.click('.bid-panel .btn.pass');
   } else if (st.phase === 'playing') {
     // Vise une partie visible de la carte (dans l'éventail, la voisine en recouvre une partie).
     const box = await pl.page.evaluate(() => {
@@ -160,6 +161,29 @@ async function onlineTest(browser) {
   console.log(`ok - en ligne : 3 humains + IA, départ et retour d'un joueur, code ${code}`);
 }
 
+async function defiTest(browser) {
+  const pl = await newPlayer(browser, 'Defi');
+  await pl.page.goto(BASE + '#/defi');
+  await pl.page.click('button:has-text("Problème du jour")');
+  const t0 = Date.now();
+  while (Date.now() - t0 < 120000 && !pl.page.url().includes('resultat')) {
+    await step(pl, true);
+    await sleep(120);
+  }
+  assert.ok(pl.page.url().includes('#/defi/resultat'), 'écran de résultat du défi');
+  await pl.page.waitForSelector('.defi-level .big', { timeout: 60000 });
+  for (let i = 0; i < 90 && await pl.page.$('.spinner'); i++) await sleep(1000);
+  const level = (await pl.page.textContent('.defi-level .big')).trim();
+  assert.ok(['Expert', 'Très fort', 'Confirmé', 'Intermédiaire', 'Débutant'].includes(level), 'un niveau est donné');
+  const saved = await pl.page.evaluate(() => JSON.parse(localStorage.getItem('contree.defi.results') || '[]'));
+  assert.equal(saved.length, 1, 'résultat enregistré');
+  await pl.page.click('text=Revoir mes coups');
+  await pl.page.waitForSelector('.review-hand');
+  assert.deepEqual(pl.errors, [], 'aucune erreur JavaScript');
+  await pl.ctx.close();
+  console.log(`ok - défi : problème du jour joué, niveau « ${level} », revue affichée`);
+}
+
 (async () => {
   const srv = start('node', ['tools/serve.js', String(HTTP)]);
   const brk = start('node', ['tools/broker.js', String(MQTT)]);
@@ -168,6 +192,7 @@ async function onlineTest(browser) {
     await waitHttp(BASE);
     const browser = await chromium.launch();
     if (which === 'solo' || which === 'all') await soloTest(browser);
+    if (which === 'defi' || which === 'all') await defiTest(browser);
     if (which === 'online' || which === 'all') await onlineTest(browser);
     await browser.close();
   } catch (e) {

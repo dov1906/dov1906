@@ -11,6 +11,8 @@ import { TableHost } from '../host/table.js';
 import { LocalConnection } from '../host/connection.js';
 import { getStats, recordHand, recordGame, resetStats } from '../store/stats.js';
 import { RULES } from '../engine/ruleset.js';
+import { DefiRun, newRun, savedRun, lastRun, discardRun } from '../defi/session.js';
+import { defiMenu, defiResult, defiReview, summaryExtra } from '../defi/screens.js';
 
 const app = document.getElementById('app');
 const SOLO_KEY = 'contree.solo';
@@ -67,8 +69,19 @@ function route() {
     return joinFlow(code);
   }
   if (hash.startsWith('#/jeu') && session?.game) return; // déjà en jeu
-  if (session && !hash.startsWith('#/jeu')) endSession();
+  if (hash.startsWith('#/defi/jeu') && session?.mode === 'defi' && session.game) return;
+  const keepDefi = session?.mode === 'defi' && /^#\/defi\/(resultat|revue|jeu)/.test(hash);
+  if (session && !hash.startsWith('#/jeu') && !keepDefi) endSession();
   switch (hash.split('?')[0]) {
+    case '#/defi': return show(defiMenuScreen);
+    case '#/defi/jeu': {
+      if (session?.mode === 'defi') return showDefiGame();
+      const saved = savedRun();
+      if (saved) return resumeDefi(saved);
+      return go('#/defi');
+    }
+    case '#/defi/resultat': return show(() => mount(defiResult({ header, run: session?.mode === 'defi' ? session.run : null, record: lastRun(), go, onReplay: replayDefi })));
+    case '#/defi/revue': return show(() => mount(defiReview({ header, run: session?.mode === 'defi' ? session.run : null, record: lastRun(), go })));
     case '#/solo': return show(soloScreen);
     case '#/en-ligne': return show(onlineScreen);
     case '#/regles': return show(rulesScreen);
@@ -88,6 +101,8 @@ function endSession({ forget = false } = {}) {
   const s = session;
   session = null;
   try { s.game?.destroy(); } catch { /* ignoré */ }
+  try { s.run?.destroy(); } catch { /* ignoré */ }
+  try { s.analyst?.terminate(); } catch { /* ignoré */ }
   try { s.host?.destroy(); } catch { /* ignoré */ }
   try { if (s.room) s.room.close(s.isHost ? { forget } : undefined); } catch { /* ignoré */ }
   if (s.wake) s.wake.then((w) => w?.(false)).catch(() => {});
@@ -158,6 +173,9 @@ function homeScreen() {
         h('button.btn' + (saved ? '' : '.primary'), { on: { click: () => go('#/solo') } },
           h('span', { html: ICONS.robot }),
           h('span.lbl', 'Jouer contre l\'ordinateur', h('span.sub', 'Partenaire et adversaires IA'))),
+        h('button.btn', { on: { click: () => go('#/defi') } },
+          h('span', { html: ICONS.chart }),
+          h('span.lbl', 'Défi du jour', h('span.sub', 'Mesure ton niveau face à l\'Expert'))),
         h('button.btn', { on: { click: () => go('#/en-ligne') } },
           h('span', { html: ICONS.globe }),
           h('span.lbl', 'Jouer en ligne', h('span.sub', 'Table privée entre amis, sans compte'))),
@@ -278,12 +296,75 @@ function trackHands(conn, seatGetter) {
 }
 
 /* ================================================================== */
+/* Défis                                                                */
+/* ================================================================== */
+
+/** Monte un écran { el, destroy } renvoyé par les écrans du défi. */
+function mount(x) {
+  app.append(x.el || x);
+  return x.el ? x : {};
+}
+
+function defiMenuScreen() {
+  return mount(defiMenu({
+    header, go,
+    onStart: (key, n) => startDefi(newRun(key, n)),
+    onResume: () => { const r = savedRun(); if (r) resumeDefi(r); },
+    onAbandon: () => confirmBox('Abandonner le défi en cours ? Il ne sera pas compté.', 'Abandonner', () => { discardRun(); show(defiMenuScreen); }),
+  }));
+}
+
+async function startDefi(record, snapshot = null) {
+  unlockAudio();
+  const ai = await getAI();
+  let AiClient;
+  try { ({ AiClient } = await import('../ai/client.js')); } catch { toast('Le défi a besoin de l\'IA, indisponible sur cet appareil.'); return; }
+  endSession();
+  if (!snapshot) discardRun();
+  const analyst = new AiClient();
+  const run = new DefiRun(record, { ai, analyst, playerName: getPlayer().name || 'Vous', snapshot, pace: paceFor() });
+  session = { mode: 'defi', run, analyst, host: run.host, conn: run.conn };
+  run.start();
+  if (run.played() >= record.n) return go('#/defi/resultat');
+  if (location.hash === '#/defi/jeu') showDefiGame();
+  else location.hash = '#/defi/jeu';
+}
+
+function resumeDefi(saved) {
+  let snap = null;
+  try { snap = JSON.parse(localStorage.getItem('contree.defi.table')); } catch { /* ignoré */ }
+  return startDefi(saved, snap);
+}
+
+function replayDefi() {
+  const r = session?.mode === 'defi' ? session.run.r : lastRun();
+  if (r) startDefi(newRun(r.key, r.n));
+}
+
+function showDefiGame() {
+  const run = session.run;
+  if (run.played() >= run.r.n) return go('#/defi/resultat');
+  show(() => {
+    const game = new GameScreen(app, run.conn, {
+      mode: 'defi',
+      onExit: () => go('#/defi'),
+      onSeriesEnd: () => go('#/defi/resultat'),
+      summaryExtra: (v) => summaryExtra(run, v),
+      openMenu: (g) => gameMenu(g),
+    });
+    session.game = game;
+    return game;
+  });
+}
+
+/* ================================================================== */
 /* Menu en jeu                                                          */
 /* ================================================================== */
 
 function gameMenu(game) {
   const st = getSettings();
   const isSolo = session?.mode === 'solo';
+  const isDefi = session?.mode === 'defi';
   const content = h('div',
     h('h2', 'Menu'),
     h('div.card-panel', { style: { margin: '10px 0' } },
@@ -307,7 +388,8 @@ function gameMenu(game) {
           },
         },
       }, 'Nouvelle partie') : null,
-      h('button.btn.danger.block', {
+      isDefi ? h('button.btn.danger.block', { on: { click: () => { closeModal(); go('#/defi'); } } }, 'Menu des défis (défi sauvegardé)') : null,
+      isDefi ? null : h('button.btn.danger.block', {
         on: {
           click: () => {
             closeModal();

@@ -66,11 +66,24 @@ export function scoreDiff({ myTeam, takerTeam, value, coef, takerPts, beloteTeam
   return sc[myTeam] - sc[1 - myTeam];
 }
 
+function pickAction(legal, card) {
+  return legal.find((a) => a.card === card && a.belote !== false) || legal.find((a) => a.card === card);
+}
+
 export function expertPlay(view, rng, budgetMs = 900) {
+  const ev = evaluatePlays(view, rng, budgetMs);
+  return pickAction(view.legal, ev.best);
+}
+
+/**
+ * Évalue chaque carte jouable : espérance du score (mon camp − l'autre) sur les donnes simulées.
+ * Retourne { best, heur, worlds, values: [{ card, u }] } (values triées, meilleure d'abord ;
+ * vide si le coup est forcé ou si aucune donne n'a pu être résolue).
+ */
+export function evaluatePlays(view, rng, budgetMs = 900) {
   const legal = view.legal;
   const cards = [...new Set(legal.map((a) => a.card))];
-  const pick = (card) => legal.find((a) => a.card === card && a.belote !== false) || legal.find((a) => a.card === card);
-  if (cards.length === 1) return pick(cards[0]);
+  if (cards.length === 1) return { best: cards[0], heur: cards[0], worlds: 0, values: [], forced: true };
 
   const t0 = now();
   const k = analyse(view);
@@ -144,7 +157,7 @@ export function expertPlay(view, rng, budgetMs = 900) {
     }
     if (tricksLeft === 1 || aborted >= 2) break;
   }
-  if (worlds === 0) return pick(heur);
+  if (worlds === 0) return { best: heur, heur, worlds: 0, values: [] };
 
   let best = cards[0], bestU = -Infinity;
   for (const x of cards) {
@@ -153,7 +166,8 @@ export function expertPlay(view, rng, budgetMs = 900) {
   }
   // À quasi-égalité, garder le coup « naturel » de l'heuristique.
   if (sum.has(heur) && sum.get(heur) / worlds >= bestU - 0.75) best = heur;
-  return pick(best);
+  const values = cards.map((x) => ({ card: x, u: sum.get(x) / worlds })).sort((p, q) => q.u - p.u);
+  return { best, heur, worlds, values };
 }
 
 /* ------------------------------------------------------------------ */

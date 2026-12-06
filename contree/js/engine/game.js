@@ -3,19 +3,25 @@
 import { RULES, CAPOT, GENERALE } from './ruleset.js';
 import { fullDeck, suitOf, teamOf, nextSeat, cardPoints } from './cards.js';
 import { legalCards, winningIndex, hasBelote, isBeloteCard } from './rules.js';
-import { nextInt, shuffleInPlace, randomSeed } from './rng.js';
+import { nextInt, shuffleInPlace, randomSeed, seedFromString } from './rng.js';
 import { scoreHand } from './scoring.js';
 
 export const DEFAULT_CONFIG = Object.freeze({
   target: RULES.defaultTarget,
   shuffleEachDeal: false,          // réaliste : on ne bat pas les cartes entre les donnes, on coupe
   beloteCountsForContract: RULES.beloteCountsForContract,
+  // Série de donnes fixées (défi) : [{ seed, dealer }]. Chaque donne est battue à neuf à partir
+  // de sa graine, identique pour tout le monde ; si tout le monde passe, la donne vaut 0 ;
+  // la partie s'arrête après la dernière donne, sans score cible.
+  deals: null,
 });
 
 const clone = (o) => (typeof structuredClone === 'function' ? structuredClone(o) : JSON.parse(JSON.stringify(o)));
 
 export function createGame(config = {}, seed = randomSeed(), firstDealer = null) {
-  const rng = Array.isArray(seed) ? [...seed] : seed;
+  const deals = config.deals?.length ? config.deals : null;
+  if (deals) { seed = seedFromString(String(deals[0].seed)); firstDealer = deals[0].dealer & 3; }
+  const rng = Array.isArray(seed) ? [...seed] : seedFromString(String(seed));
   const state = {
     v: 1,
     config: { ...DEFAULT_CONFIG, ...config },
@@ -34,6 +40,7 @@ export function createGame(config = {}, seed = randomSeed(), firstDealer = null)
     winner: null,
     pile: null,          // cartes ramassées, pour la donne suivante
     redeals: 0,
+    dealIndex: 0,
   };
   const events = [];
   startDeal(state, events, true);
@@ -178,7 +185,9 @@ function applyBid(state, seat, action, events) {
   switch (action.type) {
     case 'pass': {
       b.passes += 1;
-      if (!b.highest && b.passes === 4) return redeal(state, events);
+      if (!b.highest && b.passes === 4) {
+        return state.config.deals ? passedOut(state, events) : redeal(state, events);
+      }
       if (b.highest && b.passes === 3) return fixContract(state, events, 1);
       b.turn = nextSeat(seat);
       return;
@@ -208,6 +217,17 @@ function redeal(state, events) {
   state.redeals += 1;
   state.dealer = nextSeat(state.dealer);
   startDeal(state, events);
+}
+
+/** Série fixée : tout le monde a passé, la donne vaut 0 pour les deux camps. */
+function passedOut(state, events) {
+  const result = {
+    handNo: state.handNo, dealer: state.dealer, passed: true, contract: null, takerTeam: null,
+    cardPoints: [0, 0], tricksWon: [0, 0], belote: null, capot: null, generale: false,
+    made: null, score: [0, 0], handWinner: null,
+  };
+  state.bidding.turn = null;
+  finishHand(state, events, result);
 }
 
 function fixContract(state, events, coef) {
@@ -258,14 +278,22 @@ function applyPlay(state, seat, action, events) {
 
 function endHand(state, events) {
   const result = scoreHand(state);
+  state.play.turn = null;
+  finishHand(state, events, result);
+}
+
+function finishHand(state, events, result) {
   state.lastResult = result;
   state.history.push(result);
   state.scores = [state.scores[0] + result.score[0], state.scores[1] + result.score[1]];
   result.totals = [...state.scores];
-  state.play.turn = null;
   state.phase = 'handEnd';
-  const target = state.config.target;
-  if (state.scores[0] >= target || state.scores[1] >= target) {
+  const deals = state.config.deals;
+  if (deals) {
+    if ((state.dealIndex ?? 0) >= deals.length - 1) {
+      state.winner = state.scores[0] >= state.scores[1] ? 0 : 1;
+    }
+  } else if (state.scores[0] >= state.config.target || state.scores[1] >= state.config.target) {
     if (state.scores[0] !== state.scores[1]) state.winner = state.scores[0] > state.scores[1] ? 0 : 1;
     else state.winner = result.handWinner;
   }
@@ -277,6 +305,15 @@ function nextHand(state, events) {
     state.phase = 'gameEnd';
     events.push({ type: 'gameEnd', winner: state.winner, scores: [...state.scores] });
     return;
+  }
+  if (state.config.deals) {
+    // Donne suivante de la série : nouvelle graine, nouveau paquet battu.
+    state.dealIndex = (state.dealIndex ?? 0) + 1;
+    const d = state.config.deals[state.dealIndex];
+    state.rng = seedFromString(String(d.seed));
+    state.dealer = d.dealer & 3;
+    state.pile = null;
+    return startDeal(state, events, true);
   }
   // Ramassage : les plis de chaque équipe, une pile sur l'autre.
   const piles = [[], []];

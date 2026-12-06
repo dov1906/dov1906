@@ -33,9 +33,10 @@ function contractText(c, name) {
 
 /* ---------------- Fin de donne ---------------- */
 
-export function showSummary(v, mySeat, { onContinue, isOnline, name }) {
+export function showSummary(v, mySeat, { onContinue, isOnline, name, extra = null }) {
   const r = v.lastResult;
   const my = teamOf(mySeat);
+  if (r.passed) return showPassed(v, { onContinue, extra });
   const usTook = r.takerTeam === my;
   const good = r.made === usTook;
   const title = r.made ? (usTook ? 'Contrat réussi !' : 'Ils ont réussi') : (usTook ? 'Chuté…' : 'Ils ont chuté !');
@@ -65,6 +66,7 @@ export function showSummary(v, mySeat, { onContinue, isOnline, name }) {
     h('div.contract-line', { html: contractText(r.contract, name) }),
     badges,
     table,
+    extra,
     waiting,
     h('div.actions', btn));
   const m = openModal(content, { dismissable: false });
@@ -75,6 +77,19 @@ export function showSummary(v, mySeat, { onContinue, isOnline, name }) {
   };
   showSummary.update = (view) => current === m && m.update(view);
   m.update(v);
+}
+
+/** Série de donnes fixées : tout le monde a passé, la donne vaut 0. */
+function showPassed(v, { onContinue, extra }) {
+  const btn = h('button.btn.primary.block', { on: { click: () => { btn.disabled = true; btn.textContent = 'Distribution…'; onContinue(); } } }, v.winner !== null ? 'Voir le résultat' : 'Donne suivante');
+  const content = h('div.summary',
+    h('h2', 'Tout le monde passe'),
+    h('div.sub', 'Personne n\'a pris : la donne vaut 0 pour les deux camps.'),
+    extra,
+    h('div.actions', btn));
+  const m = openModal(content, { dismissable: false });
+  m.update = () => {};
+  showSummary.update = () => {};
 }
 
 /* ---------------- Fin de partie ---------------- */
@@ -101,7 +116,8 @@ export function showGameOver(v, mySeat, { canRestart, onRestart, onExit }) {
 export function showScoreSheet(v, mySeat) {
   const my = teamOf(mySeat);
   const name = (s) => (v.players?.[s]?.name && s !== mySeat ? v.players[s].name : s === mySeat ? 'Vous' : SEATS[s]);
-  const rows = v.history.map((r) => h('tr',
+  const rows = v.history.map((r) => r.passed ? h('tr',
+    h('td', String(r.handNo)), h('td.muted', 'Tout le monde passe'), h('td', ''), h('td.num.us', '0'), h('td.num.them', '0')) : h('tr',
     h('td', String(r.handNo)),
     h('td', { html: `${bidLabel(r.contract.value)} ${suitIcon(r.contract.suit, 13)}${r.contract.coef > 1 ? ' ×' + r.contract.coef : ''} <span class="muted small">${name(r.contract.seat)}</span>` }),
     h('td', { html: r.made ? '<span class="result-made">✓</span>' : '<span class="result-fail">✗</span>' }),
@@ -109,7 +125,7 @@ export function showScoreSheet(v, mySeat) {
     h('td.num.them', String(r.score[1 - my]))));
   const content = h('div',
     h('h2', 'Feuille de marque'),
-    h('div.sub', `Partie en ${v.config.target} points`),
+    h('div.sub', v.config.deals ? `Défi en ${v.config.deals.length} donne${v.config.deals.length > 1 ? 's' : ''}` : `Partie en ${v.config.target} points`),
     v.history.length ? h('table.grid.score-table',
       h('thead', h('tr', h('th', '#'), h('th', 'Contrat'), h('th', ''), h('th.num.us', 'Nous'), h('th.num.them', 'Eux'))),
       h('tbody', ...rows,
