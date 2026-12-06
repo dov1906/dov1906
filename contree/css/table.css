@@ -67,10 +67,15 @@
   box-shadow: 0 3px 10px rgba(0, 0, 0, .3);
 }
 
-.contract-chip.show { display: inline-flex; animation: pop-in .4s ease both; }
+.contract-chip.show { display: inline-flex; flex-direction: column; align-items: center; gap: 1px; padding: 3px 8px; animation: pop-in .4s ease both; }
+.contract-chip .l1, .contract-chip .l2 { display: inline-flex; align-items: center; gap: 4px; line-height: 1.05; }
 .contract-chip .suit { font-size: 1.1rem; line-height: 1; }
 .contract-chip .coef { color: #fff; background: var(--red); border-radius: 6px; padding: 1px 5px; font-size: .74rem; }
 .contract-chip .who { font-size: .72rem; font-weight: 700; color: #555; }
+.contract-chip .need { font-size: .64rem; font-weight: 800; color: #fff; background: #4a5568; border-radius: 6px; padding: 1px 5px; margin-left: 2px; }
+.contract-chip .need.ok { background: var(--ok, #2f9e5b); }
+.contract-chip .need.ko { background: var(--red, #d33); }
+.score .live { font-size: .62rem; font-weight: 700; color: var(--muted); line-height: 1; min-height: .62rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
 
 /* Petits téléphones (320–380 px) : barre du haut resserrée. */
 @media (max-width: 380px) {
@@ -80,8 +85,9 @@
   .score .lbl { font-size: .6rem; letter-spacing: .04em; }
   .score .val { font-size: 1.08rem; }
   .target { font-size: .64rem; }
+  .score .live { font-size: .56rem; }
   .contract-chip { padding: 4px 6px; font-size: .88rem; }
-  .contract-chip .who { display: none; }
+  .contract-chip .who { max-width: 44px; overflow: hidden; text-overflow: ellipsis; }
 }
 
 .net-dot {
@@ -179,6 +185,16 @@
 
 .card.mine { pointer-events: auto; cursor: pointer; }
 .card.mine.dim .face { filter: brightness(.62) saturate(.7); }
+/* Atouts : voile gris léger et liseré argenté, pour les repérer d'un coup d'œil. */
+.card.mine.trump .face::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: linear-gradient(180deg, rgba(96, 106, 122, .30), rgba(96, 106, 122, .20));
+  box-shadow: inset 0 0 0 2px rgba(190, 198, 212, .9);
+  pointer-events: none;
+}
 .card.mine.playable .face { box-shadow: 0 0 0 2px rgba(255, 223, 128, .95), 0 6px 18px rgba(0, 0, 0, .35); }
 .card.mine.selected .face { box-shadow: 0 0 0 3px var(--accent), 0 10px 24px rgba(0, 0, 0, .45); }
 .card.hint .face,
@@ -309,6 +325,9 @@
 }
 
 .bubble.show { transform: translate(-50%, -50%) scale(1); opacity: 1; }
+.bubble .nm { display: block; font-size: .62em; font-weight: 800; letter-spacing: .03em; text-transform: uppercase; opacity: .75; margin-bottom: -2px; text-align: center; }
+.bubble.bid.us { box-shadow: 0 0 0 3px var(--team-us), 0 6px 16px rgba(0, 0, 0, .35); }
+.bubble.bid.them { box-shadow: 0 0 0 3px var(--team-them), 0 6px 16px rgba(0, 0, 0, .35); }
 .bubble.pass { background: rgba(255, 255, 255, .78); color: #555; font-weight: 700; }
 .bubble.contre { background: var(--red); color: #fff; }
 .bubble.surcontre { background: #8b1fd1; color: #fff; }
@@ -393,33 +412,25 @@
 .bid-panel .bp-title .hot { color: #ff8a8a; }
 .bid-panel svg { vertical-align: -2px; }
 
-/* Fil des annonces de la donne */
-.bp-hist {
-  display: flex;
-  gap: 5px;
-  overflow-x: auto;
-  scrollbar-width: none;
-  margin: 0 0 8px;
-  padding-bottom: 1px;
+/* Tableau des enchères : une colonne par joueur, un tour par ligne */
+.bp-hist { display: grid; gap: 3px; margin: 0 0 8px; }
+.bp-row-h { display: grid; grid-template-columns: repeat(4, 1fr); gap: 3px; }
+.bp-cell {
+  display: flex; align-items: center; justify-content: center; gap: 3px;
+  min-height: 24px; padding: 2px 4px; border-radius: 7px;
+  font-size: .8rem; font-weight: 700; white-space: nowrap;
+  background: rgba(255, 255, 255, .07);
 }
-.bp-hist::-webkit-scrollbar { display: none; }
-.bp-hist .chip {
-  flex: none;
-  display: inline-flex;
-  align-items: center;
-  gap: 5px;
-  padding: 3px 8px;
-  border-radius: 99px;
-  background: rgba(255, 255, 255, .08);
-  font-size: .78rem;
-  font-weight: 700;
-  white-space: nowrap;
-}
-.bp-hist .chip .who { color: var(--muted); font-weight: 650; }
-.bp-hist .chip.pass { opacity: .62; }
-.bp-hist .chip.last { background: rgba(255, 255, 255, .92); color: #16161d; opacity: 1; }
-.bp-hist .chip.last .who { color: #555; }
-.bp-hist .chip.empty { color: var(--muted); font-weight: 600; background: none; padding-left: 2px; }
+.bp-cell.head { min-height: 18px; background: none; font-size: .72rem; font-weight: 800; letter-spacing: .02em; }
+.bp-cell.head.us { color: var(--team-us); }
+.bp-cell.head.them { color: var(--team-them); }
+.bp-cell.empty { background: none; }
+.bp-cell.pass { color: var(--muted); font-weight: 600; }
+.bp-cell.bid.us { box-shadow: inset 0 0 0 1px var(--team-us); }
+.bp-cell.bid.them { box-shadow: inset 0 0 0 1px var(--team-them); }
+.bp-cell.hot { color: #ff8a8a; }
+.bp-cell.last { background: rgba(255, 255, 255, .92); color: #16161d; }
+.bp-cell.turn { color: var(--accent); border: 1px dashed var(--accent); background: none; }
 
 .bp-row { display: flex; gap: 8px; align-items: stretch; margin-bottom: 8px; }
 
@@ -484,18 +495,37 @@
 
 /* ---------- Choix belote ---------- */
 
-.belote-ask {
+.belote-toggle {
   position: absolute;
   z-index: 46;
-  left: 50%;
-  transform: translateX(-50%);
-  display: flex;
-  gap: 8px;
-  padding: 8px;
-  border-radius: 14px;
-  background: var(--panel-solid);
-  box-shadow: var(--shadow);
+  left: 8px;
+  display: none;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 11px 6px 7px;
+  border: 0;
+  border-radius: 999px;
+  font: inherit;
+  font-size: .86rem;
+  font-weight: 600;
+  color: #fff;
+  background: rgba(0, 0, 0, .45);
+  box-shadow: 0 0 0 1px rgba(255, 122, 217, .55);
+  touch-action: manipulation;
 }
+.belote-toggle.show { display: inline-flex; }
+.belote-toggle .box {
+  display: inline-grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 6px;
+  border: 2px solid #ff7ad9;
+  font-size: .8rem;
+  line-height: 1;
+}
+.belote-toggle[aria-pressed="true"] .box { background: #ff7ad9; color: #2a0b22; }
+.belote-toggle[aria-pressed="false"] { opacity: .85; box-shadow: 0 0 0 1px rgba(255, 255, 255, .25); }
 
 /* ---------- Fin de donne ---------- */
 

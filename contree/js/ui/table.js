@@ -77,15 +77,17 @@ export class GameScreen {
     const online = this.opts.mode === 'online';
     this.scoreUs = h('div.val', '0');
     this.scoreThem = h('div.val', '0');
+    this.liveUs = h('div.live');
+    this.liveThem = h('div.live');
     this.targetEl = h('div.target', '');
     this.chip = h('div.contract-chip');
     this.netDot = h('div.net-dot', { title: 'Connexion' });
     this.topbar = h('header.topbar',
       h('button.icon-btn', { 'aria-label': 'Menu', html: ICONS.menu, on: { click: () => this.openMenu() } }),
       h('div.scores',
-        h('div.score.us', h('div.lbl', 'Nous'), this.scoreUs),
+        h('div.score.us', h('div.lbl', 'Nous'), this.scoreUs, this.liveUs),
         this.targetEl,
-        h('div.score.them', h('div.lbl', 'Eux'), this.scoreThem)),
+        h('div.score.them', h('div.lbl', 'Eux'), this.scoreThem, this.liveThem)),
       this.chip,
       online ? this.netDot : null,
       h('button.icon-btn', { 'aria-label': 'Feuille de marque', html: ICONS.sheet, on: { click: () => this.view && showScoreSheet(this.view, this.mySeat()) } }),
@@ -111,6 +113,15 @@ export class GameScreen {
 
     this.bidPanel = new BidPanel((action) => this.sendAction(action));
     this.stage.append(this.bidPanel.el);
+
+    // Belote : cochée par défaut, on peut la décocher pour ne pas l'annoncer (coup de vice).
+    this.beloteOn = true;
+    this.beloteFor = null;
+    this.beloteChk = h('button.belote-toggle', {
+      type: 'button',
+      on: { click: () => { this.beloteOn = !this.beloteOn; this.renderBeloteToggle(); } },
+    });
+    this.stage.append(this.beloteChk);
 
     this.el = h('div.game', this.topbar, this.stage);
     this.root.append(this.el);
@@ -374,6 +385,7 @@ export class GameScreen {
     const legal = this.playableSet();
     const lift = vm.mine.map((card) => (this.selected === card ? 22 : legal && legal.has(card) ? 10 : 0));
     const pos0 = this.handPositions(vm.mine.length, 0, lift);
+    const trumpMark = getSettings().markTrumps !== false && this.view?.phase !== 'bidding' ? (this.view?.contract?.suit ?? -1) : -1;
     vm.mine.forEach((card, i) => {
       const c = this.cardEl('c' + card, card);
       used.add(c.key);
@@ -381,6 +393,7 @@ export class GameScreen {
       c.el.classList.toggle('playable', !!legal && legal.has(card));
       c.el.classList.toggle('dim', !!legal && !legal.has(card));
       c.el.classList.toggle('selected', this.selected === card);
+      c.el.classList.toggle('trump', trumpMark >= 0 && suitOf(card) === trumpMark);
       if (!c.up && !vm.hideMine) this.flip(c, true);
       this.place(c, pos0[i], instant);
     });
@@ -393,7 +406,7 @@ export class GameScreen {
       for (let k = 0; k < n; k++) {
         const c = this.cardEl(`b${s}_${k}`);
         used.add(c.key);
-        c.el.classList.remove('mine', 'playable', 'dim', 'selected');
+        c.el.classList.remove('mine', 'playable', 'dim', 'selected', 'trump');
         if (c.up) this.flip(c, false);
         this.place(c, ps[k], instant);
       }
@@ -404,7 +417,7 @@ export class GameScreen {
     vm.trick.forEach((t, i) => {
       const c = this.cardEl('c' + t.card, t.card);
       used.add(c.key);
-      c.el.classList.remove('mine', 'playable', 'dim', 'selected');
+      c.el.classList.remove('mine', 'playable', 'dim', 'selected', 'trump');
       c.el.classList.toggle('winning', i === wi && vm.trick.length === 4);
       if (!c.up) this.flip(c, true);
       const sl = this.trickSlot(this.relOf(t.seat), t.card);
@@ -725,6 +738,7 @@ export class GameScreen {
     vm.collecting = [];
     for (const k of keys) this.removeCard(k);
     this.renderPlates(v, { forceTurn: null, tricksUpTo: ev.index + 1 });
+    if (v.contract) { this.renderContract(v.contract, v, ev.index + 1); this.renderLive(v, ev.index + 1); }
   }
 
   async animHandEnd(ev, v) {
@@ -782,6 +796,7 @@ export class GameScreen {
     if (this.hintBtn) { this.hintBtn.style.right = '8px'; this.hintBtn.style.top = (g.landscape ? 8 : g.topPlateY + 26) + 'px'; }
     if (this.reactBtn) { this.reactBtn.style.right = '8px'; this.reactBtn.style.top = (g.landscape ? 8 : g.topPlateY + 26) + 'px'; }
     this.bidPanel.el.style.bottom = (g.H - g.handTop + (g.compact ? 2 : 10)) + 'px';
+    this.beloteChk.style.top = (g.handTop - 44) + 'px';
     for (const [seat, b] of this.bubbles) {
       const pos = this.bubblePos(this.relOf(seat));
       b.el.style.left = pos.x + 'px';
@@ -792,8 +807,9 @@ export class GameScreen {
   renderChrome(v) {
     this.renderScores(v);
     this.renderPlates(v);
-    if (v.contract && (v.phase === 'playing' || v.phase === 'handEnd')) this.renderContract(v.contract);
+    if (v.contract && (v.phase === 'playing' || v.phase === 'handEnd')) this.renderContract(v.contract, v);
     else this.chip.classList.remove('show');
+    this.renderLive(v);
     this.lastBtn.disabled = !(v.play && v.play.tricks.length);
     if (this.hintBtn) this.hintBtn.style.display = getSettings().showHints ? '' : 'none';
   }
@@ -817,10 +833,46 @@ export class GameScreen {
     }
   }
 
-  renderContract(c) {
+  /** Points de chaque camp dans la donne en cours (plis ramassés + belote annoncée). */
+  livePoints(v, upTo = null) {
+    const pts = [0, 0], tricks = [0, 0];
+    if (!v.play) return { pts, tricks, belote: -1 };
+    for (const t of v.play.tricks.slice(0, upTo ?? v.play.tricks.length)) { pts[teamOf(t.winner)] += t.points; tricks[teamOf(t.winner)]++; }
+    const belote = v.play.belote && v.play.belote.state >= 1 ? teamOf(v.play.belote.seat) : -1;
+    return { pts, tricks, belote };
+  }
+
+  renderLive(v, upTo = null) {
+    const show = v.contract && v.play && (v.phase === 'playing' || v.phase === 'handEnd');
+    const my = teamOf(this.mySeat());
+    for (const [el, team] of [[this.liveUs, my], [this.liveThem, 1 - my]]) {
+      if (!show) { el.textContent = ''; continue; }
+      const { pts, belote } = this.livePoints(v, upTo);
+      el.textContent = `${pts[team]}${belote === team ? '+20' : ''} pts`;
+      el.title = 'Points de la donne en cours';
+    }
+  }
+
+  renderContract(c, v = this.view, upTo = null) {
     const who = this.playerName(c.seat);
     const coef = c.coef === 2 ? '<span class="coef">×2</span>' : c.coef === 4 ? '<span class="coef">×4</span>' : '';
-    this.chip.innerHTML = `<span>${bidLabel(c.value)}</span><span class="suit">${suitIcon(c.suit, 18)}</span>${coef}<span class="who">${who}</span>`;
+    let need = '';
+    if (v?.play) {
+      const tt = teamOf(c.seat);
+      const { pts, tricks, belote } = this.livePoints(v, upTo);
+      const done = v.play.tricks.slice(0, upTo ?? v.play.tricks.length).length;
+      if (c.value <= 160) {
+        const have = pts[tt] + (belote === tt ? 20 : 0);
+        const left = 162 + (belote >= 0 ? 20 : 0) - pts[0] - pts[1];
+        need = have >= c.value ? '<span class="need ok">fait</span>'
+          : have + left < c.value ? '<span class="need ko">chuté</span>'
+            : `<span class="need">manque ${c.value - have}</span>`;
+      } else {
+        const lost = tricks[1 - tt] > 0;
+        need = lost ? '<span class="need ko">chuté</span>' : `<span class="need">${done}/8 plis</span>`;
+      }
+    }
+    this.chip.innerHTML = `<span class="l1"><span>${bidLabel(c.value)}</span><span class="suit">${suitIcon(c.suit, 18)}</span>${coef}</span><span class="l2"><span class="who">${who}</span>${need}</span>`;
     this.chip.classList.add('show');
   }
 
@@ -844,7 +896,7 @@ export class GameScreen {
         p.avatar.append(h('div.taker-chip', { html: `${bidLabel(v.contract.value)}${suitIcon(v.contract.suit, 10)}` }));
       }
       p.nm.textContent = name;
-      const level = pl.kind === 'bot' ? ({ debutant: 'Débutant', confirme: 'Confirmé', expert: 'Expert' }[pl.level] || 'IA') : '';
+      const level = pl.kind === 'bot' ? ({ debutant: 'Débutant', confirme: 'Confirmé', expert: 'Expert', machine: 'Machine' }[pl.level] || 'IA') : '';
       const tk = v.play && v.phase !== 'bidding' ? `<span class="tk">${tricksBy[s]} pli${tricksBy[s] > 1 ? 's' : ''}</span>` : '';
       p.meta.innerHTML = [level, tk].filter(Boolean).join(' · ') || (teamOf(s) === teamOf(this.mySeat()) ? 'Partenaire' : 'Adversaire');
       if (s === this.mySeat() && v.seat >= 0) p.meta.innerHTML = tk || 'Vous';
@@ -888,8 +940,10 @@ export class GameScreen {
     const pos = this.bubblePos(rel);
     b.el.style.left = pos.x + 'px';
     b.el.style.top = pos.y + 'px';
-    b.el.className = 'bubble ' + kind;
-    b.el.innerHTML = html;
+    const isBid = ['bid', 'pass', 'contre', 'surcontre'].includes(kind);
+    b.el.className = 'bubble ' + kind + (isBid ? (teamOf(seat) === teamOf(this.mySeat()) ? ' us' : ' them') : '');
+    // Enchères : le nom du joueur dans la bulle, pour savoir qui a dit quoi même quand le panneau cache sa place.
+    b.el.innerHTML = isBid && seat !== this.mySeat() ? `<span class="nm">${this.playerName(seat)}</span>${html}` : html;
     requestAnimationFrame(() => b.el.classList.add('show'));
     if (ttl) b.t = setTimeout(() => b.el.classList.remove('show'), ttl * this.f);
   }
@@ -955,6 +1009,7 @@ export class GameScreen {
     } else {
       this.bidPanel.hide();
     }
+    this.updateBeloteToggle(v);
     if (v.phase === 'playing' && myTurn) {
       const key = `p${v.handNo}-${v.play.tricks.length}-${v.play.trick.length}`;
       if (this.lastPrompt !== key) {
@@ -965,6 +1020,24 @@ export class GameScreen {
     } else if (this.msg.classList.contains('yours')) {
       this.msg.classList.remove('show', 'yours');
     }
+  }
+
+  /** La case « Belote » n'apparaît que tant qu'on tient roi et dame d'atout sans avoir rien annoncé. */
+  updateBeloteToggle(v) {
+    const show = v.phase === 'playing' && v.seat >= 0 && v.play?.myBelote === 0;
+    if (show && this.beloteFor !== v.handNo) {
+      this.beloteFor = v.handNo;
+      this.beloteOn = getSettings().autoBelote !== false;
+    }
+    this.beloteChk.classList.toggle('show', show);
+    if (show) this.renderBeloteToggle();
+  }
+
+  renderBeloteToggle() {
+    const on = this.beloteOn;
+    this.beloteChk.setAttribute('aria-pressed', String(on));
+    this.beloteChk.innerHTML = `<span class="box">${on ? '✓' : ''}</span><span>Belote</span>`;
+    this.beloteChk.title = on ? 'Décocher pour jouer roi et dame sans annoncer' : 'Cocher pour annoncer belote et rebelote';
   }
 
   onPointerDown(e) {
@@ -1036,21 +1109,8 @@ export class GameScreen {
     const options = v.legal.filter((a) => a.type === 'play' && a.card === card);
     if (!options.length) return;
     let action = options[0];
-    if (options.length > 1) {
-      if (getSettings().autoBelote) action = options.find((a) => a.belote) || options[0];
-      else return this.askBelote(card, options);
-    }
+    if (options.length > 1) action = options.find((a) => !!a.belote === this.beloteOn) || options[0];
     this.commitPlay(action);
-  }
-
-  askBelote(card, options) {
-    this.beloteBox?.remove();
-    const box = h('div.belote-ask',
-      h('button.btn.primary.small', { on: { click: () => { box.remove(); this.commitPlay(options.find((a) => a.belote)); } } }, 'Annoncer « Belote »'),
-      h('button.btn.small', { on: { click: () => { box.remove(); this.commitPlay(options.find((a) => !a.belote)); } } }, 'Sans annoncer'));
-    box.style.top = (this.g.handTop - 120) + 'px';
-    this.stage.append(box);
-    this.beloteBox = box;
   }
 
   commitPlay(action) {

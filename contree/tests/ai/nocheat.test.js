@@ -1,6 +1,8 @@
 // L'IA ne voit que ce qu'un joueur a le droit de voir.
 // Preuve : on redistribue au hasard les cartes cachées entre les trois autres joueurs ; la vue reçue
 // par l'IA est identique octet pour octet, donc sa décision aussi (elle ne reçoit que cette vue).
+// Les niveaux Débutant, Confirmé et Expert jouent à partir de cette seule vue ; la Machine tire en plus
+// des donnes au hasard, d'où le test spécifique de ses enchères.
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { createGame, applyAction, currentActor } from '../../js/engine/game.js';
@@ -55,7 +57,7 @@ test('les graines du défi ne sont pas dans la vue', () => {
   assert.ok(!JSON.stringify(v).includes('secret'));
 });
 
-test('enchères de l\'Expert : même décision quelles que soient les cartes cachées', () => {
+test('enchères de la Machine (qui simule) : même décision quelles que soient les cartes cachées', () => {
   const rng = new Rng('nocheat-bids');
   let n = 0;
   for (let d = 0; d < 8; d++) {
@@ -67,8 +69,8 @@ test('enchères de l\'Expert : même décision quelles que soient les cartes cac
       const seed = `ncb/${d}/${v.bidding.history.length}`;
       // Sans limite de temps : le nombre de tirages ne dépend plus de la vitesse de la machine.
       const opts = { rng: seed, throwErrors: true, bidBudgetMs: 1e6 };
-      const a = decideSync(v, 'expert', opts);
-      const b = decideSync(alt, 'expert', opts);
+      const a = decideSync(v, 'machine', opts);
+      const b = decideSync(alt, 'machine', opts);
       assert.deepEqual(b, a);
       n++;
       ({ state } = applyAction(state, seat, a));

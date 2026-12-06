@@ -15,7 +15,7 @@ export function playContext(view) {
   return { view, k, trump, me, takerTeam, myTeam, isTaker: takerTeam === myTeam, trick, unseen, partner: partnerOf(me) };
 }
 
-const str = (c, t) => rankStrength(c, t);
+export const str = (c, t) => rankStrength(c, t);
 
 /** Aucune carte inconnue plus forte dans la couleur ? */
 export function isMaster(ctx, c) {
@@ -27,14 +27,14 @@ export function isMaster(ctx, c) {
   return true;
 }
 
-function unseenIn(ctx, suit) {
+export function unseenIn(ctx, suit) {
   let n = 0;
   for (let r = 0; r < 8; r++) if (ctx.unseen.has(suit * 8 + r)) n++;
   return n;
 }
 
 /** Le joueur `seat` pourrait-il détenir de l'atout ? */
-function mayHaveTrump(ctx, seat) {
+export function mayHaveTrump(ctx, seat) {
   if (ctx.k.voids[seat][ctx.trump]) return false;
   for (let r = 0; r < 8; r++) {
     const c = ctx.trump * 8 + r;
@@ -44,13 +44,13 @@ function mayHaveTrump(ctx, seat) {
 }
 
 /** Probablement sans la couleur `suit` ? */
-function likelyVoid(ctx, seat, suit) {
+export function likelyVoid(ctx, seat, suit) {
   if (ctx.k.voids[seat][suit]) return true;
   return unseenIn(ctx, suit) === 0;
 }
 
 /** `seat` peut-il battre `card` dans un pli de couleur `led` ? */
-function couldBeat(ctx, seat, card, led) {
+export function couldBeat(ctx, seat, card, led) {
   const t = ctx.trump;
   const k = ctx.k;
   const s = suitOf(card);
@@ -76,7 +76,7 @@ function couldBeat(ctx, seat, card, led) {
 }
 
 /** Après mon coup, `card` posée par le camp `team` restera-t-elle maîtresse du pli ? */
-function secure(ctx, card, team) {
+export function secure(ctx, card, team) {
   const trick = ctx.trick;
   const led = trick.length ? suitOf(trick[0].card) : suitOf(card);
   const pos = trick.length; // ma position
@@ -88,17 +88,17 @@ function secure(ctx, card, team) {
   return true;
 }
 
-function beats(c, win, led, trump) {
+export function beats(c, win, led, trump) {
   const sc = suitOf(c), sw = suitOf(win);
   if (sc === trump) return sw !== trump || str(c, trump) > str(win, trump);
   if (sc === led && sw === led) return str(c, trump) > str(win, trump);
   return false;
 }
 
-const byAsc = (f) => (a, b) => f(a) - f(b);
+export const byAsc = (f) => (a, b) => f(a) - f(b);
 
 /** Coût de perdre une carte (pour les défausses). */
-function keepValue(ctx, c) {
+export function keepValue(ctx, c) {
   const t = ctx.trump;
   let v = cardPoints(c, t);
   if (suitOf(c) === t) v += 25 + str(c, t) * 3;
@@ -107,7 +107,7 @@ function keepValue(ctx, c) {
 }
 
 /** Choix d'une défausse (on ne gagne pas le pli). */
-function discardLow(ctx, cards) {
+export function discardLow(ctx, cards) {
   const hand = ctx.view.hand;
   const len = (s) => hand.filter((c) => suitOf(c) === s).length;
   return [...cards].sort(byAsc((c) => {
@@ -123,7 +123,7 @@ function discardLow(ctx, cards) {
 }
 
 /** Charger : donner des points au partenaire maître. */
-function discardHigh(ctx, cards) {
+export function discardHigh(ctx, cards) {
   return [...cards].sort(byAsc((c) => {
     const t = ctx.trump;
     let v = -cardPoints(c, t) * 2;
@@ -136,7 +136,7 @@ function discardHigh(ctx, cards) {
   }))[0];
 }
 
-function cheapestWinner(ctx, cards) {
+export function cheapestWinner(ctx, cards) {
   const t = ctx.trump;
   return [...cards].sort(byAsc((c) => (suitOf(c) === t ? 100 : 0) + str(c, t) * 2 - cardPoints(c, t) * 0.1))[0];
 }
@@ -171,7 +171,7 @@ function beginnerCard(view, cards, rng) {
   return [...cards].sort((a, b) => cardPoints(a, t) - cardPoints(b, t))[0];
 }
 
-function leadCard(ctx, cards) {
+export function leadCard(ctx, cards) {
   const t = ctx.trump;
   const myTrumps = cards.filter((c) => suitOf(c) === t).sort((a, b) => str(b, t) - str(a, t));
   const side = cards.filter((c) => suitOf(c) !== t);
@@ -218,7 +218,7 @@ function leadCard(ctx, cards) {
 }
 
 /** Entame d'une petite carte, en évitant de dégarnir un dix. */
-function lowLead(ctx, cards) {
+export function lowLead(ctx, cards) {
   const t = ctx.trump;
   const hand = ctx.view.hand;
   const opps = [(ctx.me + 1) & 3, (ctx.me + 3) & 3];
@@ -238,7 +238,7 @@ function lowLead(ctx, cards) {
   }))[0];
 }
 
-function followCard(ctx, cards) {
+export function followCard(ctx, cards) {
   const t = ctx.trump;
   const trick = ctx.trick;
   const led = suitOf(trick[0].card);

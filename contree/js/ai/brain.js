@@ -2,10 +2,13 @@
 import { Rng, randomSeed } from '../engine/rng.js';
 import { decideBid } from './bidding.js';
 import { heuristicPlay } from './heuristics.js';
+import { humanPlay } from './human.js';
 import { expertPlay, evaluatePlays, mcEstimate, capotProbability } from './expert.js';
 
-export const LEVELS = ['debutant', 'confirme', 'expert'];
-export const DEFAULT_BUDGET = { debutant: 0, confirme: 0, expert: 900 };
+// debutant, confirme, expert : jouent « en direct », avec ce qu'un joueur voit et compte (aucune simulation).
+// machine : l'ancien Expert, qui simule des centaines de donnes possibles à chaque carte (en option).
+export const LEVELS = ['debutant', 'confirme', 'expert', 'machine'];
+export const DEFAULT_BUDGET = { debutant: 0, confirme: 0, expert: 0, machine: 900 };
 
 function makeRng(r) {
   if (r instanceof Rng) return r;
@@ -21,16 +24,17 @@ export function decideSync(view, level = 'confirme', opts = {}) {
   let action = null;
   try {
     if (view.phase === 'bidding') {
-      const helpers = { margin: opts.margin, mcSuits: opts.mcSuits, mcWeight: opts.mcWeight, contreMc: opts.contreMc };
-      if (level === 'expert') {
+      const helpers = { margin: opts.margin ?? (level === 'machine' ? 15 : undefined), mcSuits: opts.mcSuits, mcWeight: opts.mcWeight, contreMc: opts.contreMc };
+      if (level === 'machine') {
         helpers.mcEstimate = (s, taker) => mcEstimate(view, rng, s, opts.bidWorlds ?? 10, opts.bidBudgetMs ?? 250, taker);
         helpers.capotProb = (s) => capotProbability(view, rng, s, 10, opts.bidBudgetMs ?? 200);
       } else if (level === 'confirme') {
         helpers.capotProb = (s) => capotProbability(view, rng, s, 6);
       }
-      action = decideBid(view, level, rng, helpers);
+      action = decideBid(view, level === 'machine' ? 'expert' : level, rng, helpers);
     } else if (view.phase === 'playing') {
-      if (level === 'expert') action = expertPlay(view, rng, opts.budgetMs ?? DEFAULT_BUDGET.expert);
+      if (level === 'machine') action = expertPlay(view, rng, opts.budgetMs ?? DEFAULT_BUDGET.machine);
+      else if (level === 'expert') action = humanPlay(view, rng, opts.flags && { ...opts.flags, oracle: (v, r) => expertPlay(v, r, opts.budgetMs ?? 200) });
       else action = heuristicPlay(view, rng, level);
     }
   } catch (e) {
