@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-06T21:16:09.291516+00:00",
+ "generated": "2026-12-08T02:57:41.754000+00:00",
  "sources": {
   "goozali": {
-   "count": 173,
+   "count": 180,
    "error": null
   },
   "greenhouse:fireblocks": {
@@ -14,7 +14,7 @@
    "error": null
   },
   "greenhouse:axonius": {
-   "count": 5,
+   "count": 4,
    "error": null
   },
   "greenhouse:bigid": {
@@ -38,11 +38,11 @@
    "error": null
   },
   "greenhouse:catonetworks": {
-   "count": 42,
+   "count": 44,
    "error": null
   },
   "greenhouse:forter": {
-   "count": 6,
+   "count": 8,
    "error": null
   },
   "greenhouse:payoneer": {
@@ -54,7 +54,7 @@
    "error": null
   },
   "greenhouse:similarweb": {
-   "count": 15,
+   "count": 16,
    "error": null
   },
   "greenhouse:taboola": {
@@ -66,11 +66,11 @@
    "error": null
   },
   "greenhouse:gongio": {
-   "count": 6,
+   "count": 5,
    "error": null
   },
   "greenhouse:sentinellabs": {
-   "count": 18,
+   "count": 17,
    "error": null
   },
   "greenhouse:saltsecurity": {
@@ -110,7 +110,7 @@
    "error": null
   },
   "greenhouse:zscaler": {
-   "count": 2,
+   "count": 3,
    "error": null
   },
   "greenhouse:datadog": {
@@ -118,7 +118,7 @@
    "error": null
   },
   "greenhouse:mongodb": {
-   "count": 6,
+   "count": 5,
    "error": null
   },
   "greenhouse:tripactions": {
@@ -166,7 +166,7 @@
    "error": null
   },
   "lever:mobileye": {
-   "count": 137,
+   "count": 130,
    "error": null
   },
   "ashby:lemonade": {
@@ -174,11 +174,11 @@
    "error": null
   },
   "ashby:moonactive": {
-   "count": 12,
+   "count": 11,
    "error": null
   },
   "ashby:honeybook": {
-   "count": 3,
+   "count": 4,
    "error": null
   },
   "ashby:finout": {
@@ -198,11 +198,11 @@
    "error": null
   },
   "smartrecruiters:Wix2": {
-   "count": 39,
+   "count": 40,
    "error": null
   },
   "smartrecruiters:CheckPointSoftwareTechnologies2": {
-   "count": 45,
+   "count": 47,
    "error": null
   },
   "smartrecruiters:kalturainc": {
@@ -214,11 +214,11 @@
    "error": null
   },
   "pcsx:NVIDIA": {
-   "count": 380,
+   "count": 363,
    "error": null
   },
   "pcsx:Microsoft": {
-   "count": 24,
+   "count": 21,
    "error": null
   },
   "pcsx:Qualcomm": {
@@ -230,15 +230,15 @@
    "error": null
   },
   "millennium": {
-   "count": 4,
+   "count": 3,
    "error": null
   },
   "amazon": {
-   "count": 157,
+   "count": 155,
    "error": null
   },
   "elbit": {
-   "count": 552,
+   "count": 542,
    "error": null
   },
   "iai": {
