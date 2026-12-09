@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-08T02:57:41.754000+00:00",
+ "generated": "2026-12-09T00:04:23.163702+00:00",
  "sources": {
   "goozali": {
-   "count": 180,
+   "count": 183,
    "error": null
   },
   "greenhouse:fireblocks": {
-   "count": 6,
+   "count": 5,
    "error": null
   },
   "greenhouse:orcasecurity": {
@@ -18,7 +18,7 @@
    "error": null
   },
   "greenhouse:bigid": {
-   "count": 3,
+   "count": 4,
    "error": null
   },
   "greenhouse:appsflyer": {
@@ -26,11 +26,11 @@
    "error": null
   },
   "greenhouse:riskified": {
-   "count": 24,
+   "count": 21,
    "error": null
   },
   "greenhouse:jfrog": {
-   "count": 27,
+   "count": 24,
    "error": null
   },
   "greenhouse:island": {
@@ -38,15 +38,15 @@
    "error": null
   },
   "greenhouse:catonetworks": {
-   "count": 44,
+   "count": 43,
    "error": null
   },
   "greenhouse:forter": {
-   "count": 8,
+   "count": 7,
    "error": null
   },
   "greenhouse:payoneer": {
-   "count": 24,
+   "count": 22,
    "error": null
   },
   "greenhouse:yotpo": {
@@ -58,7 +58,7 @@
    "error": null
   },
   "greenhouse:taboola": {
-   "count": 7,
+   "count": 6,
    "error": null
   },
   "greenhouse:transmitsecurity": {
@@ -66,11 +66,11 @@
    "error": null
   },
   "greenhouse:gongio": {
-   "count": 5,
+   "count": 6,
    "error": null
   },
   "greenhouse:sentinellabs": {
-   "count": 17,
+   "count": 16,
    "error": null
   },
   "greenhouse:saltsecurity": {
@@ -90,7 +90,7 @@
    "error": null
   },
   "greenhouse:optimove": {
-   "count": 1,
+   "count": 2,
    "error": null
   },
   "greenhouse:jamf": {
@@ -102,7 +102,7 @@
    "error": null
   },
   "greenhouse:gitlab": {
-   "count": 6,
+   "count": 7,
    "error": null
   },
   "greenhouse:okta": {
@@ -142,7 +142,7 @@
    "error": null
   },
   "greenhouse:connecteam": {
-   "count": 15,
+   "count": 12,
    "error": null
   },
   "greenhouse:monticelloam": {
@@ -166,7 +166,7 @@
    "error": null
   },
   "lever:mobileye": {
-   "count": 130,
+   "count": 135,
    "error": null
   },
   "ashby:lemonade": {
@@ -178,7 +178,7 @@
    "error": null
   },
   "ashby:honeybook": {
-   "count": 4,
+   "count": 5,
    "error": null
   },
   "ashby:finout": {
@@ -202,7 +202,7 @@
    "error": null
   },
   "smartrecruiters:CheckPointSoftwareTechnologies2": {
-   "count": 47,
+   "count": 44,
    "error": null
   },
   "smartrecruiters:kalturainc": {
@@ -214,15 +214,15 @@
    "error": null
   },
   "pcsx:NVIDIA": {
-   "count": 363,
+   "count": 364,
    "error": null
   },
   "pcsx:Microsoft": {
-   "count": 21,
+   "count": 23,
    "error": null
   },
   "pcsx:Qualcomm": {
-   "count": 33,
+   "count": 32,
    "error": null
   },
   "pcsx:PayPal": {
@@ -234,7 +234,7 @@
    "error": null
   },
   "amazon": {
-   "count": 155,
+   "count": 154,
    "error": null
   },
   "elbit": {
