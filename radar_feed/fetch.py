@@ -28,7 +28,7 @@ ROOT = Path(__file__).resolve().parent.parent
 ISRAEL = re.compile(r"israel|tel[ -]?aviv|herzliya|ramat[ -]?gan|haifa|yokneam|jerusalem|"
                     r"petah|petach|ra'?anana|netanya|rehovot|hod hasharon|kfar saba|"
                     r"beer[ -]?sheva|caesarea|bnei brak|givatayim|holon|rishon|airport city|"
-                    r"modiin|or yehuda|\bil\b", re.I)
+                    r"modiin|or yehuda|\btlv\b|ha'?shalom|\bil\b", re.I)
 
 
 def note(name, count=None, error=None):
@@ -151,12 +151,28 @@ GREENHOUSE = ["fireblocks", "orcasecurity", "axonius", "bigid", "appsflyer", "ri
               "transmitsecurity", "gongio", "sentinellabs", "saltsecurity", "apiiro", "augury",
               "duda", "optimove", "jamf", "elastic", "gitlab", "okta", "zscaler", "datadog",
               "mongodb", "tripactions", "eonio", "nanit", "scaleops", "nift", "connecteam",
-              "monticelloam", "beyondtrust", "via", "phasev"]
+              "monticelloam", "beyondtrust", "via", "phasev",
+              # added 10 Dec. 2026 after probing each board
+              "wizinc", "tipaltisolutions", "torq", "nice", "rubrik", "databricks", "stripe", "samsara",
+              "figma", "anthropic"]
 GREENHOUSE_EU = []
 LEVER = ["walkme"]
 LEVER_EU = ["mobileye"]
-ASHBY = ["lemonade", "moonactive", "honeybook", "finout", "monday.com", "Irregular", "ElevenLabs"]
-SMARTR = ["Wix2", "CheckPointSoftwareTechnologies2", "kalturainc", "nexarinc"]
+# moonactive (board now empty) and ElevenLabs (no Israel office) removed on 10 Dec. 2026
+ASHBY = ["lemonade", "honeybook", "finout", "monday.com", "Irregular", "snyk", "sisense", "redis", "snowflake"]
+SMARTR = ["Wix2", "CheckPointSoftwareTechnologies2", "kalturainc", "nexarinc", "Armis"]
+# Comeet career pages: (display name, slug/uid)
+COMEET = [("Fiverr", "fiverr/60.002"), ("Rapyd", "rapyd/73.00E"), ("SolarEdge", "SolarEdge/71.00A"),
+          ("Cyera", "cyera/17.008"), ("DriveNets", "drivenets/72.006"), ("Samsung", "samsung/D4.005"),
+          ("Mentee Robotics", "mentee_robotics/6A.002"), ("Kaltura", "kaltura/E2.00D")]
+# Workday sites: (display name, tenant, data centre, site). The last three are guesses: status.json shows if they fail.
+WORKDAY = [("Palo Alto Networks", "paloaltonetworks", "wd5", "panwexternalcareers"),
+           ("Cisco", "cisco", "wd5", "Cisco_Careers"),
+           ("Salesforce", "salesforce", "wd12", "External_Career_Site"),
+           ("Motorola Solutions", "motorolasolutions", "wd5", "Careers"),
+           ("Intel", "intel", "wd1", "External"),
+           ("Dell Technologies", "dell", "wd1", "External"),
+           ("Broadcom", "broadcom", "wd1", "External_Career")]
 
 
 def iso_date(s):
@@ -244,6 +260,54 @@ def ats():
             note(f"smartrecruiters:{c}", len(jobs) - n0)
         except Exception as e:
             note(f"smartrecruiters:{c}", error=str(e)[:120])
+    for name, slug in COMEET:
+        try:
+            n0 = len(jobs)
+            html = S.get(f"https://www.comeet.com/jobs/{slug}", timeout=60).text
+            m = re.search(r"COMPANY_POSITIONS_DATA\s*=\s*(\[.*?\]);\s*\n", html, re.S)
+            if not m:
+                raise RuntimeError("COMPANY_POSITIONS_DATA not found")
+            for x in json.loads(m.group(1)):
+                loc = x.get("location") or {}
+                if loc.get("country") != "IL":
+                    continue
+                add("Comeet", name, x.get("name"), f"{loc.get('name', '')}, {loc.get('city') or ''} Israel",
+                    x.get("url_comeet_hosted_page") or x.get("url_active_page") or "",
+                    x.get("time_updated", ""), f"cm-{x.get('uid')}")
+            note(f"comeet:{name}", len(jobs) - n0)
+        except Exception as e:
+            note(f"comeet:{name}", error=str(e)[:120])
+    for name, tenant, dc, site in WORKDAY:
+        try:
+            n0, off = len(jobs), 0
+            base = f"https://{tenant}.{dc}.myworkdayjobs.com"
+            while off < 200:
+                for attempt in range(4):
+                    r = S.post(f"{base}/wday/cxs/{tenant}/{site}/jobs", timeout=60,
+                               json={"appliedFacets": {}, "limit": 20, "offset": off, "searchText": "Israel"},
+                               headers={"Content-Type": "application/json", "Accept": "application/json"})
+                    if r.status_code != 429:
+                        break
+                    time.sleep(20 * (attempt + 1))
+                r.raise_for_status()
+                posts = r.json().get("jobPostings") or []
+                for x in posts:
+                    path = x.get("externalPath") or ""
+                    loc = f"{x.get('locationsText', '')} {path.split('/')[2] if path.count('/') > 2 else ''}".replace("-", " ")
+                    m = re.search(r"(\d+)\+? Days? Ago", x.get("postedOn") or "")
+                    age = int(m.group(1)) + (1 if "+" in (x.get("postedOn") or "") else 0) if m else \
+                        (1 if "Yesterday" in (x.get("postedOn") or "") else 0 if "Today" in (x.get("postedOn") or "") else None)
+                    posted = (NOW - timedelta(days=age)).isoformat() if age is not None else ""
+                    ref = (x.get("bulletFields") or [path.rsplit("_", 1)[-1]])[0]
+                    add("Workday", name, x.get("title"), loc, f"{base}/{site}{path}", posted, f"wd-{tenant}-{ref}")
+                off += 20
+                if len(posts) < 20:
+                    break
+                time.sleep(2)
+            note(f"workday:{name}", len(jobs) - n0)
+        except Exception as e:
+            note(f"workday:{name}", error=str(e)[:120])
+        time.sleep(5)
     # Eightfold pcsx
     for name, host, domain in (("NVIDIA", "jobs.nvidia.com", "nvidia.com"),
                                ("Microsoft", "apply.careers.microsoft.com", "microsoft.com"),
@@ -273,8 +337,10 @@ def ats():
         n0 = len(jobs)
         d = j("https://career.mlp.com/api/apply/v2/jobs?domain=mlp.com&location=Tel%20Aviv%2C%20Israel&start=0&num=50")
         for x in d.get("positions", []):
+            ts = x.get("t_create")
+            posted = datetime.fromtimestamp(ts, timezone.utc).isoformat() if isinstance(ts, (int, float)) else ""
             add("Millennium", "Millennium", x.get("name"), x.get("location") or "Tel Aviv, Israel",
-                x.get("canonicalPositionUrl"), "", f"mlp-{x.get('id')}")
+                x.get("canonicalPositionUrl"), posted, f"mlp-{x.get('id')}")
         note("millennium", len(jobs) - n0)
     except Exception as e:
         note("millennium", error=str(e)[:120])
@@ -304,16 +370,8 @@ def ats():
         note("elbit", len(jobs) - n0)
     except Exception as e:
         note("elbit", error=str(e)[:120])
-    try:
-        n0 = len(jobs)
-        for x in j("https://jobs.iai.co.il/wp-content/themes/tyco-wp/assets/json/jobs.json"):
-            jobs.append({"source": "IAI", "company": "IAI", "title": x.get("tl"),
-                         "location": f"{x.get('ct', '')} Israel", "category": x.get("jc"),
-                         "url": f"https://jobs.iai.co.il/job/{x.get('id')}", "posted": "",
-                         "id": f"iai-{x.get('id')}"})
-        note("iai", len(jobs) - n0)
-    except Exception as e:
-        note("iai", error=str(e)[:120])
+    # IAI (jobs.iai.co.il) answers scripts with an anti-bot page since Dec. 2026: source removed.
+    # IAI offers still reach the radar through Job Radar and Goozali.
     return jobs
 
 

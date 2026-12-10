@@ -21,7 +21,17 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install requests msgpack
-      - run: python radar_feed/probe.py
+      - run: python radar_feed/fetch.py
+      - name: Open list, first-seen dates and candidates
+        continue-on-error: true
+        run: |
+          mkdir -p /tmp/f
+          cp feeds/ats.json /tmp/f/feeds_ats.json
+          cp feeds/status.json /tmp/f/feeds_status.json
+          cp goozali/jobs.json /tmp/f/goozali_jobs.json || true
+          curl -sSf -m 120 -o /tmp/f/jobradar.json https://raw.githubusercontent.com/Elichaiza/job-radar/main/docs/data/jobs.json || true
+          python radar_feed/build_open.py /tmp/f feeds/open.json
+          python radar_feed/candidates.py /tmp/f feeds
       - name: Commit feed
         run: |
           git config user.name "radar-feed-bot"

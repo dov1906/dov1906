@@ -26,11 +26,12 @@ def pos_key(u):
     u = re.sub(r"#.*$", "", (u or "").strip().lower())
     m = re.search(r"linkedin\.com/.*?(\d{8,})", u)
     return "li:" + m.group(1) if m else re.sub(r"/+$", "", u)
-ATS = {"Greenhouse": "gh", "Lever": "lever", "Ashby": "ashby", "SmartRecruiters": "sr"}
+ATS = {"Greenhouse": "gh", "Lever": "lever", "Ashby": "ashby", "SmartRecruiters": "sr", "Comeet": "comeet", "Workday": "wd"}
 STAT = {"greenhouse": "gh", "lever": "lever", "ashby": "ashby", "smartrecruiters": "sr"}
 CO_ALIAS = {"tripactions": ["navan"], "sentinellabs": ["sentinelone"], "gongio": ["gong"], "eonio": ["eon"], "monticelloam": ["monticello"],
             "wix2": ["wix"], "checkpointsoftwaretechnologies2": ["checkpoint"], "kalturainc": ["kaltura"], "nexarinc": ["nexar"], "monday.com": ["monday"],
-            "amazon": ["aws", "amazonwebservices"], "elbit": ["elbitsystems"]}
+            "amazon": ["aws", "amazonwebservices"], "elbit": ["elbitsystems"], "wizinc": ["wiz"], "tipaltisolutions": ["tipalti"],
+            "palo alto networks": ["paloalto"], "dell technologies": ["dell"]}
 # Sites lus en entier par le flux : une annonce absente y est fermée
 FULL = ("elbit", "amazon", "nvidia")
 ats = json.load(open(src + "/feeds_ats.json")); status = json.load(open(src + "/feeds_status.json"))

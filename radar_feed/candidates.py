@@ -33,7 +33,7 @@ TIER2 = {"amazon", "aws", "amazonwebservices", "annapurnalabs", "monday", "monda
          "taboola", "similarweb", "riskified", "forter", "payoneer", "walkme", "samsung", "ibm", "oracle",
          "sap", "vmware", "redhat", "snowflake", "databricks", "stripe", "uber", "booking", "ebay",
          "playtika", "nice", "varonis", "sapiens", "amdocs", "applied materials", "marvell", "arm",
-         "motorolasolutions", "transmitsecurity", "bigid", "irregular", "upwind", "torq", "drivenets"}
+         "motorolasolutions", "figma", "rubrik", "samsara", "redis", "kaltura", "tipalti", "torq", "transmitsecurity", "bigid", "irregular", "upwind", "torq", "drivenets"}
 # ESN, sociétés de placement, cabinets : jamais ajoutés
 BODYSHOP = re.compile(r"gotfriends|infinity labs|matrix|malam|\bness\b|\bsela\b|john bryce|experis|manpower|"
                       r"qualitest|taldor|bynet|ethosia|sqlink|\bepam\b|jobgether|deloitte|\bpwc\b|kpmg|accenture|"
@@ -59,7 +59,8 @@ NAMES = {"gongio": "Gong", "sentinellabs": "SentinelOne", "tripactions": "Navan"
          "kalturainc": "Kaltura", "nexarinc": "Nexar", "monday.com": "monday.com", "catonetworks": "Cato Networks",
          "orcasecurity": "Orca Security", "transmitsecurity": "Transmit Security", "saltsecurity": "Salt Security",
          "jfrog": "JFrog", "bigid": "BigID", "appsflyer": "AppsFlyer", "gitlab": "GitLab", "mongodb": "MongoDB",
-         "scaleops": "ScaleOps", "beyondtrust": "BeyondTrust", "walkme": "WalkMe", "honeybook": "HoneyBook",
+         "scaleops": "ScaleOps", "wizinc": "Wiz", "tipaltisolutions": "Tipalti", "nice": "NICE", "snyk": "Snyk",
+         "sisense": "Sisense", "redis": "Redis", "snowflake": "Snowflake", "armis": "Armis", "beyondtrust": "BeyondTrust", "walkme": "WalkMe", "honeybook": "HoneyBook",
          "similarweb": "Similarweb", "moonactive": "Moon Active", "elevenlabs": "ElevenLabs", "phasev": "PhaseV"}
 SUFFIX = {"inc", "ltd", "llc", "corp", "co", "software", "technologies", "technology", "group", "israel",
           "com", "io", "labs", "limited"}
