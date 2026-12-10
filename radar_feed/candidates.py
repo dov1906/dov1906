@@ -39,7 +39,7 @@ BODYSHOP = re.compile(r"gotfriends|infinity labs|matrix|malam|\bness\b|\bsela\b|
                       r"qualitest|taldor|bynet|ethosia|sqlink|\bepam\b|jobgether|deloitte|\bpwc\b|kpmg|accenture|"
                       r"\bey\b|ernst|tata|infosys|wipro|capgemini|cognizant|aman group|one1|hi-?tech jobs|"
                       r"nisha|dialog|logika|elad|emet|abra|comm-?it|yael group|adecco|randstad|recruit|staffing|"
-                      r"placement|headhunt|talent|stealth|confidential", re.I)
+                      r"placement|headhunt|talent|stealth|confiden|sme careers", re.I)
 # Boîtes que Dov a déjà écartées en bloc le 7 déc. (trop petites ou hors cible pour lui) : on ne les repropose pas
 SKIP = {re.sub(r"[^a-z0-9]+", "", x.lower()) for x in """AllCloud|Commit|Compie Pro|Compie Technologies|Gini Apps|Gini-Apps|
 Moveo Group|MoovingON|Profisea Labs|TLVTech|QualityAI|TSG|Integress, Inc.|Unilink Ltd.|iGATES|Mobile Group|
@@ -210,13 +210,25 @@ def load(name):
 
 
 def job_id(key, url):
-    m = UUID.search(key) or UUID.search(str(url).lower())
+    """Identifiant du poste tel que le site le donne (sert à retrouver un job déjà en base)."""
+    u = str(url or "")
+    m = UUID.search(key) or UUID.search(u.lower())
     if m:
         return m.group(0)
-    li = re.search(r"linkedin\.com/.*?(\d{8,})", str(url))
+    li = re.search(r"linkedin\.com/.*?(\d{8,})", u)
     if li:
         return "li" + li.group(1)
-    return re.split(r"[:\-]", key)[-1] if re.search(r"[:\-]", key) else key
+    cm = re.findall(r"/([0-9A-Z]{2}\.[0-9A-Z]{3})(?=/|$|\?)", u)          # Comeet : .../FE.573
+    if cm:
+        return cm[-1]
+    gh = re.search(r"gh_jid=(\d+)|greenhouse\.io/[^?#]*?/jobs/(\d+)", u)
+    if gh:
+        return gh.group(1) or gh.group(2)
+    wd = re.search(r"myworkdayjobs\.com/.*_([A-Za-z]{0,3}-?\d{4,}(?:-\d+)?)(?:[/?#]|$)", u)
+    if wd:
+        return wd.group(1)
+    k = re.sub(r"^(jr|gz)-", "", key)
+    return k.split(":")[-1] if ":" in k else (k.split("-", 1)[1] if "-" in k else k)
 
 
 def items():
