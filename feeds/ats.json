@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T11:21:29.708463+00:00",
+ "generated": "2026-12-10T11:23:59.446185+00:00",
  "count": 1748,
  "jobs": [
   {
@@ -9275,20 +9275,20 @@
   {
    "source": "Qualcomm",
    "company": "Qualcomm",
+   "title": "FY27 Intern - Firmware Engineering Intern, 5G/6G Modem - Hod HaSharon",
+   "location": "Hod Hasharon, Haifa District, Israel",
+   "url": "https://careers.qualcomm.com/careers/job/446722609807",
+   "posted": "2026-12-10",
+   "id": "qualcomm-446722609807"
+  },
+  {
+   "source": "Qualcomm",
+   "company": "Qualcomm",
    "title": "Physical Design Engineer, Senior Staff  - Hod Hasharon",
    "location": "Hod Hasharon, Haifa District, Israel",
    "url": "https://careers.qualcomm.com/careers/job/446719451179",
    "posted": "2026-10-01",
    "id": "qualcomm-446719451179"
-  },
-  {
-   "source": "Qualcomm",
-   "company": "Qualcomm",
-   "title": "Hardware Engineer Senior - Hod Hasharon",
-   "location": "Hod Hasharon, Haifa District, Israel",
-   "url": "https://careers.qualcomm.com/careers/job/446722593388",
-   "posted": "2026-12-10",
-   "id": "qualcomm-446722593388"
   },
   {
    "source": "Qualcomm",
@@ -10814,15 +10814,6 @@
   {
    "source": "Elbit",
    "company": "Elbit Systems",
-   "title": "קדם.ת חומר",
-   "location": "North Israel",
-   "url": "https://elbitsystemscareer.com/job/?jid=21300",
-   "posted": "2026-12-08",
-   "id": "el-21300"
-  },
-  {
-   "source": "Elbit",
-   "company": "Elbit Systems",
    "title": "איש/אשת SYSTEM בכיר/ה - תשתיות אפליקטיביות",
    "location": "North Israel",
    "url": "https://elbitsystemscareer.com/job/?jid=20227",
@@ -10954,6 +10945,15 @@
    "url": "https://elbitsystemscareer.com/job/?jid=21296",
    "posted": "2026-12-07",
    "id": "el-21296"
+  },
+  {
+   "source": "Elbit",
+   "company": "Elbit Systems",
+   "title": "קדם.ת חומר",
+   "location": "North Israel",
+   "url": "https://elbitsystemscareer.com/job/?jid=21300",
+   "posted": "2026-12-08",
+   "id": "el-21300"
   },
   {
    "source": "Elbit",
