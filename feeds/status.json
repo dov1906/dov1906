@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T11:31:46.831947+00:00",
+ "generated": "2026-12-10T12:04:21.244043+00:00",
  "sources": {
   "goozali": {
    "count": 203,
@@ -70,7 +70,7 @@
    "error": null
   },
   "greenhouse:sentinellabs": {
-   "count": 17,
+   "count": 16,
    "error": null
   },
   "greenhouse:saltsecurity": {
@@ -314,15 +314,7 @@
    "error": "429 Client Error: Too Many Requests for url: https://motorolasolutions.wd5.myworkdayjobs.com/wday/cxs/motorolasolutions/"
   },
   "workday:Intel": {
-   "count": null,
-   "error": "429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
-  },
-  "workday:Dell Technologies": {
-   "count": null,
-   "error": "422 Client Error: Unprocessable Entity for url: https://dell.wd1.myworkdayjobs.com/wday/cxs/dell/External/jobs"
-  },
-  "workday:Broadcom": {
-   "count": 0,
+   "count": 23,
    "error": null
   },
   "pcsx:NVIDIA": {

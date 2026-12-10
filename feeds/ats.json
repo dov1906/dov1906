@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-10T11:31:46.831947+00:00",
- "count": 2163,
+ "generated": "2026-12-10T12:04:21.244043+00:00",
+ "count": 2220,
  "jobs": [
   {
    "source": "Greenhouse",
@@ -1859,15 +1859,6 @@
   {
    "source": "Greenhouse",
    "company": "sentinellabs",
-   "title": "Staff Security Researcher - AI Detection",
-   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "url": "https://www.sentinelone.com/jobs/?gh_jid=7996120003",
-   "posted": "2026-12-10",
-   "id": "gh-7996120003"
-  },
-  {
-   "source": "Greenhouse",
-   "company": "sentinellabs",
    "title": "Threat Detection Engineering Manager",
    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
    "url": "https://www.sentinelone.com/jobs/?gh_jid=7708051003",
@@ -3715,18 +3706,18 @@
    "company": "samsara",
    "title": "Manager, Mid Market (Central)",
    "location": "Remote - IL; Remote - TX",
-   "url": "https://www.samsara.com/company/careers/roles/8325448?gh_jid=8325448",
+   "url": "https://www.samsara.com/company/careers/roles/8132379?gh_jid=8132379",
    "posted": "2026-12-07",
-   "id": "gh-8325448"
+   "id": "gh-8132379"
   },
   {
    "source": "Greenhouse",
    "company": "samsara",
    "title": "Manager, Mid Market (Central)",
    "location": "Remote - IL; Remote - TX",
-   "url": "https://www.samsara.com/company/careers/roles/8132379?gh_jid=8132379",
+   "url": "https://www.samsara.com/company/careers/roles/8325448?gh_jid=8325448",
    "posted": "2026-12-07",
-   "id": "gh-8132379"
+   "id": "gh-8325448"
   },
   {
    "source": "Greenhouse",
@@ -4078,6 +4069,15 @@
    "url": "https://jobs.eu.lever.co/mobileye/b2d82205-1d0a-4fbd-be32-1e77efa22c76",
    "posted": "2026-10-06",
    "id": "lv-mobileye-b2d82205-1d0a-4fbd-be32-1e77efa22c76"
+  },
+  {
+   "source": "Lever",
+   "company": "mobileye",
+   "title": "AVE Project Manager - AV Everywhere (Temporary Position)",
+   "location": "Jerusalem, Israel",
+   "url": "https://jobs.eu.lever.co/mobileye/2be0574b-0014-42fb-9402-83fc79c9dfd8",
+   "posted": "2026-12-10",
+   "id": "lv-mobileye-2be0574b-0014-42fb-9402-83fc79c9dfd8"
   },
   {
    "source": "Lever",
@@ -4618,15 +4618,6 @@
    "url": "https://jobs.eu.lever.co/mobileye/fffb9601-ec01-4f84-b021-905146110b25",
    "posted": "2026-11-24",
    "id": "lv-mobileye-fffb9601-ec01-4f84-b021-905146110b25"
-  },
-  {
-   "source": "Lever",
-   "company": "mobileye",
-   "title": "IT Procurement and Budget Coordinator",
-   "location": "Petah Tikva, Israel",
-   "url": "https://jobs.eu.lever.co/mobileye/dcc325d9-39cb-4c8d-bd60-7accbd60e891",
-   "posted": "2026-12-09",
-   "id": "lv-mobileye-dcc325d9-39cb-4c8d-bd60-7accbd60e891"
   },
   {
    "source": "Lever",
@@ -9292,6 +9283,321 @@
   },
   {
    "source": "Workday",
+   "company": "Cisco",
+   "title": "DFT Design Verification Team Lead",
+   "location": "2 Locations Tel Aviv Yafo Israel",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Tel-Aviv-Yafo-Israel/DV-DFT-Engineer_2014936",
+   "posted": "2026-12-06",
+   "id": "wd-cisco-2014936"
+  },
+  {
+   "source": "Workday",
+   "company": "Cisco",
+   "title": "Senior C++ Software Engineer",
+   "location": "Caesarea, Israel Caesarea Israel",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Caesarea-Israel/Senior-C---Software-Engineer_2023689",
+   "posted": "2026-11-26",
+   "id": "wd-cisco-2023689"
+  },
+  {
+   "source": "Workday",
+   "company": "Cisco",
+   "title": "Splunk Solutions Engineer - Israel",
+   "location": "South Netanya, Israel South Netanya Israel",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/South-Netanya-Israel/Splunk-Solutions-Engineer---Israel_2030848",
+   "posted": "2026-11-26",
+   "id": "wd-cisco-2030848"
+  },
+  {
+   "source": "Workday",
+   "company": "Cisco",
+   "title": "PCB Power Engineer- Cisco Silicon One",
+   "location": "Caesarea, Israel Caesarea Israel",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Caesarea-Israel/Power-Engineer--Cisco-Silicon-One_2029942",
+   "posted": "2026-11-25",
+   "id": "wd-cisco-2029942"
+  },
+  {
+   "source": "Workday",
+   "company": "Cisco",
+   "title": "Senior PCB Power  Engineer",
+   "location": "Caesarea, Israel Caesarea Israel",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Caesarea-Israel/Senior-Power-Engineer--Cisco-Silicon-One_2029941",
+   "posted": "2026-11-25",
+   "id": "wd-cisco-2029941"
+  },
+  {
+   "source": "Workday",
+   "company": "Cisco",
+   "title": "Software Engineer – System QA",
+   "location": "Caesarea, Israel Caesarea Israel",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Caesarea-Israel/Software-Engineer---System-QA_2031507",
+   "posted": "2026-11-25",
+   "id": "wd-cisco-2031507"
+  },
+  {
+   "source": "Workday",
+   "company": "Cisco",
+   "title": "Software Team Lead – System QA",
+   "location": "Caesarea, Israel Caesarea Israel",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Caesarea-Israel/Software-Team-Lead---System-QA_2032233",
+   "posted": "2026-11-25",
+   "id": "wd-cisco-2032233"
+  },
+  {
+   "source": "Workday",
+   "company": "Cisco",
+   "title": "Junior Software Engineer - ETR- Israel",
+   "location": "2 Locations Caesarea Israel",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Caesarea-Israel/Junior-Software-Engineer---ETR--Israel_2031073",
+   "posted": "2026-11-24",
+   "id": "wd-cisco-2031073"
+  },
+  {
+   "source": "Workday",
+   "company": "Cisco",
+   "title": "Junior System QA Engineer- ETR- Israel",
+   "location": "Caesarea, Israel Caesarea Israel",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Caesarea-Israel/Junior-System-QA-Engineer--ETR--Israel_2032722",
+   "posted": "2026-11-22",
+   "id": "wd-cisco-2032722"
+  },
+  {
+   "source": "Workday",
+   "company": "Cisco",
+   "title": "Electrical Post-Silicon Characterization & Validation- Hybrid",
+   "location": "Caesarea, Israel Caesarea Israel",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Caesarea-Israel/Electrical-Post-Silicon-Characterization---Validation-Engineer_2029416",
+   "posted": "2026-11-18",
+   "id": "wd-cisco-2029416"
+  },
+  {
+   "source": "Workday",
+   "company": "Cisco",
+   "title": "Hardware Engineer- Cisco Silicon One",
+   "location": "Caesarea, Israel Caesarea Israel",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Caesarea-Israel/Hardware-Engineer--Cisco-Silicon-One_2029926",
+   "posted": "2026-11-18",
+   "id": "wd-cisco-2029926"
+  },
+  {
+   "source": "Workday",
+   "company": "Cisco",
+   "title": "Customer Experience Customer Success Technical Leader - Splunk",
+   "location": "Tel Aviv Yafo, Israel Tel Aviv Yafo Israel",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Tel-Aviv-Yafo-Israel/Customer-Experience-Customer-Success-Technical-Leader_2028703",
+   "posted": "2026-11-17",
+   "id": "wd-cisco-2028703"
+  },
+  {
+   "source": "Workday",
+   "company": "Cisco",
+   "title": "ASIC Design Engineer",
+   "location": "Caesarea, Israel Caesarea Israel",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Caesarea-Israel/ASIC-Design-Engineer_2029218",
+   "posted": "2026-11-17",
+   "id": "wd-cisco-2029218"
+  },
+  {
+   "source": "Workday",
+   "company": "Cisco",
+   "title": "ASIC Verification Engineer",
+   "location": "Caesarea, Israel Caesarea Israel",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Caesarea-Israel/ASIC-Verification-Engineer_2029219",
+   "posted": "2026-11-16",
+   "id": "wd-cisco-2029219"
+  },
+  {
+   "source": "Workday",
+   "company": "Cisco",
+   "title": "Senior Software Engineer",
+   "location": "Tel Aviv Yafo, Israel Tel Aviv Yafo Israel",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Tel-Aviv-Yafo-Israel/Senior-Software-Engineer_2030421",
+   "posted": "2026-11-15",
+   "id": "wd-cisco-2030421"
+  },
+  {
+   "source": "Workday",
+   "company": "Cisco",
+   "title": "Software Engineering Technical Leader",
+   "location": "Tel Aviv Yafo, Israel Tel Aviv Yafo Israel",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Tel-Aviv-Yafo-Israel/Software-Engineering-Technical-Leader_2030297",
+   "posted": "2026-11-15",
+   "id": "wd-cisco-2030297"
+  },
+  {
+   "source": "Workday",
+   "company": "Cisco",
+   "title": "Software Embedded Engineer",
+   "location": "2 Locations Caesarea Israel",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Caesarea-Israel/Software-Embedded-Engineer_2029925",
+   "posted": "2026-11-15",
+   "id": "wd-cisco-2029925"
+  },
+  {
+   "source": "Workday",
+   "company": "Cisco",
+   "title": "Hardware NPI & Product Engineer- Cisco Silicon One",
+   "location": "Caesarea, Israel Caesarea Israel",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Caesarea-Israel/Hardware-NPI---Product-Engineer--Cisco-Silicon-One_2029945",
+   "posted": "2026-11-09",
+   "id": "wd-cisco-2029945"
+  },
+  {
+   "source": "Workday",
+   "company": "Cisco",
+   "title": "Senior ASIC Board Design- Cisco Silicon One",
+   "location": "Caesarea, Israel Caesarea Israel",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Caesarea-Israel/ASIC-Board-Design--Cisco-Silicon-One_2029939",
+   "posted": "2026-11-09",
+   "id": "wd-cisco-2029939"
+  },
+  {
+   "source": "Workday",
+   "company": "Cisco",
+   "title": "ASIC Board Design Engineer — Cisco Silicon One",
+   "location": "Caesarea, Israel Caesarea Israel",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Caesarea-Israel/ASIC-Board-Design-Engineer---Cisco-Silicon-One_2029940",
+   "posted": "2026-11-09",
+   "id": "wd-cisco-2029940"
+  },
+  {
+   "source": "Workday",
+   "company": "Cisco",
+   "title": "PCB  Layout Engineer- Cisco Silicon One",
+   "location": "Caesarea, Israel Caesarea Israel",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Caesarea-Israel/PCB--Layout-Engineer--Cisco-Silicon-One_2029953",
+   "posted": "2026-11-09",
+   "id": "wd-cisco-2029953"
+  },
+  {
+   "source": "Workday",
+   "company": "Cisco",
+   "title": "Junior DFT Engineer- ETR- Israel",
+   "location": "Tel Aviv Yafo, Israel Tel Aviv Yafo Israel",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Tel-Aviv-Yafo-Israel/Junior-DFT-Engineer--ETR--Israel_2025235",
+   "posted": "2026-11-09",
+   "id": "wd-cisco-2025235"
+  },
+  {
+   "source": "Workday",
+   "company": "Cisco",
+   "title": "Senior DFT Engineer - Cisco Silicon One",
+   "location": "2 Locations Tel Aviv Yafo Israel",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Tel-Aviv-Yafo-Israel/ASIC-Engineer_2030200",
+   "posted": "2026-11-09",
+   "id": "wd-cisco-2030200"
+  },
+  {
+   "source": "Workday",
+   "company": "Cisco",
+   "title": "FPGA Design Engineer- Cisco Silicon One",
+   "location": "Caesarea, Israel Caesarea Israel",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Caesarea-Israel/FPGA-Design-Engineer--Cisco-Silicon-One_2029678",
+   "posted": "2026-11-09",
+   "id": "wd-cisco-2029678"
+  },
+  {
+   "source": "Workday",
+   "company": "Cisco",
+   "title": "Junior Physical Design Engineer - Israel - ETR",
+   "location": "Caesarea, Israel Caesarea Israel",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Caesarea-Israel/Junior-ASIC-Engineer---Israel---ETR_2005727",
+   "posted": "2026-11-09",
+   "id": "wd-cisco-2005727"
+  },
+  {
+   "source": "Workday",
+   "company": "Cisco",
+   "title": "DFT Engineer- Cisco Silicon One",
+   "location": "2 Locations Tel Aviv Yafo Israel",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Tel-Aviv-Yafo-Israel/DFT-Engineer--Cisco-Silicon-One_2028425",
+   "posted": "2026-11-09",
+   "id": "wd-cisco-2028425"
+  },
+  {
+   "source": "Workday",
+   "company": "Cisco",
+   "title": "Board Design Engineer",
+   "location": "Caesarea, Israel Caesarea Israel",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Caesarea-Israel/Board-Design-Engineer_2030168",
+   "posted": "2026-11-09",
+   "id": "wd-cisco-2030168"
+  },
+  {
+   "source": "Workday",
+   "company": "Cisco",
+   "title": "Lab Admin",
+   "location": "South Netanya, Israel South Netanya Israel",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/South-Netanya-Israel/Lab-Admin_2029949",
+   "posted": "2026-11-09",
+   "id": "wd-cisco-2029949"
+  },
+  {
+   "source": "Workday",
+   "company": "Cisco",
+   "title": "Senior Physical Design CAD",
+   "location": "2 Locations Caesarea Israel",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Caesarea-Israel/Senior-Physical-Design-CAD_2029411",
+   "posted": "2026-11-09",
+   "id": "wd-cisco-2029411"
+  },
+  {
+   "source": "Workday",
+   "company": "Cisco",
+   "title": "Software System Reliability Engineer",
+   "location": "Caesarea, Israel Caesarea Israel",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Caesarea-Israel/Software-System-Reliability-Engineer_2028216",
+   "posted": "2026-11-09",
+   "id": "wd-cisco-2028216"
+  },
+  {
+   "source": "Workday",
+   "company": "Cisco",
+   "title": "ASIC Engineer",
+   "location": "2 Locations Caesarea Israel",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Caesarea-Israel/ASIC-Engineer_2027418",
+   "posted": "2026-11-09",
+   "id": "wd-cisco-2027418"
+  },
+  {
+   "source": "Workday",
+   "company": "Cisco",
+   "title": "DevOps Infrastructure Engineer",
+   "location": "Caesarea, Israel Caesarea Israel",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Caesarea-Israel/DevOps-Infrastructure-Engineer_2027194",
+   "posted": "2026-11-09",
+   "id": "wd-cisco-2027194"
+  },
+  {
+   "source": "Workday",
+   "company": "Cisco",
+   "title": "Senior Modeling Software Engineer",
+   "location": "Tel Aviv Yafo, Israel Tel Aviv Yafo Israel",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Tel-Aviv-Yafo-Israel/Senior-Modeling-Software-Engineer_2027014-1",
+   "posted": "2026-11-09",
+   "id": "wd-cisco-2027014"
+  },
+  {
+   "source": "Workday",
+   "company": "Cisco",
+   "title": "Software Modeling Engineering Technical Lead",
+   "location": "Tel Aviv Yafo, Israel Tel Aviv Yafo Israel",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Tel-Aviv-Yafo-Israel/Software-Modeling-Engineering-Technical-Lead_2027015",
+   "posted": "2026-11-09",
+   "id": "wd-cisco-2027015"
+  },
+  {
+   "source": "Workday",
+   "company": "Cisco",
+   "title": "Software Engineering Technical Leader",
+   "location": "Tel Aviv Yafo, Israel Tel Aviv Yafo Israel",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Tel-Aviv-Yafo-Israel/Software-Engineering-Technical-Leader_2023939",
+   "posted": "2026-11-09",
+   "id": "wd-cisco-2023939"
+  },
+  {
+   "source": "Workday",
    "company": "Salesforce",
    "title": "AI Automation Offensive Security",
    "location": "Israel   Tel Aviv Israel   Tel Aviv",
@@ -9379,6 +9685,213 @@
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Israel---Tel-Aviv/Offensive-Security-Researcher_JR362697-1",
    "posted": "2026-11-09",
    "id": "wd-salesforce-JR362697"
+  },
+  {
+   "source": "Workday",
+   "company": "Intel",
+   "title": "Silicon Validation Engineering Manager",
+   "location": "2 Locations Israel Jerusalem",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Jerusalem/Silicon-Validation-Engineering-Manager_JR0289545",
+   "posted": "2026-12-09",
+   "id": "wd-intel-JR0289545"
+  },
+  {
+   "source": "Workday",
+   "company": "Intel",
+   "title": "Formal Verification Engineer",
+   "location": "3 Locations Israel Haifa",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Haifa/Formal-Verification-Engineer_JR0287702",
+   "posted": "2026-11-09",
+   "id": "wd-intel-JR0287702"
+  },
+  {
+   "source": "Workday",
+   "company": "Intel",
+   "title": "Senior AI Algorithms & GPU Performance Engineer",
+   "location": "2 Locations Israel Haifa",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Haifa/Senior-AI-Algorithms---GPU-Performance-Engineer_JR0289415",
+   "posted": "2026-12-06",
+   "id": "wd-intel-JR0289415"
+  },
+  {
+   "source": "Workday",
+   "company": "Intel",
+   "title": "AI Algorithms & GPU Performance Engineer",
+   "location": "2 Locations Israel Petah Tikva",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Petah-Tikva/AI-Algorithms---GPU-Performance-Engineer_JR0289412",
+   "posted": "2026-12-06",
+   "id": "wd-intel-JR0289412"
+  },
+  {
+   "source": "Workday",
+   "company": "Intel",
+   "title": "Senior Verification Engineer",
+   "location": "Israel, Haifa Israel Haifa",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Haifa/Senior-ASIC-Verification-Engineer_JR0285888",
+   "posted": "2026-11-30",
+   "id": "wd-intel-JR0285888"
+  },
+  {
+   "source": "Workday",
+   "company": "Intel",
+   "title": "Senior ASIC DFT Engineer",
+   "location": "Israel, Haifa Israel Haifa",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Haifa/Senior-ASIC-DFT-Engineer_JR0285887",
+   "posted": "2026-11-09",
+   "id": "wd-intel-JR0285887"
+  },
+  {
+   "source": "Workday",
+   "company": "Intel",
+   "title": "SOC Functional Validation Engineer",
+   "location": "Israel, Jerusalem Israel Jerusalem",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Jerusalem/SOC-Functional-Validation-Engineer_JR0289613",
+   "posted": "2026-11-27",
+   "id": "wd-intel-JR0289613"
+  },
+  {
+   "source": "Workday",
+   "company": "Intel",
+   "title": "Layout Student",
+   "location": "Israel, Haifa Israel Haifa",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Haifa/Layout-Student_JR0289701",
+   "posted": "2026-12-10",
+   "id": "wd-intel-JR0289701"
+  },
+  {
+   "source": "Workday",
+   "company": "Intel",
+   "title": "Practical Engineering Student -  Kiryat Gat",
+   "location": "Israel, Kiryat Gat Israel Kiryat Gat",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Practical-Engineering-Student----Kiryat-Gat_JR0281401",
+   "posted": "2026-11-09",
+   "id": "wd-intel-JR0281401"
+  },
+  {
+   "source": "Workday",
+   "company": "Intel",
+   "title": "Construction Project Manager",
+   "location": "Israel, Kiryat Gat Israel Kiryat Gat",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Construction-Project-Manager_JR0287282",
+   "posted": "2026-12-03",
+   "id": "wd-intel-JR0287282"
+  },
+  {
+   "source": "Workday",
+   "company": "Intel",
+   "title": "Facilities Experienced Electrical Engineer - Kiryat Gat",
+   "location": "Israel, Kiryat Gat Israel Kiryat Gat",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Facilities-Experienced-Electrical-Engineer---Kiryat-Gat_JR0287568",
+   "posted": "2026-11-09",
+   "id": "wd-intel-JR0287568"
+  },
+  {
+   "source": "Workday",
+   "company": "Intel",
+   "title": "Senior Hardware Design Engineer",
+   "location": "Israel, Petah Tikva Israel Petah Tikva",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Petah-Tikva/Senior-Hardware-Design-Engineer_JR0287498",
+   "posted": "2026-11-09",
+   "id": "wd-intel-JR0287498"
+  },
+  {
+   "source": "Workday",
+   "company": "Intel",
+   "title": "Senior Signal Integrity Engineer (Hands-on)",
+   "location": "Israel, Petah Tikva Israel Petah Tikva",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Petah-Tikva/Senior-Signal-Integrity-Engineer--Hands-on-_JR0287497",
+   "posted": "2026-11-09",
+   "id": "wd-intel-JR0287497"
+  },
+  {
+   "source": "Workday",
+   "company": "Intel",
+   "title": "Project Cost Engineer",
+   "location": "Israel, Kiryat Gat Israel Kiryat Gat",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Project-Cost-Engineer_JR0289021",
+   "posted": "2026-11-09",
+   "id": "wd-intel-JR0289021"
+  },
+  {
+   "source": "Workday",
+   "company": "Intel",
+   "title": "Manufacturing Technician for Intel Kiryat Gat",
+   "location": "Israel, Kiryat Gat Israel Kiryat Gat",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Manufacturing-Technician-for-Intel-Kiryat-Gat_JR0288605",
+   "posted": "2026-12-08",
+   "id": "wd-intel-JR0288605"
+  },
+  {
+   "source": "Workday",
+   "company": "Intel",
+   "title": "Manufacturing Training Engineer",
+   "location": "Israel, Kiryat Gat Israel Kiryat Gat",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Manufacturing-Training-Engineer_JR0289229-1",
+   "posted": "2026-11-17",
+   "id": "wd-intel-JR0289229"
+  },
+  {
+   "source": "Workday",
+   "company": "Intel",
+   "title": "Manufacturing Training Technician",
+   "location": "Israel, Kiryat Gat Israel Kiryat Gat",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Manufacturing-Training-Technician_JR0289237",
+   "posted": "2026-11-17",
+   "id": "wd-intel-JR0289237"
+  },
+  {
+   "source": "Workday",
+   "company": "Intel",
+   "title": "Module Engineering Technician for Intel Kiryat Gat",
+   "location": "Israel, Kiryat Gat Israel Kiryat Gat",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Module-Engineering-Technician-for-Intel-Kiryat-Gat_JR0287165",
+   "posted": "2026-12-06",
+   "id": "wd-intel-JR0287165"
+  },
+  {
+   "source": "Workday",
+   "company": "Intel",
+   "title": "Industrial Waste Systems Practical Engineering Student Working in Shifts - Kiryat Gat",
+   "location": "Israel, Kiryat Gat Israel Kiryat Gat",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Industrial-Waste-Systems-Practical-Engineering-Student-Working-in-Shifts---Kiryat-Gat_JR0289427",
+   "posted": "2026-11-24",
+   "id": "wd-intel-JR0289427"
+  },
+  {
+   "source": "Workday",
+   "company": "Intel",
+   "title": "Practical Engineering Student Working in Shifts - Kiryat Gat",
+   "location": "Israel, Kiryat Gat Israel Kiryat Gat",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Practical-Engineering-Student-Working-in-Shifts---Kiryat-Gat_JR0289426",
+   "posted": "2026-11-24",
+   "id": "wd-intel-JR0289426"
+  },
+  {
+   "source": "Workday",
+   "company": "Intel",
+   "title": "Practical Engineering Student for Intel Kiryat Gat",
+   "location": "Israel, Kiryat Gat Israel Kiryat Gat",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Practical-Engineering-Student-for-Intel-Kiryat-Gat_JR0289554",
+   "posted": "2026-11-29",
+   "id": "wd-intel-JR0289554"
+  },
+  {
+   "source": "Workday",
+   "company": "Intel",
+   "title": "FAB 28 Capital Strategic Planning data analyst - Msc Student position",
+   "location": "Israel, Kiryat Gat Israel Kiryat Gat",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/FAB-28-Capital-Strategic-Planning-data-analyst---Msc-Student-position_JR0289839",
+   "posted": "2026-12-10",
+   "id": "wd-intel-JR0289839"
+  },
+  {
+   "source": "Workday",
+   "company": "Intel",
+   "title": "Supply Chain Analyst",
+   "location": "2 Locations Israel Kiryat Gat",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Supply-Chain-Analyst_JR0288787",
+   "posted": "2026-11-26",
+   "id": "wd-intel-JR0288787"
   },
   {
    "source": "NVIDIA",
@@ -10216,15 +10729,6 @@
    "url": "https://jobs.nvidia.com/careers/job/893399060509",
    "posted": "2026-12-02",
    "id": "nvidia-893399060509"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
-   "title": "Principal Software Architect",
-   "location": "Israel, Tel Aviv",
-   "url": "https://jobs.nvidia.com/careers/job/893399094814",
-   "posted": "2026-12-03",
-   "id": "nvidia-893399094814"
   },
   {
    "source": "NVIDIA",
@@ -11089,6 +11593,15 @@
    "url": "https://jobs.nvidia.com/careers/job/893397676110",
    "posted": "2026-09-14",
    "id": "nvidia-893397676110"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "title": "Principal Software Architect",
+   "location": "Israel, Tel Aviv",
+   "url": "https://jobs.nvidia.com/careers/job/893399094814",
+   "posted": "2026-12-03",
+   "id": "nvidia-893399094814"
   },
   {
    "source": "NVIDIA",
@@ -12767,6 +13280,15 @@
   {
    "source": "Microsoft",
    "company": "Microsoft",
+   "title": "Hardware Engineer",
+   "location": "Israel, Multiple Locations, Multiple Locations",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557131204",
+   "posted": "2026-12-10",
+   "id": "microsoft-1970393557131204"
+  },
+  {
+   "source": "Microsoft",
+   "company": "Microsoft",
    "title": "Senior Security Researcher- Red Team",
    "location": "Israel, Multiple Locations, Multiple Locations",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557048175",
@@ -12790,15 +13312,6 @@
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557048179",
    "posted": "2026-12-04",
    "id": "microsoft-1970393557048179"
-  },
-  {
-   "source": "Microsoft",
-   "company": "Microsoft",
-   "title": "Hardware Engineer",
-   "location": "Israel, Multiple Locations, Multiple Locations",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557131204",
-   "posted": "2026-12-10",
-   "id": "microsoft-1970393557131204"
   },
   {
    "source": "Microsoft",
@@ -12875,24 +13388,6 @@
   {
    "source": "Qualcomm",
    "company": "Qualcomm",
-   "title": "Architecture Engineer, Senior Staff - Hod HaSharon",
-   "location": "Hod Hasharon, Haifa District, Israel",
-   "url": "https://careers.qualcomm.com/careers/job/446719863448",
-   "posted": "2026-07-20",
-   "id": "qualcomm-446719863448"
-  },
-  {
-   "source": "Qualcomm",
-   "company": "Qualcomm",
-   "title": "Test Engineer, Senior - Hod Hasharon",
-   "location": "Hod Hasharon, Haifa District, Israel",
-   "url": "https://careers.qualcomm.com/careers/job/446720243269",
-   "posted": "",
-   "id": "qualcomm-446720243269"
-  },
-  {
-   "source": "Qualcomm",
-   "company": "Qualcomm",
    "title": "Experienced DSP & AI Development Engineer  - Hod HaSharon",
    "location": "Hod Hasharon, Haifa District, Israel",
    "url": "https://careers.qualcomm.com/careers/job/446719433144",
@@ -12947,11 +13442,20 @@
   {
    "source": "Qualcomm",
    "company": "Qualcomm",
-   "title": "Staff Hardware Engineer - Hod Hasharon",
+   "title": "Design Engineer - Hod Hasharon",
    "location": "Hod Hasharon, Haifa District, Israel",
-   "url": "https://careers.qualcomm.com/careers/job/446722593370",
-   "posted": "2026-12-10",
-   "id": "qualcomm-446722593370"
+   "url": "https://careers.qualcomm.com/careers/job/446720932891",
+   "posted": "2026-10-07",
+   "id": "qualcomm-446720932891"
+  },
+  {
+   "source": "Qualcomm",
+   "company": "Qualcomm",
+   "title": "Pre-Silicon Verification Engineer - Hod Hasharon",
+   "location": "Hod Hasharon, Haifa District, Israel",
+   "url": "https://careers.qualcomm.com/careers/job/446720273102",
+   "posted": "2026-08-27",
+   "id": "qualcomm-446720273102"
   },
   {
    "source": "Qualcomm",
@@ -13010,6 +13514,51 @@
   {
    "source": "Qualcomm",
    "company": "Qualcomm",
+   "title": "Staff Hardware Engineer - Hod Hasharon",
+   "location": "Hod Hasharon, Haifa District, Israel",
+   "url": "https://careers.qualcomm.com/careers/job/446722593370",
+   "posted": "2026-12-10",
+   "id": "qualcomm-446722593370"
+  },
+  {
+   "source": "Qualcomm",
+   "company": "Qualcomm",
+   "title": "RTL Verification Engineer  - Hod HaSharon",
+   "location": "Hod Hasharon, Haifa District, Israel",
+   "url": "https://careers.qualcomm.com/careers/job/446722610336",
+   "posted": "2026-12-10",
+   "id": "qualcomm-446722610336"
+  },
+  {
+   "source": "Qualcomm",
+   "company": "Qualcomm",
+   "title": "Architecture Engineer, Senior Staff - Hod HaSharon",
+   "location": "Hod Hasharon, Haifa District, Israel",
+   "url": "https://careers.qualcomm.com/careers/job/446719863448",
+   "posted": "2026-07-20",
+   "id": "qualcomm-446719863448"
+  },
+  {
+   "source": "Qualcomm",
+   "company": "Qualcomm",
+   "title": "Senior Test Engineer - Hod Hasharon",
+   "location": "Hod Hasharon, Haifa District, Israel",
+   "url": "https://careers.qualcomm.com/careers/job/446720247451",
+   "posted": "2026-12-10",
+   "id": "qualcomm-446720247451"
+  },
+  {
+   "source": "Qualcomm",
+   "company": "Qualcomm",
+   "title": "Hardware Engineer Senior - Hod Hasharon",
+   "location": "Hod Hasharon, Haifa District, Israel",
+   "url": "https://careers.qualcomm.com/careers/job/446722593388",
+   "posted": "2026-12-10",
+   "id": "qualcomm-446722593388"
+  },
+  {
+   "source": "Qualcomm",
+   "company": "Qualcomm",
    "title": "FY27 Intern - System Integration - Hod HaSharon",
    "location": "Hod Hasharon, Haifa District, Israel",
    "url": "https://careers.qualcomm.com/careers/job/446722609472",
@@ -13028,47 +13577,11 @@
   {
    "source": "Qualcomm",
    "company": "Qualcomm",
-   "title": "Hardware Engineer Senior - Hod Hasharon",
-   "location": "Hod Hasharon, Haifa District, Israel",
-   "url": "https://careers.qualcomm.com/careers/job/446722593388",
-   "posted": "2026-12-10",
-   "id": "qualcomm-446722593388"
-  },
-  {
-   "source": "Qualcomm",
-   "company": "Qualcomm",
-   "title": "Hardware Engineer Senior - Hod Hasharon",
-   "location": "Hod Hasharon, Haifa District, Israel",
-   "url": "https://careers.qualcomm.com/careers/job/446722593388",
-   "posted": "2026-12-10",
-   "id": "qualcomm-446722593388"
-  },
-  {
-   "source": "Qualcomm",
-   "company": "Qualcomm",
-   "title": "RTL Verification Engineer  - Hod HaSharon",
-   "location": "Hod Hasharon, Haifa District, Israel",
-   "url": "https://careers.qualcomm.com/careers/job/446722610336",
-   "posted": "2026-12-10",
-   "id": "qualcomm-446722610336"
-  },
-  {
-   "source": "Qualcomm",
-   "company": "Qualcomm",
    "title": "Senior Software Engineer, Core AI Software - Haifa",
    "location": "Haifa, Haifa District, Israel",
    "url": "https://careers.qualcomm.com/careers/job/446718149954",
    "posted": "2026-10-22",
    "id": "qualcomm-446718149954"
-  },
-  {
-   "source": "Qualcomm",
-   "company": "Qualcomm",
-   "title": "RTL Verification Engineer  - Haifa",
-   "location": "Haifa, Haifa District, Israel",
-   "url": "https://careers.qualcomm.com/careers/job/446720747145",
-   "posted": "",
-   "id": "qualcomm-446720747145"
   },
   {
    "source": "Qualcomm",
@@ -19157,20 +19670,20 @@
   {
    "source": "Elbit",
    "company": "Elbit Systems",
-   "title": "הנדסאי.ת ייצור",
-   "location": "Sharon Israel",
-   "url": "https://elbitsystemscareer.com/job/?jid=19482",
-   "posted": "2025-05-21",
-   "id": "el-19482"
-  },
-  {
-   "source": "Elbit",
-   "company": "Elbit Systems",
    "title": "הנדסאי.ת לתחזוקת מתקני בדיקה",
    "location": "Shfela Israel",
    "url": "https://elbitsystemscareer.com/job/?jid=20828",
    "posted": "2026-07-08",
    "id": "el-20828"
+  },
+  {
+   "source": "Elbit",
+   "company": "Elbit Systems",
+   "title": "הנדסאי.ת ייצור",
+   "location": "Sharon Israel",
+   "url": "https://elbitsystemscareer.com/job/?jid=19482",
+   "posted": "2025-05-21",
+   "id": "el-19482"
   },
   {
    "source": "Elbit",
@@ -19283,20 +19796,20 @@
   {
    "source": "Elbit",
    "company": "Elbit Systems",
-   "title": "ראש.ת תחום מערכות אלקטרומכניות",
-   "location": "Sharon Israel",
-   "url": "https://elbitsystemscareer.com/job/?jid=19985",
-   "posted": "2026-02-03",
-   "id": "el-19985"
-  },
-  {
-   "source": "Elbit",
-   "company": "Elbit Systems",
    "title": "קניין.ית טכנולוגי.ת",
    "location": "North Israel",
    "url": "https://elbitsystemscareer.com/job/?jid=20770",
    "posted": "2026-07-01",
    "id": "el-20770"
+  },
+  {
+   "source": "Elbit",
+   "company": "Elbit Systems",
+   "title": "ראש.ת תחום מערכות אלקטרומכניות",
+   "location": "Sharon Israel",
+   "url": "https://elbitsystemscareer.com/job/?jid=19985",
+   "posted": "2026-02-03",
+   "id": "el-19985"
   },
   {
    "source": "Elbit",
@@ -19382,20 +19895,20 @@
   {
    "source": "Elbit",
    "company": "Elbit Systems",
-   "title": "Operations Quality Inspector",
-   "location": "Center Israel",
-   "url": "https://elbitsystemscareer.com/job/?jid=19346",
-   "posted": "2025-03-27",
-   "id": "el-19346"
-  },
-  {
-   "source": "Elbit",
-   "company": "Elbit Systems",
    "title": "Mechanical Quality Inspector",
    "location": "Center Israel",
    "url": "https://elbitsystemscareer.com/job/?jid=20508",
    "posted": "2026-05-18",
    "id": "el-20508"
+  },
+  {
+   "source": "Elbit",
+   "company": "Elbit Systems",
+   "title": "Operations Quality Inspector",
+   "location": "Center Israel",
+   "url": "https://elbitsystemscareer.com/job/?jid=19346",
+   "posted": "2025-03-27",
+   "id": "el-19346"
   },
   {
    "source": "Elbit",
