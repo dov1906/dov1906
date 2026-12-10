@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T11:23:59.446185+00:00",
+ "generated": "2026-12-10T11:31:46.831947+00:00",
  "sources": {
   "goozali": {
    "count": 203,
@@ -158,7 +158,47 @@
    "error": null
   },
   "greenhouse:phasev": {
-   "count": 0,
+   "count": 6,
+   "error": null
+  },
+  "greenhouse:wizinc": {
+   "count": 28,
+   "error": null
+  },
+  "greenhouse:tipaltisolutions": {
+   "count": 5,
+   "error": null
+  },
+  "greenhouse:torq": {
+   "count": 1,
+   "error": null
+  },
+  "greenhouse:nice": {
+   "count": 14,
+   "error": null
+  },
+  "greenhouse:rubrik": {
+   "count": 3,
+   "error": null
+  },
+  "greenhouse:databricks": {
+   "count": 5,
+   "error": null
+  },
+  "greenhouse:stripe": {
+   "count": 19,
+   "error": null
+  },
+  "greenhouse:samsara": {
+   "count": 6,
+   "error": null
+  },
+  "greenhouse:figma": {
+   "count": 4,
+   "error": null
+  },
+  "greenhouse:anthropic": {
+   "count": 10,
    "error": null
   },
   "lever:walkme": {
@@ -170,11 +210,7 @@
    "error": null
   },
   "ashby:lemonade": {
-   "count": 0,
-   "error": null
-  },
-  "ashby:moonactive": {
-   "count": 0,
+   "count": 20,
    "error": null
   },
   "ashby:honeybook": {
@@ -193,8 +229,20 @@
    "count": 11,
    "error": null
   },
-  "ashby:ElevenLabs": {
-   "count": 0,
+  "ashby:snyk": {
+   "count": 1,
+   "error": null
+  },
+  "ashby:sisense": {
+   "count": 1,
+   "error": null
+  },
+  "ashby:redis": {
+   "count": 1,
+   "error": null
+  },
+  "ashby:snowflake": {
+   "count": 17,
    "error": null
   },
   "smartrecruiters:Wix2": {
@@ -213,12 +261,76 @@
    "count": 2,
    "error": null
   },
+  "smartrecruiters:Armis": {
+   "count": 2,
+   "error": null
+  },
+  "comeet:Fiverr": {
+   "count": 6,
+   "error": null
+  },
+  "comeet:Rapyd": {
+   "count": 4,
+   "error": null
+  },
+  "comeet:SolarEdge": {
+   "count": 31,
+   "error": null
+  },
+  "comeet:Cyera": {
+   "count": 25,
+   "error": null
+  },
+  "comeet:DriveNets": {
+   "count": 48,
+   "error": null
+  },
+  "comeet:Samsung": {
+   "count": 13,
+   "error": null
+  },
+  "comeet:Mentee Robotics": {
+   "count": 13,
+   "error": null
+  },
+  "comeet:Kaltura": {
+   "count": 16,
+   "error": null
+  },
+  "workday:Palo Alto Networks": {
+   "count": 105,
+   "error": null
+  },
+  "workday:Cisco": {
+   "count": null,
+   "error": "429 Client Error: Too Many Requests for url: https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/jobs"
+  },
+  "workday:Salesforce": {
+   "count": 10,
+   "error": null
+  },
+  "workday:Motorola Solutions": {
+   "count": null,
+   "error": "429 Client Error: Too Many Requests for url: https://motorolasolutions.wd5.myworkdayjobs.com/wday/cxs/motorolasolutions/"
+  },
+  "workday:Intel": {
+   "count": null,
+   "error": "429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
+  },
+  "workday:Dell Technologies": {
+   "count": null,
+   "error": "422 Client Error: Unprocessable Entity for url: https://dell.wd1.myworkdayjobs.com/wday/cxs/dell/External/jobs"
+  },
+  "workday:Broadcom": {
+   "count": 0,
+   "error": null
+  },
   "pcsx:NVIDIA": {
    "count": 362,
    "error": null
   },
   "pcsx:Microsoft": {
-   "count": 23,
+   "count": 24,
    "error": null
   },
   "pcsx:Qualcomm": {
@@ -240,10 +352,6 @@
   "elbit": {
    "count": 547,
    "error": null
-  },
-  "iai": {
-   "count": null,
-   "error": "Expecting value: line 1 column 1 (char 0)"
   }
  }
 }
