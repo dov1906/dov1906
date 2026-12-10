@@ -281,13 +281,13 @@ def ats():
             n0, off = len(jobs), 0
             base = f"https://{tenant}.{dc}.myworkdayjobs.com"
             while off < 200:
-                for attempt in range(5):
+                for attempt in range(3):   # short on purpose: a refused site must not hold the whole run
                     r = S.post(f"{base}/wday/cxs/{tenant}/{site}/jobs", timeout=60,
                                json={"appliedFacets": {}, "limit": 20, "offset": off, "searchText": "Israel"},
                                headers={"Content-Type": "application/json", "Accept": "application/json"})
                     if r.status_code != 429:
                         break
-                    time.sleep(30 * (attempt + 1))
+                    time.sleep(15 * (attempt + 1))
                 r.raise_for_status()
                 posts = r.json().get("jobPostings") or []
                 for x in posts:
@@ -306,7 +306,7 @@ def ats():
             note(f"workday:{name}", len(jobs) - n0)
         except Exception as e:
             note(f"workday:{name}", error=str(e)[:120])
-        time.sleep(30)
+        time.sleep(10)
     # Eightfold pcsx
     for name, host, domain in (("NVIDIA", "jobs.nvidia.com", "nvidia.com"),
                                ("Microsoft", "apply.careers.microsoft.com", "microsoft.com"),
