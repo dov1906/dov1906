@@ -159,6 +159,19 @@ ASHBY = ["lemonade", "moonactive", "honeybook", "finout", "monday.com", "Irregul
 SMARTR = ["Wix2", "CheckPointSoftwareTechnologies2", "kalturainc", "nexarinc"]
 
 
+def iso_date(s):
+    """'December  9, 2026' -> '2026-12-09' (Amazon); anything unreadable -> ''."""
+    s = " ".join(str(s or "").split())
+    if re.match(r"\d{4}-\d{2}-\d{2}", s):
+        return s[:10]
+    for fmt in ("%B %d, %Y", "%b %d, %Y"):
+        try:
+            return datetime.strptime(s, fmt).date().isoformat()
+        except ValueError:
+            pass
+    return ""
+
+
 def j(url, **kw):
     for attempt in range(4):
         r = S.get(url, timeout=60, **kw)
@@ -276,7 +289,7 @@ def ats():
             for x in js:
                 add("Amazon", x.get("company_name") or "Amazon", x.get("title"),
                     f"{x.get('city', '')}, Israel", "https://www.amazon.jobs" + (x.get("job_path") or ""),
-                    x.get("posted_date", ""), f"amazon-{x.get('id_icims')}")
+                    iso_date(x.get("posted_date", "")), f"amazon-{x.get('id_icims')}")
             off += 100
         note("amazon", len(jobs) - n0)
     except Exception as e:
