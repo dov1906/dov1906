@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-10T04:07:14.785194+00:00",
+ "generated": "2026-12-10T11:21:29.708463+00:00",
  "sources": {
   "goozali": {
-   "count": 173,
+   "count": 203,
    "error": null
   },
   "greenhouse:fireblocks": {
@@ -38,15 +38,15 @@
    "error": null
   },
   "greenhouse:catonetworks": {
-   "count": 42,
+   "count": 43,
    "error": null
   },
   "greenhouse:forter": {
-   "count": 7,
+   "count": 6,
    "error": null
   },
   "greenhouse:payoneer": {
-   "count": 19,
+   "count": 18,
    "error": null
   },
   "greenhouse:yotpo": {
@@ -134,7 +134,7 @@
    "error": null
   },
   "greenhouse:scaleops": {
-   "count": 32,
+   "count": 33,
    "error": null
   },
   "greenhouse:nift": {
@@ -154,7 +154,7 @@
    "error": null
   },
   "greenhouse:via": {
-   "count": 18,
+   "count": 19,
    "error": null
   },
   "greenhouse:phasev": {
@@ -190,7 +190,7 @@
    "error": null
   },
   "ashby:Irregular": {
-   "count": 12,
+   "count": 11,
    "error": null
   },
   "ashby:ElevenLabs": {
@@ -202,7 +202,7 @@
    "error": null
   },
   "smartrecruiters:CheckPointSoftwareTechnologies2": {
-   "count": 40,
+   "count": 39,
    "error": null
   },
   "smartrecruiters:kalturainc": {
@@ -222,7 +222,7 @@
    "error": null
   },
   "pcsx:Qualcomm": {
-   "count": 29,
+   "count": 31,
    "error": null
   },
   "pcsx:PayPal": {
@@ -234,7 +234,7 @@
    "error": null
   },
   "amazon": {
-   "count": 151,
+   "count": 152,
    "error": null
   },
   "elbit": {
