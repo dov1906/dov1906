@@ -165,14 +165,13 @@ SMARTR = ["Wix2", "CheckPointSoftwareTechnologies2", "kalturainc", "nexarinc", "
 COMEET = [("Fiverr", "fiverr/60.002"), ("Rapyd", "rapyd/73.00E"), ("SolarEdge", "SolarEdge/71.00A"),
           ("Cyera", "cyera/17.008"), ("DriveNets", "drivenets/72.006"), ("Samsung", "samsung/D4.005"),
           ("Mentee Robotics", "mentee_robotics/6A.002"), ("Kaltura", "kaltura/E2.00D")]
-# Workday sites: (display name, tenant, data centre, site). The last three are guesses: status.json shows if they fail.
+# Workday sites: (display name, tenant, data centre, site). Workday limits requests per address: slow pace on purpose.
+# Intel's site name is unverified (429 during the 10 Dec. test); Dell and Broadcom were tried and did not answer.
 WORKDAY = [("Palo Alto Networks", "paloaltonetworks", "wd5", "panwexternalcareers"),
            ("Cisco", "cisco", "wd5", "Cisco_Careers"),
            ("Salesforce", "salesforce", "wd12", "External_Career_Site"),
            ("Motorola Solutions", "motorolasolutions", "wd5", "Careers"),
-           ("Intel", "intel", "wd1", "External"),
-           ("Dell Technologies", "dell", "wd1", "External"),
-           ("Broadcom", "broadcom", "wd1", "External_Career")]
+           ("Intel", "intel", "wd1", "External")]
 
 
 def iso_date(s):
@@ -282,13 +281,13 @@ def ats():
             n0, off = len(jobs), 0
             base = f"https://{tenant}.{dc}.myworkdayjobs.com"
             while off < 200:
-                for attempt in range(4):
+                for attempt in range(5):
                     r = S.post(f"{base}/wday/cxs/{tenant}/{site}/jobs", timeout=60,
                                json={"appliedFacets": {}, "limit": 20, "offset": off, "searchText": "Israel"},
                                headers={"Content-Type": "application/json", "Accept": "application/json"})
                     if r.status_code != 429:
                         break
-                    time.sleep(20 * (attempt + 1))
+                    time.sleep(30 * (attempt + 1))
                 r.raise_for_status()
                 posts = r.json().get("jobPostings") or []
                 for x in posts:
@@ -303,11 +302,11 @@ def ats():
                 off += 20
                 if len(posts) < 20:
                     break
-                time.sleep(2)
+                time.sleep(4)
             note(f"workday:{name}", len(jobs) - n0)
         except Exception as e:
             note(f"workday:{name}", error=str(e)[:120])
-        time.sleep(5)
+        time.sleep(30)
     # Eightfold pcsx
     for name, host, domain in (("NVIDIA", "jobs.nvidia.com", "nvidia.com"),
                                ("Microsoft", "apply.careers.microsoft.com", "microsoft.com"),

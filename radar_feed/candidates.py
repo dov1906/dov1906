@@ -117,6 +117,12 @@ KEEP = re.compile(r"software|developer|programmer|back-?end|full.?stack|\bmobile
                   r"\bllm|deep learning|computer vision|\bnlp\b|forward deployed|member of (the )?technical staff|"
                   r"real.?time|\bkernel\b|\blinux\b|compiler|low.?level|algorithm|research engineer|"
                   r"r&d engineer|\bengineer(ing)? (i|ii|1|2)\b|new grad|graduate", re.I)
+# Un intitulé gardé doit nommer un métier de développement, et aucun métier voisin (vente, juridique, contenu…)
+ROLE = re.compile(r"engineer|developer|programmer|devops|\bsre\b|\bsde\b|\bswe\b|member of (the )?technical staff|"
+                  r"software|firmware|full.?stack|back-?end", re.I)
+NONDEV = re.compile(r"account (executive|manager)|counsel|legal|attorney|editor|creator|designer|marketing|"
+                    r"business development|finance|accountant|writer|recruit|talent|partner|evangelist|advocate|"
+                    r"trainer|instructor|operations manager|procurement|buyer|technician|operator", re.I)
 SOFT = {"research engineer hors tier 1-2", "algorithmes hors ML", "Haïfa ou nord hors tier 1",
         "frontend seul", "solutions non IA"}
 
@@ -164,7 +170,7 @@ def off_target(title, tier, region):
                  r"administrator)|security (researcher|analyst)|soc analyst|penetration|red team|"
                  r"application engineer|field engineer|customer engineer)\b", t, re.I):
         return "poste non-dev"
-    if not KEEP.search(t):
+    if not KEEP.search(t) or not ROLE.search(t) or NONDEV.search(t):
         return "pas un poste de développement"
     if re.search(r"front-?end", t, re.I) and not re.search(r"full.?stack|back-?end|software engineer", t, re.I):
         return "frontend seul"
