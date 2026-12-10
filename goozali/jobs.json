@@ -1,7 +1,337 @@
 {
- "generated": "2026-12-09T00:04:23.163702+00:00",
- "count": 183,
+ "generated": "2026-12-10T04:07:14.785194+00:00",
+ "count": 173,
  "jobs": [
+  {
+   "id": "91626",
+   "title": "Full Stack Tech Lead",
+   "company": "Deloitte",
+   "location": "Tel Aviv",
+   "exp": 5,
+   "posted": "2026-12-08",
+   "url": "https://www.linkedin.com/jobs/view/4499860323/",
+   "field": "Software Engineering",
+   "language": "English"
+  },
+  {
+   "id": "91623",
+   "title": "Solutions Architect - ISR",
+   "company": "GitLab",
+   "location": "Israel",
+   "exp": null,
+   "posted": "2026-12-08",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8972513002",
+   "field": "Solutions & Sales Engineering",
+   "language": ""
+  },
+  {
+   "id": "91607",
+   "title": "Engineer-Data Path Performance",
+   "company": "VAST Data",
+   "location": "Tel Aviv",
+   "exp": 2,
+   "posted": "2026-12-08",
+   "url": "https://www.comeet.com/jobs/vastdata/43.001/engineer-data-path-performance/14.673",
+   "field": "Software Engineering",
+   "language": ""
+  },
+  {
+   "id": "91602",
+   "title": "Experienced C++ Software Developer",
+   "company": "Mobileye",
+   "location": "Haifa",
+   "exp": 4,
+   "posted": "2026-12-07",
+   "url": "https://jobs.eu.lever.co/mobileye/e5df7d3b-9f4f-410d-a399-4afe1855b5ef",
+   "field": "Software Engineering",
+   "language": ""
+  },
+  {
+   "id": "91588",
+   "title": "Senior Core Software Engineer 244394",
+   "company": "Experis",
+   "location": "Petach Tikva",
+   "exp": 5,
+   "posted": "2026-12-08",
+   "url": "https://www.linkedin.com/jobs/view/4496440236/",
+   "field": "Software Engineering",
+   "language": ""
+  },
+  {
+   "id": "91571",
+   "title": "Machine Learning Engineer (26186)",
+   "company": "Yael Group",
+   "location": "Tel Aviv",
+   "exp": 1,
+   "posted": "2026-12-06",
+   "url": "https://www.linkedin.com/jobs/view/4496198553/",
+   "field": "Data Science, ML & Algorithms",
+   "language": ""
+  },
+  {
+   "id": "91568",
+   "title": "Clinical AI Product Lead, Molecular Imaging",
+   "company": "GE HealthCare",
+   "location": "Haifa",
+   "exp": 5,
+   "posted": "2026-12-08",
+   "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Haifa-HEALTHCARE-HA-IL-2/Clinical-AI-Product-Lead--Molecular-Imaging_R4050743-1/apply",
+   "field": "Product Management",
+   "language": ""
+  },
+  {
+   "id": "91566",
+   "title": "Stack Technical Lead",
+   "company": "Parallel Wireless",
+   "location": "Kfar Saba",
+   "exp": 2,
+   "posted": "2026-12-08",
+   "url": "https://jobs.lever.co/parallelwireless/3e1bebd2-952f-4724-8ce3-fe95beb5b499",
+   "field": "Software Engineering",
+   "language": ""
+  },
+  {
+   "id": "91556",
+   "title": "Senior AI Engineer",
+   "company": "GE HealthCare",
+   "location": "Haifa",
+   "exp": 2,
+   "posted": "2026-12-08",
+   "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Haifa-HEALTHCARE-HA-IL-2/Senior-AI-Engineer_R4050750-1/apply",
+   "field": "Data Science, ML & Algorithms",
+   "language": "English"
+  },
+  {
+   "id": "91550",
+   "title": "Cloud Full Stack Developer",
+   "company": "Mobileye",
+   "location": "Jerusalem",
+   "exp": 5,
+   "posted": "2026-12-02",
+   "url": "https://jobs.eu.lever.co/mobileye/81fb47f0-20eb-4195-be9d-c311dad5ddfa",
+   "field": "Software Engineering",
+   "language": ""
+  },
+  {
+   "id": "91530",
+   "title": "Algorithm Engineer",
+   "company": "Imagry | Autonomous Driving",
+   "location": "Haifa",
+   "exp": 2,
+   "posted": "2026-12-08",
+   "url": "https://www.linkedin.com/jobs/view/4497438837/",
+   "field": "Data Science, ML & Algorithms",
+   "language": ""
+  },
+  {
+   "id": "91521",
+   "title": "Senior Web Developer",
+   "company": "MyHeritage",
+   "location": "Or Yehuda",
+   "exp": 4,
+   "posted": "2026-12-08",
+   "url": "https://careers.myheritage.com/jobs/8463010?gh_jid=8463010",
+   "field": "Frontend Development",
+   "language": ""
+  },
+  {
+   "id": "91514",
+   "title": "Senior Staff Full Stack Engineer (CORA AI - Agentic Platform)",
+   "company": "CyberArk",
+   "location": "Petach Tikva",
+   "exp": 3,
+   "posted": "2026-12-08",
+   "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/en-GB/panwexternalcareers/job/Office---Israel---Petach-Tikva/Senior-Staff-Full-Stack-Engineer--CORA-AI---Agentic-Platform-_JR-025248?locations=45eb6188f3f71001f086499c91d00000&locations=45eb6188f3f71001f08639efd22e0000&locations=bafc965434591001f0472e9b5bfa0000",
+   "field": "Software Engineering",
+   "language": ""
+  },
+  {
+   "id": "91515",
+   "title": "AI Engineer",
+   "company": "Check Point",
+   "location": "Tel Aviv",
+   "exp": null,
+   "posted": "2026-12-08",
+   "url": "https://careers.checkpoint.com/jobs/5925199/ai-engineer",
+   "field": "Data Science, ML & Algorithms",
+   "language": ""
+  },
+  {
+   "id": "91512",
+   "title": "Product Manager",
+   "company": "Wonderful",
+   "location": "Tel Aviv",
+   "exp": 5,
+   "posted": "2026-12-08",
+   "url": "https://jobs.ashbyhq.com/wonderful/d3c7a92e-26d1-4fd3-b56c-677184b262ff",
+   "field": "Product Management",
+   "language": ""
+  },
+  {
+   "id": "91505",
+   "title": "AI Transformation Consultant",
+   "company": "CommIT",
+   "location": "Petach Tikva",
+   "exp": 3,
+   "posted": "2026-12-08",
+   "url": "https://www.comeet.com/jobs/comm-it/76.008/ai-transformation-consultant/E3.673",
+   "field": "Data Science, ML & Algorithms",
+   "language": "English/Hebrew"
+  },
+  {
+   "id": "91494",
+   "title": "Product Manager – Security Operations",
+   "company": "Daylight Security",
+   "location": "Tel Aviv",
+   "exp": 2,
+   "posted": "2026-12-08",
+   "url": "https://job-boards.greenhouse.io/daylightsecurity/jobs/4514278009",
+   "field": "Product Management",
+   "language": ""
+  },
+  {
+   "id": "91482",
+   "title": "Onsite Designated Support Engineer (DSE); Principal Engineer - PowerEdge AI",
+   "company": "Dell",
+   "location": "Israel",
+   "exp": 2,
+   "posted": "2026-12-08",
+   "url": "https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/303202",
+   "field": "Software Engineering",
+   "language": ""
+  },
+  {
+   "id": "91479",
+   "title": "Backend Software Engineer",
+   "company": "8fig",
+   "location": "Tel Aviv",
+   "exp": 4,
+   "posted": "2026-12-08",
+   "url": "https://www.8fig.co/jobs/comeet/tel-aviv-israel/04.673/backend-software-engineer/all/",
+   "field": "Software Engineering",
+   "language": ""
+  },
+  {
+   "id": "91476",
+   "title": "Security and AI Research Engineer",
+   "company": "Seemplicity",
+   "location": "Tel Aviv",
+   "exp": 5,
+   "posted": "2026-12-08",
+   "url": "https://www.comeet.com/jobs/seemplicity/67.00D/security-and-ai-research-engineer/50.672",
+   "field": "Data Science, ML & Algorithms",
+   "language": ""
+  },
+  {
+   "id": "91456",
+   "title": "Onsite Designated Support Engineer (DSE); Principal Engineer - PowerEdge AI",
+   "company": "Dell",
+   "location": "Israel",
+   "exp": 2,
+   "posted": "2026-12-08",
+   "url": "https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/303203",
+   "field": "Software Engineering",
+   "language": ""
+  },
+  {
+   "id": "91449",
+   "title": "Senior Full Stack Engineer",
+   "company": "Backslash Security",
+   "location": "Tel Aviv",
+   "exp": 5,
+   "posted": "2026-12-08",
+   "url": "https://www.backslash.security/careers/senior-full-stack-engineer-3d-d59/?utm_matchtype=e&utm_adgroup=200890280765",
+   "field": "Software Engineering",
+   "language": ""
+  },
+  {
+   "id": "91411",
+   "title": "Back End Engineer",
+   "company": "CHEQ",
+   "location": "Tel Aviv",
+   "exp": 5,
+   "posted": "2026-12-08",
+   "url": "https://www.linkedin.com/jobs/view/4497414098/",
+   "field": "Software Engineering",
+   "language": ""
+  },
+  {
+   "id": "91412",
+   "title": "Director of Product Management",
+   "company": "Cyolo",
+   "location": "Ramat Gan",
+   "exp": 5,
+   "posted": "2026-12-08",
+   "url": "https://www.linkedin.com/jobs/view/4500028872/",
+   "field": "Product Management",
+   "language": ""
+  },
+  {
+   "id": "91408",
+   "title": "Software Development Engineer",
+   "company": "PTC",
+   "location": "Herzliya",
+   "exp": null,
+   "posted": "2026-12-08",
+   "url": "https://www.linkedin.com/jobs/view/4499833899/",
+   "field": "Software Engineering",
+   "language": ""
+  },
+  {
+   "id": "91394",
+   "title": "Software Development Engineer",
+   "company": "PTC",
+   "location": "Herzliya",
+   "exp": null,
+   "posted": "2026-12-08",
+   "url": "https://ptc.wd1.myworkdayjobs.com/en-GB/PTC/job/Herzliya-Israel/Software-Development-Engineer_JR113223",
+   "field": "Software Engineering",
+   "language": ""
+  },
+  {
+   "id": "91377",
+   "title": "Senior Product Manager – Security Research",
+   "company": "Daylight Security",
+   "location": "Tel Aviv",
+   "exp": null,
+   "posted": "2026-12-08",
+   "url": "https://job-boards.greenhouse.io/daylightsecurity/jobs/4540192009",
+   "field": "Product Management",
+   "language": ""
+  },
+  {
+   "id": "91378",
+   "title": "Data Engineer",
+   "company": "HaaT Delivery",
+   "location": "",
+   "exp": 2,
+   "posted": "2026-12-08",
+   "url": "https://www.linkedin.com/jobs/view/4499899471/",
+   "field": "Data Engineering",
+   "language": ""
+  },
+  {
+   "id": "91375",
+   "title": "Senior Product Manager",
+   "company": "8fig",
+   "location": "Tel Aviv",
+   "exp": 3,
+   "posted": "2026-12-08",
+   "url": "https://www.8fig.co/jobs/comeet/tel-aviv-israel/04.674/senior-product-manager/all/",
+   "field": "Product Management",
+   "language": ""
+  },
+  {
+   "id": "91354",
+   "title": "Experienced Software Integrator",
+   "company": "Mobileye",
+   "location": "Haifa",
+   "exp": 3,
+   "posted": "2026-12-07",
+   "url": "https://jobs.eu.lever.co/mobileye/fec448b2-aa0a-47c3-ab5d-69f039d5839c",
+   "field": "Software Engineering",
+   "language": ""
+  },
   {
    "id": "91341",
    "title": "Sr. Software Engineer",
@@ -106,11 +436,11 @@
    "title": "Presales Solution Engineer, AppHarbr",
    "company": "GeoEdge",
    "location": "Tel Aviv",
-   "exp": null,
+   "exp": 4,
    "posted": "2026-12-07",
    "url": "https://www.linkedin.com/jobs/view/4496457740/",
    "field": "Solutions & Sales Engineering",
-   "language": ""
+   "language": "English"
   },
   {
    "id": "91200",
@@ -139,7 +469,7 @@
    "title": "Product Manager",
    "company": "Onit",
    "location": "Tel Aviv",
-   "exp": null,
+   "exp": 4,
    "posted": "2026-12-07",
    "url": "https://il.linkedin.com/jobs/view/product-manager-at-onit-security-4496488200",
    "field": "Product Management",
@@ -161,7 +491,7 @@
    "title": "Business Intelligence Developer(26210)",
    "company": "Yael Group",
    "location": "Modi'in",
-   "exp": null,
+   "exp": 2,
    "posted": "2026-12-07",
    "url": "https://www.linkedin.com/jobs/view/4496477135/",
    "field": "Data Analytics & BI",
@@ -223,17 +553,6 @@
    "language": "English"
   },
   {
-   "id": "91127",
-   "title": "Full Stack Engineer",
-   "company": "Exodigo",
-   "location": "Tel Aviv",
-   "exp": null,
-   "posted": "2026-12-07",
-   "url": "https://www.linkedin.com/jobs/view/4499263055/",
-   "field": "Software Engineering",
-   "language": ""
-  },
-  {
    "id": "91112",
    "title": "Pre-Sales Delivery Consultant",
    "company": "Deel",
@@ -271,7 +590,7 @@
    "title": "AI Software Engineer",
    "company": "Sela",
    "location": "",
-   "exp": null,
+   "exp": 5,
    "posted": "2026-12-07",
    "url": "https://www.linkedin.com/jobs/view/4496458909/",
    "field": "Software Engineering",
@@ -443,17 +762,6 @@
    "language": ""
   },
   {
-   "id": "90914",
-   "title": "Deep Learning Algorithm Team Lead - Object Perception",
-   "company": "Mobileye",
-   "location": "Ramat Gan",
-   "exp": 5,
-   "posted": "2026-11-30",
-   "url": "https://jobs.eu.lever.co/mobileye/321986fe-7c0c-4373-a33c-5c487cf4ed35",
-   "field": "Data Science, ML & Algorithms",
-   "language": ""
-  },
-  {
    "id": "90911",
    "title": "Senior Software Engineer - Data360",
    "company": "Salesforce",
@@ -484,17 +792,6 @@
    "posted": "2026-12-06",
    "url": "https://www.riskified.com/careers/job-description/?gh_jid=8966741002",
    "field": "Data Engineering",
-   "language": ""
-  },
-  {
-   "id": "90902",
-   "title": "Deep Learning Algorithm Team Lead - Object Perception",
-   "company": "Mobileye",
-   "location": "Jerusalem",
-   "exp": 5,
-   "posted": "2026-11-30",
-   "url": "https://jobs.eu.lever.co/mobileye/7549de64-64d6-4c80-bdd2-01a6dc8f67f0",
-   "field": "Data Science, ML & Algorithms",
    "language": ""
   },
   {
@@ -560,17 +857,6 @@
    "exp": 3,
    "posted": "2026-12-02",
    "url": "https://www.metacareers.com/jobs/1585606426933282/",
-   "field": "Data Science, ML & Algorithms",
-   "language": ""
-  },
-  {
-   "id": "90804",
-   "title": "Senior Applied Researcher – Computer Vision & AI",
-   "company": "Pixel sight",
-   "location": "Herzliya",
-   "exp": null,
-   "posted": "2026-11-30",
-   "url": "https://www.comeet.com/jobs/pixelsight/7B.00E/senior-applied-researcher--computer-vision--ai/99.472",
    "field": "Data Science, ML & Algorithms",
    "language": ""
   },
@@ -1554,160 +1840,6 @@
    "language": ""
   },
   {
-   "id": "90112",
-   "title": "Software Engineer",
-   "company": "Nexxen",
-   "location": "Tel Aviv",
-   "exp": 3,
-   "posted": "2026-11-30",
-   "url": "https://jobs.ashbyhq.com/nexxen/2dad7e83-3074-4034-8cf8-16770e0f2514",
-   "field": "Software Engineering",
-   "language": ""
-  },
-  {
-   "id": "90096",
-   "title": "Data Analyst",
-   "company": "HaaT Delivery",
-   "location": "",
-   "exp": 2,
-   "posted": "2026-11-30",
-   "url": "https://www.linkedin.com/jobs/view/4494531250/",
-   "field": "Data Analytics & BI",
-   "language": ""
-  },
-  {
-   "id": "90092",
-   "title": "Data Engineer - 244980",
-   "company": "Experis",
-   "location": "Ness Ziona",
-   "exp": 5,
-   "posted": "2026-11-30",
-   "url": "https://www.linkedin.com/jobs/view/4494517213/",
-   "field": "Data Engineering",
-   "language": "English"
-  },
-  {
-   "id": "90072",
-   "title": "Software Engineer - Cloud Security (Hybrid, ISR)",
-   "company": "CrowdStrike",
-   "location": "Tel Aviv",
-   "exp": 5,
-   "posted": "2026-11-30",
-   "url": "https://crowdstrike.wd5.myworkdayjobs.com/en-GB/crowdstrikecareers/job/Israel---Tel-Aviv-Museum/Software-Engineer---Cloud-Security--Hybrid--ISR-_R31081?locationCountry=084562884af243748dad7c84c304d89a",
-   "field": "Software Engineering",
-   "language": ""
-  },
-  {
-   "id": "90066",
-   "title": "Product Lead - External Agents",
-   "company": "monday.com",
-   "location": "Tel Aviv",
-   "exp": null,
-   "posted": "2026-11-30",
-   "url": "https://jobs.ashbyhq.com/monday.com/74eda9ed-79ad-4859-bf8e-54ffd6931fe0",
-   "field": "Product Management",
-   "language": ""
-  },
-  {
-   "id": "90065",
-   "title": "AI Engineer – Forward Deployed Engineering (AI FDE)",
-   "company": "Kela Technologies",
-   "location": "Tel Aviv",
-   "exp": 5,
-   "posted": "2026-11-30",
-   "url": "https://www.comeet.com/jobs/kelatechnologies/2A.007/ai-engineer--forward-deployed-engineering-ai-fde/3E.577",
-   "field": "Data Science, ML & Algorithms",
-   "language": ""
-  },
-  {
-   "id": "90059",
-   "title": "Product Lead - External Agents",
-   "company": "monday.com",
-   "location": "Tel Aviv",
-   "exp": null,
-   "posted": "2026-11-30",
-   "url": "https://www.linkedin.com/jobs/view/4496355822/",
-   "field": "Product Management",
-   "language": ""
-  },
-  {
-   "id": "90056",
-   "title": "Data Analyst -Temporary Position (MLA)",
-   "company": "Check Point",
-   "location": "Tel Aviv",
-   "exp": 2,
-   "posted": "2026-11-30",
-   "url": "https://careers.checkpoint.com/index.php?m=cpcareers&a=show&joborderid=4256279",
-   "field": "Data Analytics & BI",
-   "language": ""
-  },
-  {
-   "id": "90049",
-   "title": "Product Manager",
-   "company": "Autodesk",
-   "location": "Tel Aviv",
-   "exp": 4,
-   "posted": "2026-11-30",
-   "url": "https://www.linkedin.com/jobs/view/4495927623/",
-   "field": "Product Management",
-   "language": ""
-  },
-  {
-   "id": "90042",
-   "title": "Chip Validation Software Engineer",
-   "company": "Annapurna Labs",
-   "location": "Haifa",
-   "exp": null,
-   "posted": "2026-11-30",
-   "url": "https://amazon.jobs/en/jobs/10616247/chip-validation-software-engineer",
-   "field": "Software Engineering",
-   "language": ""
-  },
-  {
-   "id": "90032",
-   "title": "Director of R&D",
-   "company": "Global-e",
-   "location": "Petach Tikva",
-   "exp": 3,
-   "posted": "2026-11-30",
-   "url": "https://www.comeet.com/jobs/global-e/62.002/director-of-rd/B4.479",
-   "field": "Software Engineering",
-   "language": ""
-  },
-  {
-   "id": "90028",
-   "title": "Senior Software Engineer",
-   "company": "Xpand",
-   "location": "Tel Aviv",
-   "exp": 3,
-   "posted": "2026-11-30",
-   "url": "https://il.linkedin.com/jobs/view/software-engineer-at-xpand-formerly-1mrobotics-4494274918",
-   "field": "Software Engineering",
-   "language": ""
-  },
-  {
-   "id": "90024",
-   "title": "Sr Product Manager - Detection & Response (Cortex XSIAM)",
-   "company": "Palo Alto Networks",
-   "location": "Tel Aviv",
-   "exp": 5,
-   "posted": "2026-11-30",
-   "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/en-GB/panwexternalcareers/job/Office---Israel---Tel-Aviv/Sr-Product-Manager---Detection---Response--Cortex-XSIAM-_JR-025216?locations=462d9b819ff31060221ce2cad22df7c3&locations=91e39ca70dc31059f344108791f2c199&locations=b3c4c0c99c0e10015b7a8c51c0490000&locations=d70273bbce1a1000e4f5ff6c866d0000",
-   "field": "Product Management",
-   "language": "English"
-  },
-  {
-   "id": "90023",
-   "title": "Senior Data Analyst - Fraud Risk",
-   "company": "Melio",
-   "location": "Tel Aviv",
-   "exp": 5,
-   "posted": "2026-11-30",
-   "url": "https://jobs.ashbyhq.com/Melio-payments/4bd60936-6224-40a9-b2c7-98c0ad453057",
-   "field": "Data Analytics & BI",
-   "language": ""
-  },
-  {
    "id": "89988",
    "title": "Senior Data Product Manager, AI",
    "company": "Alice",
@@ -1716,17 +1848,6 @@
    "posted": "2026-12-01",
    "url": "https://alice.io/positions/position-91_47e?utm_type=homepage",
    "field": "Product Management",
-   "language": ""
-  },
-  {
-   "id": "89984",
-   "title": "Data Scientist, Prime Video Sports",
-   "company": "Amazon",
-   "location": "Tel Aviv",
-   "exp": null,
-   "posted": "2026-11-30",
-   "url": "https://amazon.jobs/en/jobs/10617052/data-scientist-prime-video-sports",
-   "field": "Data Science, ML & Algorithms",
    "language": ""
   },
   {
@@ -1741,61 +1862,6 @@
    "language": ""
   },
   {
-   "id": "89979",
-   "title": "Full Stack Engineer",
-   "company": "Nagomi Security",
-   "location": "Tel Aviv",
-   "exp": 5,
-   "posted": "2026-11-30",
-   "url": "https://nagomisecurity.com/positions/position-af_57d",
-   "field": "Software Engineering",
-   "language": ""
-  },
-  {
-   "id": "89970",
-   "title": "Computer Vision AI Researcher",
-   "company": "Controp",
-   "location": "Kfar Saba",
-   "exp": 5,
-   "posted": "2026-11-30",
-   "url": "https://www.linkedin.com/jobs/view/4495915953/",
-   "field": "Data Science, ML & Algorithms",
-   "language": ""
-  },
-  {
-   "id": "89960",
-   "title": "Experienced Python Developer- Temporary Position",
-   "company": "Mobileye",
-   "location": "Jerusalem",
-   "exp": 5,
-   "posted": "2026-11-30",
-   "url": "https://jobs.eu.lever.co/mobileye/cc9a6ced-6cfb-4e88-9d1c-44a491fe4aa2",
-   "field": "Software Engineering",
-   "language": ""
-  },
-  {
-   "id": "89953",
-   "title": "Applied AI Research Lead",
-   "company": "Mosaic AI",
-   "location": "Tel Aviv",
-   "exp": 4,
-   "posted": "2026-11-30",
-   "url": "https://www.comeet.com/jobs/mosaicai/1A.00C/applied-ai-research-lead/D4.479",
-   "field": "Data Science, ML & Algorithms",
-   "language": ""
-  },
-  {
-   "id": "89942",
-   "title": "Advisory AI Data Specialist - FDE",
-   "company": "Dell",
-   "location": "Herzliya",
-   "exp": 1,
-   "posted": "2026-11-30",
-   "url": "https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/303618",
-   "field": "Solutions & Sales Engineering",
-   "language": "English"
-  },
-  {
    "id": "89941",
    "title": "Director of Product, UGC Platforms",
    "company": "Alice",
@@ -1807,17 +1873,6 @@
    "language": ""
   },
   {
-   "id": "89938",
-   "title": "Core Network Software Team Leader",
-   "company": "Check Point",
-   "location": "Tel Aviv",
-   "exp": 5,
-   "posted": "2026-11-30",
-   "url": "https://careers.checkpoint.com/index.php?m=cpcareers&a=show&joborderid=4257965",
-   "field": "Software Engineering",
-   "language": ""
-  },
-  {
    "id": "89927",
    "title": "Principal Data Scientist",
    "company": "Alice",
@@ -1825,72 +1880,6 @@
    "exp": null,
    "posted": "2026-12-01",
    "url": "https://alice.io/positions/position-49_473?utm_type=red_teaming",
-   "field": "Data Science, ML & Algorithms",
-   "language": ""
-  },
-  {
-   "id": "89922",
-   "title": "Design System Lead",
-   "company": "Wonderful",
-   "location": "Tel Aviv",
-   "exp": 5,
-   "posted": "2026-11-30",
-   "url": "https://jobs.ashbyhq.com/wonderful/90c98938-d268-4dd9-924b-df01c04171ba",
-   "field": "Frontend Development",
-   "language": ""
-  },
-  {
-   "id": "89923",
-   "title": "Data Scientist II",
-   "company": "Microsoft",
-   "location": "Israel",
-   "exp": 5,
-   "posted": "2026-11-30",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557079491",
-   "field": "Data Science, ML & Algorithms",
-   "language": ""
-  },
-  {
-   "id": "89920",
-   "title": "Field Engineer",
-   "company": "Augury",
-   "location": "Israel",
-   "exp": 5,
-   "posted": "2026-11-30",
-   "url": "https://www.augury.com/careers/8965192002?gh_jid=8965192002",
-   "field": "Solutions & Sales Engineering",
-   "language": ""
-  },
-  {
-   "id": "89909",
-   "title": "Senior Software Engineer",
-   "company": "Aryon Security",
-   "location": "Tel Aviv",
-   "exp": 5,
-   "posted": "2026-11-30",
-   "url": "https://www.aryon.security/positions/position-bf_572",
-   "field": "Software Engineering",
-   "language": "English"
-  },
-  {
-   "id": "89904",
-   "title": "Product Manager - Enterprise Network Security",
-   "company": "Check Point",
-   "location": "Tel Aviv",
-   "exp": null,
-   "posted": "2026-11-30",
-   "url": "https://careers.checkpoint.com/index.php?m=cpcareers&a=show&joborderid=4265559",
-   "field": "Product Management",
-   "language": ""
-  },
-  {
-   "id": "89895",
-   "title": "ML Engineer",
-   "company": "Fetcherr",
-   "location": "Tel Aviv",
-   "exp": 5,
-   "posted": "2026-11-30",
-   "url": "https://www.comeet.com/jobs/fetcherr/68.006/ml-engineer/8F.576",
    "field": "Data Science, ML & Algorithms",
    "language": ""
   },
@@ -1915,105 +1904,6 @@
    "url": "https://www.upwind.io/careers/co/tel-aviv/8F.570/full-stack-engineer/all",
    "field": "Software Engineering",
    "language": "English"
-  },
-  {
-   "id": "89876",
-   "title": "Mulesoft Developer",
-   "company": "Abra IT",
-   "location": "Center District",
-   "exp": 2,
-   "posted": "2026-11-30",
-   "url": "https://www.comeet.com/jobs/abra_rnd/15.007/mulesoft-developer/AF.57A",
-   "field": "Software Engineering",
-   "language": ""
-  },
-  {
-   "id": "89869",
-   "title": "Senior Product Manager, Aura News",
-   "company": "Unity",
-   "location": "Tel Aviv",
-   "exp": 5,
-   "posted": "2026-11-30",
-   "url": "https://unitytech.wd1.myworkdayjobs.com/en-GB/Unity/job/Tel-Aviv-Israel/Senior-Product-Manager--Aura_JOBREQ-2616832",
-   "field": "Product Management",
-   "language": ""
-  },
-  {
-   "id": "89864",
-   "title": "Senior Software Engineer - Node - Search Inference - Platform",
-   "company": "Elastic",
-   "location": "Israel",
-   "exp": 5,
-   "posted": "2026-11-30",
-   "url": "https://jobs.elastic.co/jobs?gh_jid=8419304&gh_jid=8419304",
-   "field": "Software Engineering",
-   "language": ""
-  },
-  {
-   "id": "89861",
-   "title": "Senior AI PM - Cloud Firewall",
-   "company": "Check Point",
-   "location": "Tel Aviv",
-   "exp": null,
-   "posted": "2026-11-30",
-   "url": "https://careers.checkpoint.com/index.php?m=cpcareers&a=show&joborderid=4244334",
-   "field": "Product Management",
-   "language": ""
-  },
-  {
-   "id": "89824",
-   "title": "Rite- Algorithm Developer",
-   "company": "Scala Biodesign",
-   "location": "Tel Aviv",
-   "exp": 3,
-   "posted": "2026-11-30",
-   "url": "https://www.comeet.com/jobs/groveventures/5A.002/rite--algorithm-developer/E7.379",
-   "field": "Data Science, ML & Algorithms",
-   "language": ""
-  },
-  {
-   "id": "89822",
-   "title": "Senior System Software Performance Engineer",
-   "company": "NVIDIA",
-   "location": "Tel Aviv",
-   "exp": 5,
-   "posted": "2026-11-30",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/en-GB/NVIDIAExternalCareerSite/job/Israel-Tel-Aviv/Senior-System-Software-Performance-Engineer_JR2030312?locationHierarchy1=2fcb99c455831013ea52bbe14cf9326c",
-   "field": "Software Engineering",
-   "language": ""
-  },
-  {
-   "id": "89798",
-   "title": "Clinical Data Researcher",
-   "company": "PhaseV",
-   "location": "Israel",
-   "exp": null,
-   "posted": "2026-11-30",
-   "url": "https://boards.greenhouse.io/phasev/jobs/4048588009",
-   "field": "Data Science, ML & Algorithms",
-   "language": "English"
-  },
-  {
-   "id": "89782",
-   "title": "Rite - Full Stack Developer",
-   "company": "Scala Biodesign",
-   "location": "Tel Aviv",
-   "exp": 5,
-   "posted": "2026-11-30",
-   "url": "https://www.comeet.com/jobs/groveventures/5A.002/rite---full-stack-developer/C4.477",
-   "field": "Software Engineering",
-   "language": ""
-  },
-  {
-   "id": "89656",
-   "title": "Junior Software Engineer, Platforms",
-   "company": "Upwind Security",
-   "location": "Ramat Gan",
-   "exp": 1,
-   "posted": "2026-11-30",
-   "url": "https://www.upwind.io/careers/co/tel-aviv/1F.574/junior-software-engineer-platforms/all#brxe-rkmjgc",
-   "field": "Software Engineering",
-   "language": ""
   }
  ]
 }
