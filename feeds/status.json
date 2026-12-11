@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-10T12:04:21.244043+00:00",
+ "generated": "2026-12-11T10:56:54.280718+00:00",
  "sources": {
   "goozali": {
-   "count": 203,
+   "count": 193,
    "error": null
   },
   "greenhouse:fireblocks": {
@@ -62,7 +62,7 @@
    "error": null
   },
   "greenhouse:transmitsecurity": {
-   "count": 5,
+   "count": 6,
    "error": null
   },
   "greenhouse:gongio": {
@@ -74,7 +74,7 @@
    "error": null
   },
   "greenhouse:saltsecurity": {
-   "count": 2,
+   "count": 3,
    "error": null
   },
   "greenhouse:apiiro": {
@@ -98,11 +98,11 @@
    "error": null
   },
   "greenhouse:elastic": {
-   "count": 5,
+   "count": 4,
    "error": null
   },
   "greenhouse:gitlab": {
-   "count": 7,
+   "count": 6,
    "error": null
   },
   "greenhouse:okta": {
@@ -142,7 +142,7 @@
    "error": null
   },
   "greenhouse:connecteam": {
-   "count": 12,
+   "count": 13,
    "error": null
   },
   "greenhouse:monticelloam": {
@@ -154,7 +154,7 @@
    "error": null
   },
   "greenhouse:via": {
-   "count": 19,
+   "count": 20,
    "error": null
   },
   "greenhouse:phasev": {
@@ -166,7 +166,7 @@
    "error": null
   },
   "greenhouse:tipaltisolutions": {
-   "count": 5,
+   "count": 4,
    "error": null
   },
   "greenhouse:torq": {
@@ -186,11 +186,11 @@
    "error": null
   },
   "greenhouse:stripe": {
-   "count": 19,
+   "count": 18,
    "error": null
   },
   "greenhouse:samsara": {
-   "count": 6,
+   "count": 5,
    "error": null
   },
   "greenhouse:figma": {
@@ -206,7 +206,7 @@
    "error": null
   },
   "lever:mobileye": {
-   "count": 141,
+   "count": 146,
    "error": null
   },
   "ashby:lemonade": {
@@ -222,7 +222,7 @@
    "error": null
   },
   "ashby:monday.com": {
-   "count": 50,
+   "count": 52,
    "error": null
   },
   "ashby:Irregular": {
@@ -242,7 +242,7 @@
    "error": null
   },
   "ashby:snowflake": {
-   "count": 17,
+   "count": 16,
    "error": null
   },
   "smartrecruiters:Wix2": {
@@ -298,8 +298,8 @@
    "error": null
   },
   "workday:Palo Alto Networks": {
-   "count": 105,
-   "error": null
+   "count": null,
+   "error": "429 Client Error: Too Many Requests for url: https://paloaltonetworks.wd5.myworkdayjobs.com/wday/cxs/paloaltonetworks/pa"
   },
   "workday:Cisco": {
    "count": null,
@@ -310,19 +310,19 @@
    "error": null
   },
   "workday:Motorola Solutions": {
-   "count": null,
-   "error": "429 Client Error: Too Many Requests for url: https://motorolasolutions.wd5.myworkdayjobs.com/wday/cxs/motorolasolutions/"
-  },
-  "workday:Intel": {
-   "count": 23,
+   "count": 10,
    "error": null
   },
+  "workday:Intel": {
+   "count": null,
+   "error": "429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
+  },
   "pcsx:NVIDIA": {
-   "count": 362,
+   "count": 363,
    "error": null
   },
   "pcsx:Microsoft": {
-   "count": 24,
+   "count": 23,
    "error": null
   },
   "pcsx:Qualcomm": {
@@ -338,11 +338,11 @@
    "error": null
   },
   "amazon": {
-   "count": 152,
+   "count": 150,
    "error": null
   },
   "elbit": {
-   "count": 547,
+   "count": 549,
    "error": null
   }
  }
