@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-11T19:38:51.574894+00:00",
+ "generated": "2026-12-12T11:14:02.788984+00:00",
  "sources": {
   "goozali": {
-   "count": 193,
+   "count": 166,
    "error": null
   },
   "greenhouse:fireblocks": {
@@ -242,7 +242,7 @@
    "error": null
   },
   "ashby:snowflake": {
-   "count": 16,
+   "count": 17,
    "error": null
   },
   "smartrecruiters:Wix2": {
@@ -298,8 +298,8 @@
    "error": null
   },
   "workday:Palo Alto Networks": {
-   "count": 103,
-   "error": null
+   "count": null,
+   "error": "429 Client Error: Too Many Requests for url: https://paloaltonetworks.wd5.myworkdayjobs.com/wday/cxs/paloaltonetworks/pa"
   },
   "workday:Cisco": {
    "count": null,
@@ -314,11 +314,11 @@
    "error": "429 Client Error: Too Many Requests for url: https://motorolasolutions.wd5.myworkdayjobs.com/wday/cxs/motorolasolutions/"
   },
   "workday:Intel": {
-   "count": 22,
-   "error": null
+   "count": null,
+   "error": "429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
   },
   "pcsx:NVIDIA": {
-   "count": 363,
+   "count": 365,
    "error": null
   },
   "pcsx:Microsoft": {
