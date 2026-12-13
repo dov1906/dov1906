@@ -33,7 +33,7 @@ TIER2 = {"amazon", "aws", "amazonwebservices", "annapurnalabs", "monday", "monda
          "taboola", "similarweb", "riskified", "forter", "payoneer", "walkme", "samsung", "ibm", "oracle",
          "sap", "vmware", "redhat", "snowflake", "databricks", "stripe", "uber", "booking", "ebay",
          "playtika", "nice", "varonis", "sapiens", "amdocs", "applied materials", "marvell", "arm",
-         "motorolasolutions", "figma", "rubrik", "samsara", "redis", "kaltura", "tipalti", "torq", "transmitsecurity", "bigid", "irregular", "upwind", "torq", "drivenets"}
+         "motorolasolutions", "snap", "snapinc", "ceva", "hillcrestlabs", "figma", "rubrik", "samsara", "redis", "kaltura", "tipalti", "torq", "transmitsecurity", "bigid", "irregular", "upwind", "torq", "drivenets"}
 # ESN, sociétés de placement, cabinets : jamais ajoutés
 BODYSHOP = re.compile(r"gotfriends|infinity labs|matrix|malam|\bness\b|\bsela\b|john bryce|experis|manpower|"
                       r"qualitest|taldor|bynet|ethosia|sqlink|\bepam\b|jobgether|deloitte|\bpwc\b|kpmg|accenture|"
