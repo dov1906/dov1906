@@ -1,7 +1,29 @@
 {
- "generated": "2026-12-12T18:18:08.286191+00:00",
- "count": 166,
+ "generated": "2026-12-13T09:09:31.672146+00:00",
+ "count": 139,
  "jobs": [
+  {
+   "id": "92205",
+   "title": "Senior Data Engineer (Temporary)",
+   "company": "HoneyBook",
+   "location": "Tel Aviv",
+   "exp": 4,
+   "posted": "2026-12-12",
+   "url": "https://jobs.ashbyhq.com/honeybook/63d5decc-6ba8-414b-8bc7-db5adbfc09e9",
+   "field": "Data Engineering",
+   "language": ""
+  },
+  {
+   "id": "92201",
+   "title": "Senior Data Architect",
+   "company": "Automat-it",
+   "location": "Tel Aviv",
+   "exp": 3,
+   "posted": "2026-12-13",
+   "url": "https://www.automat-it.com/fr/carrieres/?comeet_all=all&comeet_cat=tel-aviv-israel&comeet_pos=E8.A5A&rd",
+   "field": "Data Engineering",
+   "language": "English"
+  },
   {
    "id": "92186",
    "title": "Growth Product Manager",
@@ -246,7 +268,7 @@
   },
   {
    "id": "92035",
-   "title": "Senior Technical Product Manager",
+   "title": "Senior Technical Product Manager- 242887",
    "company": "Experis",
    "location": "Yehud",
    "exp": 3,
@@ -1411,17 +1433,6 @@
    "language": ""
   },
   {
-   "id": "90928",
-   "title": "Technical Product Owner",
-   "company": "Elbit Systems",
-   "location": "Petach Tikva",
-   "exp": 3,
-   "posted": "2026-12-03",
-   "url": "https://elbitsystemscareer.com/jobs/?jobId=21284",
-   "field": "Product Management",
-   "language": ""
-  },
-  {
    "id": "90911",
    "title": "Senior Software Engineer - Data360",
    "company": "Salesforce",
@@ -1517,314 +1528,6 @@
    "exp": 5,
    "posted": "2026-12-04",
    "url": "https://www.novami.com/comeetitem/af47b/?isSdui=true&mt=-4m5kV6uCkP18edEmhrgkyaaUYPztVcME6AH_lldNyr-qTJ1Xv2LNiy0mIsbIpDcg7E6_DvlRaAfalbzBxxfXsU1Ggi3v-QpRh5XxEpgK8cMQHKmY-52v_dJInVCs3pJCvQKCbykQVBKWQ750yOPYIv98y8aBvdT&urlhash=DEG0",
-   "field": "Software Engineering",
-   "language": ""
-  },
-  {
-   "id": "90787",
-   "title": "Test Software Developer – Advanced Test Systems Development - 244098",
-   "company": "Experis",
-   "location": "",
-   "exp": 5,
-   "posted": "2026-12-03",
-   "url": "https://www.linkedin.com/jobs/view/4495470815/",
-   "field": "Software Engineering",
-   "language": "English"
-  },
-  {
-   "id": "90773",
-   "title": "Senior Engineering Manager - Platform Infrastructure",
-   "company": "Elastic",
-   "location": "Israel",
-   "exp": null,
-   "posted": "2026-12-03",
-   "url": "https://jobs.elastic.co/jobs?gh_jid=8444043&gh_jid=8444043",
-   "field": "Software Engineering",
-   "language": ""
-  },
-  {
-   "id": "90748",
-   "title": "Senior Data Scientist",
-   "company": "NICE",
-   "location": "Ra'anana",
-   "exp": 5,
-   "posted": "2026-12-03",
-   "url": "https://boards.eu.greenhouse.io/nice/jobs/5058120101?gh_jid=5058120101",
-   "field": "Data Science, ML & Algorithms",
-   "language": ""
-  },
-  {
-   "id": "90749",
-   "title": "Data Scientist",
-   "company": "Autofleet Systems Ltd.",
-   "location": "Tel Aviv",
-   "exp": 3,
-   "posted": "2026-12-03",
-   "url": "https://apply.workable.com/j/4344A5A9B1",
-   "field": "Data Science, ML & Algorithms",
-   "language": ""
-  },
-  {
-   "id": "90739",
-   "title": "Senior Data Scientist",
-   "company": "Riskified",
-   "location": "Tel Aviv",
-   "exp": 5,
-   "posted": "2026-12-03",
-   "url": "https://www.riskified.com/careers/job-description/?gh_jid=8944490002",
-   "field": "Data Science, ML & Algorithms",
-   "language": ""
-  },
-  {
-   "id": "90719",
-   "title": "Software Engineer (Go)",
-   "company": "Aikido Security",
-   "location": "Tel Aviv",
-   "exp": null,
-   "posted": "2026-12-03",
-   "url": "https://aikidosecurity.recruitee.com/o/software-engineer-go",
-   "field": "Software Engineering",
-   "language": "English"
-  },
-  {
-   "id": "90713",
-   "title": "Senior Software Developer - Networking",
-   "company": "NVIDIA",
-   "location": "Yokne'am",
-   "exp": 5,
-   "posted": "2026-12-03",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/en-GB/NVIDIAExternalCareerSite/job/Israel-Yokneam/Senior-Software-Developer---Networking_JR2030740?locationHierarchy1=2fcb99c455831013ea52bbe14cf9326c",
-   "field": "Software Engineering",
-   "language": "English"
-  },
-  {
-   "id": "90708",
-   "title": "Product Manager, Deep Fake",
-   "company": "IRONSCALES",
-   "location": "Ramat Gan",
-   "exp": 3,
-   "posted": "2026-12-03",
-   "url": "https://www.comeet.com/jobs/ironscales/1A.007/product-manager-deep-fake/98.478",
-   "field": "Product Management",
-   "language": "English"
-  },
-  {
-   "id": "90690",
-   "title": "Senior Software Engineer – Threat and Program Intelligence",
-   "company": "Chainalysis",
-   "location": "Tel Aviv",
-   "exp": 5,
-   "posted": "2026-12-03",
-   "url": "https://jobs.ashbyhq.com/chainalysis-careers/9d8d56f5-eed0-4845-a470-c8fead95ee92",
-   "field": "Software Engineering",
-   "language": ""
-  },
-  {
-   "id": "90689",
-   "title": "Data Engineer - Premium Services",
-   "company": "Wix",
-   "location": "Tel Aviv",
-   "exp": 4,
-   "posted": "2026-12-03",
-   "url": "https://jobs.smartrecruiters.com/Wix2/744000164995139-data-engineer-premium-services",
-   "field": "Data Engineering",
-   "language": ""
-  },
-  {
-   "id": "90676",
-   "title": "Software Test Technician",
-   "company": "SanDisk",
-   "location": "Kfar Saba",
-   "exp": null,
-   "posted": "2026-12-03",
-   "url": "https://www.linkedin.com/jobs/view/4498207170/",
-   "field": "Software Engineering",
-   "language": ""
-  },
-  {
-   "id": "90659",
-   "title": "Senior Backend Developer",
-   "company": "Opti",
-   "location": "Tel Aviv",
-   "exp": 5,
-   "posted": "2026-12-03",
-   "url": "https://www.opti.ai/careers/senior-software-engineer",
-   "field": "Software Engineering",
-   "language": ""
-  },
-  {
-   "id": "90649",
-   "title": "Senior Software Engineer - Remediation",
-   "company": "Varonis",
-   "location": "Herzliya",
-   "exp": 5,
-   "posted": "2026-12-03",
-   "url": "https://www.linkedin.com/jobs/view/4498245960/",
-   "field": "Software Engineering",
-   "language": ""
-  },
-  {
-   "id": "90620",
-   "title": "C# Developer",
-   "company": "Yael Korentec Technologies",
-   "location": "",
-   "exp": 3,
-   "posted": "2026-12-03",
-   "url": "https://www.linkedin.com/jobs/view/4498163484/",
-   "field": "Software Engineering",
-   "language": "English"
-  },
-  {
-   "id": "90600",
-   "title": "C# Backend Developer",
-   "company": "Yael Korentec Technologies",
-   "location": "Center District",
-   "exp": 5,
-   "posted": "2026-12-03",
-   "url": "https://www.linkedin.com/jobs/view/4498164008/",
-   "field": "Software Engineering",
-   "language": ""
-  },
-  {
-   "id": "90575",
-   "title": "Data Scientist",
-   "company": "Riskified",
-   "location": "Tel Aviv",
-   "exp": 3,
-   "posted": "2026-12-03",
-   "url": "https://www.riskified.com/careers/job-description/?gh_jid=8944496002",
-   "field": "Data Science, ML & Algorithms",
-   "language": ""
-  },
-  {
-   "id": "90569",
-   "title": "Drone Software Engineer (FC & Edge Compute)",
-   "company": "Kela Technologies",
-   "location": "Tel Aviv",
-   "exp": 3,
-   "posted": "2026-12-03",
-   "url": "https://www.comeet.com/jobs/kelatechnologies/2A.007/drone-software-engineer-fc--edge-compute/71.673",
-   "field": "Software Engineering",
-   "language": "English/Hebrew"
-  },
-  {
-   "id": "90562",
-   "title": "Deep Learning R&D Team Lead - Lidar/Radar Team",
-   "company": "Mobileye",
-   "location": "Ramat Gan",
-   "exp": 5,
-   "posted": "2026-12-03",
-   "url": "https://jobs.eu.lever.co/mobileye/e91cf083-32b9-4cfa-8573-2dcbf698cb55",
-   "field": "Data Science, ML & Algorithms",
-   "language": ""
-  },
-  {
-   "id": "90532",
-   "title": "Staff Product Manager - Prompt Security",
-   "company": "SentinelOne",
-   "location": "Israel",
-   "exp": null,
-   "posted": "2026-12-03",
-   "url": "https://www.sentinelone.com/jobs/?gh_jid=8205497003",
-   "field": "Product Management",
-   "language": ""
-  },
-  {
-   "id": "90526",
-   "title": "Senior Product Analyst",
-   "company": "Payoneer",
-   "location": "Herzliya",
-   "exp": 5,
-   "posted": "2026-12-03",
-   "url": "https://www.payoneer.com/careers/position/8433340/?gh_jid=8433340",
-   "field": "Data Analytics & BI",
-   "language": "English"
-  },
-  {
-   "id": "90523",
-   "title": "Associate Product Builder – monday agents",
-   "company": "monday.com",
-   "location": "Tel Aviv",
-   "exp": null,
-   "posted": "2026-12-03",
-   "url": "https://jobs.ashbyhq.com/monday.com/01c3614d-8fce-45e3-984a-ed65bae82fc8",
-   "field": "Frontend Development",
-   "language": ""
-  },
-  {
-   "id": "90518",
-   "title": "Senior Product Manager - monday agents",
-   "company": "monday.com",
-   "location": "Tel Aviv",
-   "exp": 4,
-   "posted": "2026-12-03",
-   "url": "https://jobs.ashbyhq.com/monday.com/5ddaa1ce-c550-4e7f-bd22-4603d364e587",
-   "field": "Product Management",
-   "language": ""
-  },
-  {
-   "id": "90498",
-   "title": "Game Economy Analyst",
-   "company": "SciPlay",
-   "location": "Tel Aviv",
-   "exp": 2,
-   "posted": "2026-12-03",
-   "url": "https://lnw.wd5.myworkdayjobs.com/en-GB/SciPlayExternalCareersSite/job/ISRAEL-Tel-Aviv-2A-Jabotinsky/Game-Economy-Analyst_R323357?Location_Country=084562884af243748dad7c84c304d89a",
-   "field": "Product Management",
-   "language": "English"
-  },
-  {
-   "id": "90460",
-   "title": "Computer Vision Engineer",
-   "company": "DRS RADA Technologies",
-   "location": "Netanya",
-   "exp": 3,
-   "posted": "2026-12-03",
-   "url": "https://www.linkedin.com/jobs/view/4497129757/",
-   "field": "Data Science, ML & Algorithms",
-   "language": ""
-  },
-  {
-   "id": "90419",
-   "title": "Data Product Manager",
-   "company": "Sett",
-   "location": "Tel Aviv",
-   "exp": null,
-   "posted": "2026-12-03",
-   "url": "https://www.sett.ai/careers/data-product-manager/E1.677/",
-   "field": "Product Management",
-   "language": ""
-  },
-  {
-   "id": "90395",
-   "title": "Logic Micro Architech",
-   "company": "Alterya",
-   "location": "Jerusalem",
-   "exp": null,
-   "posted": "2026-12-03",
-   "url": "https://il.linkedin.com/jobs/view/logic-micro-architech-at-altera-4497636765",
-   "field": "Software Engineering",
-   "language": ""
-  },
-  {
-   "id": "90389",
-   "title": "Forward Deployed Consultant",
-   "company": "monday.com",
-   "location": "Tel Aviv",
-   "exp": 3,
-   "posted": "2026-12-03",
-   "url": "https://jobs.ashbyhq.com/monday.com/fab62353-d868-4ef1-8dd8-9dff2454b409",
-   "field": "Solutions & Sales Engineering",
-   "language": "English"
-  },
-  {
-   "id": "90380",
-   "title": "*Senior Full-Stack Engineer- Mobile Team",
-   "company": "Buildots",
-   "location": "Tel Aviv",
-   "exp": 5,
-   "posted": "2026-12-03",
-   "url": "https://buildots.com/careers/91.67E/",
    "field": "Software Engineering",
    "language": ""
   }

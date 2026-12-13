@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-12T18:18:08.286191+00:00",
+ "generated": "2026-12-13T09:09:31.672146+00:00",
  "sources": {
   "goozali": {
-   "count": 166,
+   "count": 139,
    "error": null
   },
   "greenhouse:fireblocks": {
@@ -26,7 +26,7 @@
    "error": null
   },
   "greenhouse:riskified": {
-   "count": 21,
+   "count": 20,
    "error": null
   },
   "greenhouse:jfrog": {
@@ -38,7 +38,7 @@
    "error": null
   },
   "greenhouse:catonetworks": {
-   "count": 43,
+   "count": 45,
    "error": null
   },
   "greenhouse:forter": {
@@ -50,7 +50,7 @@
    "error": null
   },
   "greenhouse:yotpo": {
-   "count": 6,
+   "count": 5,
    "error": null
   },
   "greenhouse:similarweb": {
@@ -206,7 +206,7 @@
    "error": null
   },
   "lever:mobileye": {
-   "count": 146,
+   "count": 147,
    "error": null
   },
   "ashby:lemonade": {
@@ -222,11 +222,11 @@
    "error": null
   },
   "ashby:monday.com": {
-   "count": 52,
+   "count": 51,
    "error": null
   },
   "ashby:Irregular": {
-   "count": 11,
+   "count": 12,
    "error": null
   },
   "ashby:snyk": {
@@ -294,7 +294,7 @@
    "error": null
   },
   "comeet:Kaltura": {
-   "count": 16,
+   "count": 15,
    "error": null
   },
   "workday:Palo Alto Networks": {
@@ -302,23 +302,23 @@
    "error": "429 Client Error: Too Many Requests for url: https://paloaltonetworks.wd5.myworkdayjobs.com/wday/cxs/paloaltonetworks/pa"
   },
   "workday:Cisco": {
-   "count": null,
-   "error": "429 Client Error: Too Many Requests for url: https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/jobs"
+   "count": 45,
+   "error": null
   },
   "workday:Salesforce": {
    "count": 10,
    "error": null
   },
   "workday:Motorola Solutions": {
-   "count": null,
-   "error": "429 Client Error: Too Many Requests for url: https://motorolasolutions.wd5.myworkdayjobs.com/wday/cxs/motorolasolutions/"
+   "count": 10,
+   "error": null
   },
   "workday:Intel": {
    "count": null,
    "error": "429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
   },
   "pcsx:NVIDIA": {
-   "count": 365,
+   "count": 360,
    "error": null
   },
   "pcsx:Microsoft": {
@@ -342,7 +342,7 @@
    "error": null
   },
   "elbit": {
-   "count": 549,
+   "count": 548,
    "error": null
   }
  }
