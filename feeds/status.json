@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T09:09:31.672146+00:00",
+ "generated": "2026-12-13T17:48:47.012796+00:00",
  "sources": {
   "goozali": {
    "count": 139,
@@ -26,11 +26,11 @@
    "error": null
   },
   "greenhouse:riskified": {
-   "count": 20,
+   "count": 21,
    "error": null
   },
   "greenhouse:jfrog": {
-   "count": 25,
+   "count": 23,
    "error": null
   },
   "greenhouse:island": {
@@ -62,7 +62,7 @@
    "error": null
   },
   "greenhouse:transmitsecurity": {
-   "count": 6,
+   "count": 7,
    "error": null
   },
   "greenhouse:gongio": {
@@ -122,7 +122,7 @@
    "error": null
   },
   "greenhouse:tripactions": {
-   "count": 10,
+   "count": 9,
    "error": null
   },
   "greenhouse:eonio": {
@@ -134,7 +134,7 @@
    "error": null
   },
   "greenhouse:scaleops": {
-   "count": 33,
+   "count": 34,
    "error": null
   },
   "greenhouse:nift": {
@@ -142,7 +142,7 @@
    "error": null
   },
   "greenhouse:connecteam": {
-   "count": 13,
+   "count": 14,
    "error": null
   },
   "greenhouse:monticelloam": {
@@ -170,7 +170,7 @@
    "error": null
   },
   "greenhouse:torq": {
-   "count": 1,
+   "count": 2,
    "error": null
   },
   "greenhouse:nice": {
@@ -206,7 +206,7 @@
    "error": null
   },
   "lever:mobileye": {
-   "count": 147,
+   "count": 142,
    "error": null
   },
   "ashby:lemonade": {
@@ -246,11 +246,11 @@
    "error": null
   },
   "smartrecruiters:Wix2": {
-   "count": 38,
+   "count": 37,
    "error": null
   },
   "smartrecruiters:CheckPointSoftwareTechnologies2": {
-   "count": 39,
+   "count": 36,
    "error": null
   },
   "smartrecruiters:kalturainc": {
@@ -294,7 +294,7 @@
    "error": null
   },
   "comeet:Kaltura": {
-   "count": 15,
+   "count": 14,
    "error": null
   },
   "workday:Palo Alto Networks": {
@@ -306,7 +306,7 @@
    "error": null
   },
   "workday:Salesforce": {
-   "count": 10,
+   "count": 11,
    "error": null
   },
   "workday:Motorola Solutions": {
@@ -318,7 +318,7 @@
    "error": "429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
   },
   "pcsx:NVIDIA": {
-   "count": 360,
+   "count": 359,
    "error": null
   },
   "pcsx:Microsoft": {
@@ -338,11 +338,11 @@
    "error": null
   },
   "amazon": {
-   "count": 150,
+   "count": 144,
    "error": null
   },
   "elbit": {
-   "count": 548,
+   "count": 551,
    "error": null
   }
  }
