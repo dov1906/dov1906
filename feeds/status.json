@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-13T17:48:47.012796+00:00",
+ "generated": "2026-12-14T09:33:47.129544+00:00",
  "sources": {
   "goozali": {
-   "count": 139,
+   "count": 136,
    "error": null
   },
   "greenhouse:fireblocks": {
@@ -22,7 +22,7 @@
    "error": null
   },
   "greenhouse:appsflyer": {
-   "count": 23,
+   "count": 22,
    "error": null
   },
   "greenhouse:riskified": {
@@ -58,7 +58,7 @@
    "error": null
   },
   "greenhouse:taboola": {
-   "count": 5,
+   "count": 6,
    "error": null
   },
   "greenhouse:transmitsecurity": {
@@ -102,7 +102,7 @@
    "error": null
   },
   "greenhouse:gitlab": {
-   "count": 6,
+   "count": 5,
    "error": null
   },
   "greenhouse:okta": {
@@ -134,7 +134,7 @@
    "error": null
   },
   "greenhouse:scaleops": {
-   "count": 34,
+   "count": 35,
    "error": null
   },
   "greenhouse:nift": {
@@ -142,7 +142,7 @@
    "error": null
   },
   "greenhouse:connecteam": {
-   "count": 14,
+   "count": 15,
    "error": null
   },
   "greenhouse:monticelloam": {
@@ -174,7 +174,7 @@
    "error": null
   },
   "greenhouse:nice": {
-   "count": 14,
+   "count": 15,
    "error": null
   },
   "greenhouse:rubrik": {
@@ -206,7 +206,7 @@
    "error": null
   },
   "lever:mobileye": {
-   "count": 142,
+   "count": 140,
    "error": null
   },
   "ashby:lemonade": {
@@ -246,11 +246,11 @@
    "error": null
   },
   "smartrecruiters:Wix2": {
-   "count": 37,
+   "count": 38,
    "error": null
   },
   "smartrecruiters:CheckPointSoftwareTechnologies2": {
-   "count": 36,
+   "count": 38,
    "error": null
   },
   "smartrecruiters:kalturainc": {
@@ -302,23 +302,23 @@
    "error": "429 Client Error: Too Many Requests for url: https://paloaltonetworks.wd5.myworkdayjobs.com/wday/cxs/paloaltonetworks/pa"
   },
   "workday:Cisco": {
-   "count": 45,
-   "error": null
+   "count": null,
+   "error": "429 Client Error: Too Many Requests for url: https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/jobs"
   },
   "workday:Salesforce": {
-   "count": 11,
+   "count": 10,
    "error": null
   },
   "workday:Motorola Solutions": {
-   "count": 10,
-   "error": null
+   "count": null,
+   "error": "429 Client Error: Too Many Requests for url: https://motorolasolutions.wd5.myworkdayjobs.com/wday/cxs/motorolasolutions/"
   },
   "workday:Intel": {
    "count": null,
    "error": "429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
   },
   "pcsx:NVIDIA": {
-   "count": 359,
+   "count": 355,
    "error": null
   },
   "pcsx:Microsoft": {
@@ -338,11 +338,11 @@
    "error": null
   },
   "amazon": {
-   "count": 144,
+   "count": 145,
    "error": null
   },
   "elbit": {
-   "count": 551,
+   "count": 554,
    "error": null
   }
  }

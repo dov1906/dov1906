@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-13T17:48:47.012796+00:00",
- "count": 139,
+ "generated": "2026-12-14T09:33:47.129544+00:00",
+ "count": 136,
  "jobs": [
   {
    "id": "92205",
@@ -1497,39 +1497,6 @@
    "url": "https://novami.com/comeetitem/9c373",
    "field": "Data Analytics & BI",
    "language": "English"
-  },
-  {
-   "id": "90865",
-   "title": "Senior Data Scientist",
-   "company": "Jones",
-   "location": "Tel Aviv",
-   "exp": 4,
-   "posted": "2026-12-04",
-   "url": "https://il.linkedin.com/jobs/view/senior-data-scientist-at-jones-software-4497661809",
-   "field": "Data Science, ML & Algorithms",
-   "language": "English"
-  },
-  {
-   "id": "90850",
-   "title": "Senior Manager, Data Analytics",
-   "company": "Deel",
-   "location": "Israel",
-   "exp": null,
-   "posted": "2026-12-04",
-   "url": "https://jobs.deel.com/deel/job-details/575a420c-7894-4b34-9094-a7d515b1992e/overview",
-   "field": "Data Analytics & BI",
-   "language": ""
-  },
-  {
-   "id": "90794",
-   "title": "Senior Software Engineer",
-   "company": "Nova",
-   "location": "Rehovot",
-   "exp": 5,
-   "posted": "2026-12-04",
-   "url": "https://www.novami.com/comeetitem/af47b/?isSdui=true&mt=-4m5kV6uCkP18edEmhrgkyaaUYPztVcME6AH_lldNyr-qTJ1Xv2LNiy0mIsbIpDcg7E6_DvlRaAfalbzBxxfXsU1Ggi3v-QpRh5XxEpgK8cMQHKmY-52v_dJInVCs3pJCvQKCbykQVBKWQ750yOPYIv98y8aBvdT&urlhash=DEG0",
-   "field": "Software Engineering",
-   "language": ""
   }
  ]
 }
