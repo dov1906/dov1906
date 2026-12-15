@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-14T19:21:17.839780+00:00",
+ "generated": "2026-12-15T15:28:36.820184+00:00",
  "sources": {
   "goozali": {
-   "count": 136,
-   "error": null
+   "count": null,
+   "error": "HTTPError: 404 Client Error: Not Found for url: https://airtable.com/embed/appwewqLk7iUY4azc/shrQBuWjXd0YgPqV6"
   },
   "greenhouse:fireblocks": {
    "count": 6,
@@ -22,15 +22,15 @@
    "error": null
   },
   "greenhouse:appsflyer": {
-   "count": 24,
+   "count": 23,
    "error": null
   },
   "greenhouse:riskified": {
-   "count": 20,
+   "count": 21,
    "error": null
   },
   "greenhouse:jfrog": {
-   "count": 24,
+   "count": 23,
    "error": null
   },
   "greenhouse:island": {
@@ -38,19 +38,19 @@
    "error": null
   },
   "greenhouse:catonetworks": {
-   "count": 45,
+   "count": 46,
    "error": null
   },
   "greenhouse:forter": {
-   "count": 6,
+   "count": 5,
    "error": null
   },
   "greenhouse:payoneer": {
-   "count": 17,
+   "count": 16,
    "error": null
   },
   "greenhouse:yotpo": {
-   "count": 5,
+   "count": 4,
    "error": null
   },
   "greenhouse:similarweb": {
@@ -62,7 +62,7 @@
    "error": null
   },
   "greenhouse:transmitsecurity": {
-   "count": 6,
+   "count": 5,
    "error": null
   },
   "greenhouse:gongio": {
@@ -70,7 +70,7 @@
    "error": null
   },
   "greenhouse:sentinellabs": {
-   "count": 16,
+   "count": 15,
    "error": null
   },
   "greenhouse:saltsecurity": {
@@ -106,7 +106,7 @@
    "error": null
   },
   "greenhouse:okta": {
-   "count": 3,
+   "count": 2,
    "error": null
   },
   "greenhouse:zscaler": {
@@ -114,7 +114,7 @@
    "error": null
   },
   "greenhouse:datadog": {
-   "count": 3,
+   "count": 4,
    "error": null
   },
   "greenhouse:mongodb": {
@@ -122,7 +122,7 @@
    "error": null
   },
   "greenhouse:tripactions": {
-   "count": 10,
+   "count": 9,
    "error": null
   },
   "greenhouse:eonio": {
@@ -154,7 +154,7 @@
    "error": null
   },
   "greenhouse:via": {
-   "count": 20,
+   "count": 21,
    "error": null
   },
   "greenhouse:phasev": {
@@ -174,11 +174,11 @@
    "error": null
   },
   "greenhouse:nice": {
-   "count": 15,
+   "count": 14,
    "error": null
   },
   "greenhouse:rubrik": {
-   "count": 3,
+   "count": 4,
    "error": null
   },
   "greenhouse:databricks": {
@@ -206,7 +206,7 @@
    "error": null
   },
   "lever:mobileye": {
-   "count": 140,
+   "count": 138,
    "error": null
   },
   "ashby:lemonade": {
@@ -214,7 +214,7 @@
    "error": null
   },
   "ashby:honeybook": {
-   "count": 6,
+   "count": 7,
    "error": null
   },
   "ashby:finout": {
@@ -222,11 +222,11 @@
    "error": null
   },
   "ashby:monday.com": {
-   "count": 51,
+   "count": 53,
    "error": null
   },
   "ashby:Irregular": {
-   "count": 12,
+   "count": 7,
    "error": null
   },
   "ashby:snyk": {
@@ -246,11 +246,11 @@
    "error": null
   },
   "smartrecruiters:Wix2": {
-   "count": 39,
+   "count": 40,
    "error": null
   },
   "smartrecruiters:CheckPointSoftwareTechnologies2": {
-   "count": 37,
+   "count": 36,
    "error": null
   },
   "smartrecruiters:kalturainc": {
@@ -270,11 +270,11 @@
    "error": null
   },
   "comeet:Rapyd": {
-   "count": 4,
+   "count": 5,
    "error": null
   },
   "comeet:SolarEdge": {
-   "count": 29,
+   "count": 28,
    "error": null
   },
   "comeet:Cyera": {
@@ -282,19 +282,19 @@
    "error": null
   },
   "comeet:DriveNets": {
-   "count": 48,
+   "count": 50,
    "error": null
   },
   "comeet:Samsung": {
-   "count": 13,
+   "count": 12,
    "error": null
   },
   "comeet:Mentee Robotics": {
-   "count": 14,
+   "count": 13,
    "error": null
   },
   "comeet:Kaltura": {
-   "count": 14,
+   "count": 13,
    "error": null
   },
   "workday:Palo Alto Networks": {
@@ -314,11 +314,11 @@
    "error": "429 Client Error: Too Many Requests for url: https://motorolasolutions.wd5.myworkdayjobs.com/wday/cxs/motorolasolutions/"
   },
   "workday:Intel": {
-   "count": 22,
+   "count": 20,
    "error": null
   },
   "pcsx:NVIDIA": {
-   "count": 353,
+   "count": 347,
    "error": null
   },
   "pcsx:Microsoft": {
@@ -338,11 +338,11 @@
    "error": null
   },
   "amazon": {
-   "count": 143,
+   "count": 141,
    "error": null
   },
   "elbit": {
-   "count": 555,
+   "count": 559,
    "error": null
   }
  }
