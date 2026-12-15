@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T15:28:36.820184+00:00",
+ "generated": "2026-12-15T23:11:07.630025+00:00",
  "sources": {
   "goozali": {
    "count": null,
@@ -26,7 +26,7 @@
    "error": null
   },
   "greenhouse:riskified": {
-   "count": 21,
+   "count": 22,
    "error": null
   },
   "greenhouse:jfrog": {
@@ -146,8 +146,8 @@
    "error": null
   },
   "greenhouse:monticelloam": {
-   "count": 2,
-   "error": null
+   "count": null,
+   "error": "404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/monticelloam/jobs"
   },
   "greenhouse:beyondtrust": {
    "count": 1,
@@ -242,7 +242,7 @@
    "error": null
   },
   "ashby:snowflake": {
-   "count": 17,
+   "count": 16,
    "error": null
   },
   "smartrecruiters:Wix2": {
@@ -310,19 +310,19 @@
    "error": null
   },
   "workday:Motorola Solutions": {
-   "count": null,
-   "error": "429 Client Error: Too Many Requests for url: https://motorolasolutions.wd5.myworkdayjobs.com/wday/cxs/motorolasolutions/"
+   "count": 12,
+   "error": null
   },
   "workday:Intel": {
    "count": 20,
    "error": null
   },
   "pcsx:NVIDIA": {
-   "count": 347,
+   "count": 345,
    "error": null
   },
   "pcsx:Microsoft": {
-   "count": 23,
+   "count": 22,
    "error": null
   },
   "pcsx:Qualcomm": {
@@ -338,7 +338,7 @@
    "error": null
   },
   "amazon": {
-   "count": 141,
+   "count": 142,
    "error": null
   },
   "elbit": {
