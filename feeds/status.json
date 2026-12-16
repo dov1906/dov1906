@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T09:31:44.880469+00:00",
+ "generated": "2026-12-16T14:26:16.500257+00:00",
  "sources": {
   "goozali": {
    "count": null,
@@ -22,7 +22,7 @@
    "error": null
   },
   "greenhouse:appsflyer": {
-   "count": 23,
+   "count": 22,
    "error": null
   },
   "greenhouse:riskified": {
@@ -46,7 +46,7 @@
    "error": null
   },
   "greenhouse:payoneer": {
-   "count": 16,
+   "count": 17,
    "error": null
   },
   "greenhouse:yotpo": {
@@ -90,7 +90,7 @@
    "error": null
   },
   "greenhouse:optimove": {
-   "count": 2,
+   "count": 1,
    "error": null
   },
   "greenhouse:jamf": {
@@ -154,7 +154,7 @@
    "error": null
   },
   "greenhouse:via": {
-   "count": 21,
+   "count": 23,
    "error": null
   },
   "greenhouse:phasev": {
@@ -162,7 +162,7 @@
    "error": null
   },
   "greenhouse:wizinc": {
-   "count": 30,
+   "count": 31,
    "error": null
   },
   "greenhouse:tipaltisolutions": {
@@ -206,7 +206,7 @@
    "error": null
   },
   "lever:mobileye": {
-   "count": 136,
+   "count": 140,
    "error": null
   },
   "ashby:lemonade": {
@@ -222,7 +222,7 @@
    "error": null
   },
   "ashby:monday.com": {
-   "count": 52,
+   "count": 50,
    "error": null
   },
   "ashby:Irregular": {
@@ -266,7 +266,7 @@
    "error": null
   },
   "comeet:Fiverr": {
-   "count": 6,
+   "count": 7,
    "error": null
   },
   "comeet:Rapyd": {
@@ -310,8 +310,8 @@
    "error": null
   },
   "workday:Motorola Solutions": {
-   "count": 12,
-   "error": null
+   "count": null,
+   "error": "429 Client Error: Too Many Requests for url: https://motorolasolutions.wd5.myworkdayjobs.com/wday/cxs/motorolasolutions/"
   },
   "workday:Intel": {
    "count": null,
@@ -338,11 +338,11 @@
    "error": null
   },
   "amazon": {
-   "count": 142,
+   "count": 143,
    "error": null
   },
   "elbit": {
-   "count": 560,
+   "count": 561,
    "error": null
   }
  }
