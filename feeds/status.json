@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T14:26:16.500257+00:00",
+ "generated": "2026-12-17T01:49:14.323710+00:00",
  "sources": {
   "goozali": {
    "count": null,
@@ -66,7 +66,7 @@
    "error": null
   },
   "greenhouse:gongio": {
-   "count": 6,
+   "count": 5,
    "error": null
   },
   "greenhouse:sentinellabs": {
@@ -162,11 +162,11 @@
    "error": null
   },
   "greenhouse:wizinc": {
-   "count": 31,
+   "count": 30,
    "error": null
   },
   "greenhouse:tipaltisolutions": {
-   "count": 4,
+   "count": 5,
    "error": null
   },
   "greenhouse:torq": {
@@ -186,7 +186,7 @@
    "error": null
   },
   "greenhouse:stripe": {
-   "count": 18,
+   "count": 19,
    "error": null
   },
   "greenhouse:samsara": {
@@ -206,7 +206,7 @@
    "error": null
   },
   "lever:mobileye": {
-   "count": 140,
+   "count": 141,
    "error": null
   },
   "ashby:lemonade": {
@@ -218,7 +218,7 @@
    "error": null
   },
   "ashby:finout": {
-   "count": 3,
+   "count": 2,
    "error": null
   },
   "ashby:monday.com": {
@@ -270,7 +270,7 @@
    "error": null
   },
   "comeet:Rapyd": {
-   "count": 5,
+   "count": 6,
    "error": null
   },
   "comeet:SolarEdge": {
@@ -318,7 +318,7 @@
    "error": "429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
   },
   "pcsx:NVIDIA": {
-   "count": 345,
+   "count": 344,
    "error": null
   },
   "pcsx:Microsoft": {
@@ -326,7 +326,7 @@
    "error": null
   },
   "pcsx:Qualcomm": {
-   "count": 29,
+   "count": 30,
    "error": null
   },
   "pcsx:PayPal": {

@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T14:26:16.500257+00:00",
- "count": 2038,
+ "generated": "2026-12-17T01:49:14.323710+00:00",
+ "count": 2039,
  "jobs": [
   {
    "source": "Greenhouse",
@@ -304,18 +304,18 @@
    "company": "appsflyer",
    "title": "Senior Product Manager",
    "location": "Herzliya",
-   "url": "https://careers.appsflyer.com/jobs/position/8985231002?gh_jid=8985231002",
-   "posted": "2026-12-14",
-   "id": "gh-8985231002"
+   "url": "https://careers.appsflyer.com/jobs/position/8938973002?gh_jid=8938973002",
+   "posted": "2026-11-12",
+   "id": "gh-8938973002"
   },
   {
    "source": "Greenhouse",
    "company": "appsflyer",
    "title": "Senior Product Manager",
    "location": "Herzliya",
-   "url": "https://careers.appsflyer.com/jobs/position/8938973002?gh_jid=8938973002",
-   "posted": "2026-11-12",
-   "id": "gh-8938973002"
+   "url": "https://careers.appsflyer.com/jobs/position/8985231002?gh_jid=8985231002",
+   "posted": "2026-12-14",
+   "id": "gh-8985231002"
   },
   {
    "source": "Greenhouse",
@@ -799,18 +799,18 @@
    "company": "catonetworks",
    "title": "DevOps Engineer",
    "location": "Tel Aviv District, Israel",
-   "url": "https://www.catonetworks.com/careers/careers-post/5041536101?gh_jid=5041536101",
-   "posted": "2026-11-24",
-   "id": "gh-5041536101"
+   "url": "https://www.catonetworks.com/careers/careers-post/5042127101?gh_jid=5042127101",
+   "posted": "2026-11-25",
+   "id": "gh-5042127101"
   },
   {
    "source": "Greenhouse",
    "company": "catonetworks",
    "title": "DevOps Engineer",
    "location": "Tel Aviv District, Israel",
-   "url": "https://www.catonetworks.com/careers/careers-post/5042127101?gh_jid=5042127101",
-   "posted": "2026-11-25",
-   "id": "gh-5042127101"
+   "url": "https://www.catonetworks.com/careers/careers-post/5041536101?gh_jid=5041536101",
+   "posted": "2026-11-24",
+   "id": "gh-5041536101"
   },
   {
    "source": "Greenhouse",
@@ -1078,18 +1078,9 @@
    "company": "catonetworks",
    "title": "Software Engineer",
    "location": "Tel Aviv District, Israel",
-   "url": "https://www.catonetworks.com/careers/careers-post/5030360101?gh_jid=5030360101",
+   "url": "https://www.catonetworks.com/careers/careers-post/5036503101?gh_jid=5036503101",
    "posted": "2026-11-24",
-   "id": "gh-5030360101"
-  },
-  {
-   "source": "Greenhouse",
-   "company": "catonetworks",
-   "title": "Software Engineer",
-   "location": "Tel Aviv District, Israel",
-   "url": "https://www.catonetworks.com/careers/careers-post/5030362101?gh_jid=5030362101",
-   "posted": "2026-11-24",
-   "id": "gh-5030362101"
+   "id": "gh-5036503101"
   },
   {
    "source": "Greenhouse",
@@ -1105,9 +1096,18 @@
    "company": "catonetworks",
    "title": "Software Engineer",
    "location": "Tel Aviv District, Israel",
-   "url": "https://www.catonetworks.com/careers/careers-post/5036503101?gh_jid=5036503101",
+   "url": "https://www.catonetworks.com/careers/careers-post/5030360101?gh_jid=5030360101",
    "posted": "2026-11-24",
-   "id": "gh-5036503101"
+   "id": "gh-5030360101"
+  },
+  {
+   "source": "Greenhouse",
+   "company": "catonetworks",
+   "title": "Software Engineer",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.catonetworks.com/careers/careers-post/5030362101?gh_jid=5030362101",
+   "posted": "2026-11-24",
+   "id": "gh-5030362101"
   },
   {
    "source": "Greenhouse",
@@ -1697,15 +1697,6 @@
   {
    "source": "Greenhouse",
    "company": "gongio",
-   "title": "Senior Product Analyst",
-   "location": "Tel Aviv",
-   "url": "https://job-boards.greenhouse.io/gongio/jobs/4728203006",
-   "posted": "2026-11-11",
-   "id": "gh-4728203006"
-  },
-  {
-   "source": "Greenhouse",
-   "company": "gongio",
    "title": "Senior Product Manager, Business Context",
    "location": "Tel Aviv",
    "url": "https://job-boards.greenhouse.io/gongio/jobs/4733618006",
@@ -2096,7 +2087,7 @@
    "title": "Commercial Account Executive - Israel",
    "location": "Tel Aviv, Israel",
    "url": "https://careers.datadoghq.com/detail/8245889/?gh_jid=8245889",
-   "posted": "2026-12-11",
+   "posted": "2026-12-16",
    "id": "gh-8245889"
   },
   {
@@ -2105,7 +2096,7 @@
    "title": "Director, Engineering",
    "location": "Tel Aviv, Israel",
    "url": "https://careers.datadoghq.com/detail/8098863/?gh_jid=8098863",
-   "posted": "2026-12-11",
+   "posted": "2026-12-16",
    "id": "gh-8098863"
   },
   {
@@ -2114,7 +2105,7 @@
    "title": "Enterprise Sales Engineer - Israel",
    "location": "Tel Aviv, Israel",
    "url": "https://careers.datadoghq.com/detail/8484543/?gh_jid=8484543",
-   "posted": "2026-12-15",
+   "posted": "2026-12-16",
    "id": "gh-8484543"
   },
   {
@@ -2123,7 +2114,7 @@
    "title": "Strategic Account Executive - Israel",
    "location": "Israel, Remote",
    "url": "https://careers.datadoghq.com/detail/7297575/?gh_jid=7297575",
-   "posted": "2026-12-11",
+   "posted": "2026-12-16",
    "id": "gh-7297575"
   },
   {
@@ -3173,15 +3164,6 @@
   {
    "source": "Greenhouse",
    "company": "wizinc",
-   "title": "Product, AI & Data Protection Counsel",
-   "location": "Tel Aviv",
-   "url": "https://www.wiz.io/careers/job/4726018006/:title?gh_jid=4726018006",
-   "posted": "2026-11-20",
-   "id": "gh-4726018006"
-  },
-  {
-   "source": "Greenhouse",
-   "company": "wizinc",
    "title": "Product Designer",
    "location": "Tel Aviv",
    "url": "https://www.wiz.io/careers/job/4599708006/:title?gh_jid=4599708006",
@@ -3340,6 +3322,15 @@
    "url": "https://tipalti.com/jobs/?gh_jid=6262319004",
    "posted": "2026-12-01",
    "id": "gh-6262319004"
+  },
+  {
+   "source": "Greenhouse",
+   "company": "tipaltisolutions",
+   "title": "Senior Bookkeeper",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://tipalti.com/jobs/?gh_jid=6253969004",
+   "posted": "2026-12-16",
+   "id": "gh-6253969004"
   },
   {
    "source": "Greenhouse",
@@ -3605,6 +3596,15 @@
   {
    "source": "Greenhouse",
    "company": "stripe",
+   "title": "Account Executive, Enterprise Platforms, Grower",
+   "location": "New York, NY; Chicago, IL",
+   "url": "https://stripe.com/jobs/search?gh_jid=8336057",
+   "posted": "2026-12-16",
+   "id": "gh-8336057"
+  },
+  {
+   "source": "Greenhouse",
+   "company": "stripe",
    "title": "Account Executive, Enterprise Platforms, Hunter",
    "location": "New York, NY; San Francisco, CA; Seattle, WA; Chicago, IL",
    "url": "https://stripe.com/jobs/search?gh_jid=7961609",
@@ -3633,19 +3633,19 @@
    "source": "Greenhouse",
    "company": "stripe",
    "title": "Account Executive, Velocity Platforms (Hunter)",
-   "location": "Chicago, IL; New York, NY; San Francisco, CA",
-   "url": "https://stripe.com/jobs/search?gh_jid=8267839",
+   "location": "Chicago, IL",
+   "url": "https://stripe.com/jobs/search?gh_jid=8267841",
    "posted": "2026-12-15",
-   "id": "gh-8267839"
+   "id": "gh-8267841"
   },
   {
    "source": "Greenhouse",
    "company": "stripe",
    "title": "Account Executive, Velocity Platforms (Hunter)",
-   "location": "Chicago, IL",
-   "url": "https://stripe.com/jobs/search?gh_jid=8267841",
+   "location": "Chicago, IL; New York, NY; San Francisco, CA",
+   "url": "https://stripe.com/jobs/search?gh_jid=8267839",
    "posted": "2026-12-15",
-   "id": "gh-8267841"
+   "id": "gh-8267839"
   },
   {
    "source": "Greenhouse",
@@ -3688,18 +3688,18 @@
    "company": "stripe",
    "title": "Large User Sales Managers, Platform Partnerships",
    "location": "New York, NY; Chicago, IL or San Francisco, CA",
-   "url": "https://stripe.com/jobs/search?gh_jid=8209647",
+   "url": "https://stripe.com/jobs/search?gh_jid=8368638",
    "posted": "2026-12-15",
-   "id": "gh-8209647"
+   "id": "gh-8368638"
   },
   {
    "source": "Greenhouse",
    "company": "stripe",
    "title": "Large User Sales Managers, Platform Partnerships",
    "location": "New York, NY; Chicago, IL or San Francisco, CA",
-   "url": "https://stripe.com/jobs/search?gh_jid=8368638",
+   "url": "https://stripe.com/jobs/search?gh_jid=8209647",
    "posted": "2026-12-15",
-   "id": "gh-8368638"
+   "id": "gh-8209647"
   },
   {
    "source": "Greenhouse",
@@ -3770,7 +3770,7 @@
    "title": "Manager II, Mid-Market Account Management",
    "location": "Remote - CA; Remote - IL; Remote - TX; Remote - WA",
    "url": "https://www.samsara.com/company/careers/roles/8232209?gh_jid=8232209",
-   "posted": "2026-12-10",
+   "posted": "2026-12-16",
    "id": "gh-8232209"
   },
   {
@@ -3797,7 +3797,7 @@
    "title": "Senior Legal Analyst & Litigation Project Manager",
    "location": "Remote - CA; Remote - Houston; Remote - IL",
    "url": "https://www.samsara.com/company/careers/roles/8029100?gh_jid=8029100",
-   "posted": "2026-12-02",
+   "posted": "2026-12-16",
    "id": "gh-8029100"
   },
   {
@@ -5063,6 +5063,15 @@
   {
    "source": "Lever",
    "company": "mobileye",
+   "title": "Senior System Architect",
+   "location": "Petah Tikva, Israel",
+   "url": "https://jobs.eu.lever.co/mobileye/ffd7b3b0-bde6-447f-89cd-1c7f9abf17e5",
+   "posted": "2025-07-31",
+   "id": "lv-mobileye-ffd7b3b0-bde6-447f-89cd-1c7f9abf17e5"
+  },
+  {
+   "source": "Lever",
+   "company": "mobileye",
    "title": "Senior Technical Program Manager",
    "location": "Jerusalem, Israel",
    "url": "https://jobs.eu.lever.co/mobileye/36a398ae-4046-422d-a951-dffdf02a106f",
@@ -5518,15 +5527,6 @@
    "url": "https://jobs.ashbyhq.com/finout/41048083-c28d-49d7-a0db-62f2cbd3a93b",
    "posted": "2026-09-07",
    "id": "ab-finout-41048083-c28d-49d7-a0db-62f2cbd3a93b"
-  },
-  {
-   "source": "Ashby",
-   "company": "finout",
-   "title": "Senior DevOps Engineer",
-   "location": "Tel Aviv ",
-   "url": "https://jobs.ashbyhq.com/finout/7cd7cd82-37f3-4220-b26c-9edc48c9659b",
-   "posted": "2026-11-16",
-   "id": "ab-finout-7cd7cd82-37f3-4220-b26c-9edc48c9659b"
   },
   {
    "source": "Ashby",
@@ -6575,20 +6575,20 @@
   {
    "source": "SmartRecruiters",
    "company": "CheckPointSoftwareTechnologies2",
+   "title": "Full Stack Developer - Data Loss Prevention Cloud Service",
+   "location": "Tel Aviv-Yafo, il israel",
+   "url": "https://jobs.smartrecruiters.com/CheckPointSoftwareTechnologies2/744000167483079",
+   "posted": "2026-12-16",
+   "id": "sr-CheckPointSoftwareTechnologies2-744000167483079"
+  },
+  {
+   "source": "SmartRecruiters",
+   "company": "CheckPointSoftwareTechnologies2",
    "title": "Product Marketing Manager-Temporary Position (MLA)",
    "location": "Tel Aviv-Yafo, il israel",
    "url": "https://jobs.smartrecruiters.com/CheckPointSoftwareTechnologies2/744000166993479",
    "posted": "2026-12-14",
    "id": "sr-CheckPointSoftwareTechnologies2-744000166993479"
-  },
-  {
-   "source": "SmartRecruiters",
-   "company": "CheckPointSoftwareTechnologies2",
-   "title": "Data Analyst -Temporary Position (MLA)",
-   "location": "Tel Aviv-Yafo, il israel",
-   "url": "https://jobs.smartrecruiters.com/CheckPointSoftwareTechnologies2/744000166884869",
-   "posted": "2026-12-14",
-   "id": "sr-CheckPointSoftwareTechnologies2-744000166884869"
   },
   {
    "source": "SmartRecruiters",
@@ -6983,7 +6983,7 @@
    "title": "FP&A Director",
    "location": "Tel Aviv, Tel Aviv-Yafo Israel",
    "url": "https://www.comeet.com/jobs/fiverr/60.002/fpa-director/66.F57",
-   "posted": "2026-12-15",
+   "posted": "2026-12-16",
    "id": "cm-66.F57"
   },
   {
@@ -7037,8 +7037,17 @@
    "title": "Information Systems Manager",
    "location": "Tel Aviv, Israel, Tel Aviv Israel",
    "url": "https://www.comeet.com/jobs/rapyd/73.00E/information-systems-manager/A0.377",
-   "posted": "2026-12-15",
+   "posted": "2026-12-16",
    "id": "cm-A0.377"
+  },
+  {
+   "source": "Comeet",
+   "company": "Rapyd",
+   "title": "NOC - Student Position",
+   "location": "Tel Aviv, Israel, Tel Aviv Israel",
+   "url": "https://www.comeet.com/jobs/rapyd/73.00E/noc---student-position/A3.E6F",
+   "posted": "2026-12-16",
+   "id": "cm-A3.E6F"
   },
   {
    "source": "Comeet",
@@ -7154,7 +7163,7 @@
    "title": "Junior Battery Data Analyst",
    "location": "Modi'in, Modi'in Israel",
    "url": "https://www.comeet.com/jobs/SolarEdge/71.00A/junior-battery-data-analyst/4E.575",
-   "posted": "2026-12-15",
+   "posted": "2026-12-16",
    "id": "cm-4E.575"
   },
   {
@@ -7721,7 +7730,7 @@
    "title": "Project Delivery Manager - AI Infrastructure Deployments",
    "location": "Raanana, Israel, Raanana Israel",
    "url": "https://www.comeet.com/jobs/drivenets/72.006/project-delivery-manager---ai-infrastructure-deployments/A7.677",
-   "posted": "2026-12-16",
+   "posted": "2026-12-17",
    "id": "cm-A7.677"
   },
   {
@@ -8207,7 +8216,7 @@
    "title": "AI Professional Services Engineer",
    "location": "Israel, Bnei Brak Israel",
    "url": "https://www.comeet.com/jobs/kaltura/E2.00D/ai-professional-services-engineer/96.37A",
-   "posted": "2026-12-14",
+   "posted": "2026-12-17",
    "id": "cm-96.37A"
   },
   {
@@ -8324,7 +8333,7 @@
    "title": "Offensive AI Security Researcher",
    "location": "Israel   Tel Aviv Israel   Tel Aviv",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Israel---Tel-Aviv/Offensive-Security--Red-Team_JR363149",
-   "posted": "2026-12-15",
+   "posted": "2026-12-16",
    "id": "wd-salesforce-JR363149"
   },
   {
@@ -8333,7 +8342,7 @@
    "title": "AI Automation Offensive Security",
    "location": "Israel   Tel Aviv Israel   Tel Aviv",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Israel---Tel-Aviv/Lead-AI-Automation-Developer_JR353563",
-   "posted": "2026-12-10",
+   "posted": "2026-12-11",
    "id": "wd-salesforce-JR353563"
   },
   {
@@ -8342,7 +8351,7 @@
    "title": "Software Engineering Architect",
    "location": "Israel   Tel Aviv Israel   Tel Aviv",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Israel---Tel-Aviv/Software-Engineering-Architect_JR370610",
-   "posted": "2026-12-08",
+   "posted": "2026-12-09",
    "id": "wd-salesforce-JR370610"
   },
   {
@@ -8351,7 +8360,7 @@
    "title": "Senior Software Engineer - Data360",
    "location": "Israel   Tel Aviv Israel   Tel Aviv",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Israel---Tel-Aviv/Senior-Software-Engineer---Enterprise-Knowledge_JR370117-1",
-   "posted": "2026-12-07",
+   "posted": "2026-12-08",
    "id": "wd-salesforce-JR370117"
   },
   {
@@ -8360,7 +8369,7 @@
    "title": "Senior Software Engineer - Backup & Recover",
    "location": "Israel   Tel Aviv Israel   Tel Aviv",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Israel---Tel-Aviv/Senior-Software-Engineer---Backup---Recover_JR367689",
-   "posted": "2026-12-03",
+   "posted": "2026-12-04",
    "id": "wd-salesforce-JR367689"
   },
   {
@@ -8369,7 +8378,7 @@
    "title": "Account Executive",
    "location": "Israel   Tel Aviv Israel   Tel Aviv",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Israel---Tel-Aviv/Account-Executive_JR368768",
-   "posted": "2026-11-18",
+   "posted": "2026-11-19",
    "id": "wd-salesforce-JR368768"
   },
   {
@@ -8378,7 +8387,7 @@
    "title": "Lead Backend Software Engineer",
    "location": "Israel   Tel Aviv Israel   Tel Aviv",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Israel---Tel-Aviv/Lead-Software-Engineer_JR368460",
-   "posted": "2026-11-16",
+   "posted": "2026-11-17",
    "id": "wd-salesforce-JR368460"
   },
   {
@@ -8387,7 +8396,7 @@
    "title": "Principal Offensive Security Researcher",
    "location": "Israel   Tel Aviv Israel   Tel Aviv",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Israel---Tel-Aviv/Principal-Security-Researcher_JR360843",
-   "posted": "2026-11-15",
+   "posted": "2026-11-16",
    "id": "wd-salesforce-JR360843"
   },
   {
@@ -8396,17 +8405,8 @@
    "title": "Offensive Security Researcher",
    "location": "Israel   Tel Aviv Israel   Tel Aviv",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Israel---Tel-Aviv/Offensive-Security-Researcher_JR362697-1",
-   "posted": "2026-11-15",
+   "posted": "2026-11-16",
    "id": "wd-salesforce-JR362697"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
-   "title": "Senior Software Architect, AI Cloud",
-   "location": "Israel, Tel Aviv / Israel, Beer Sheva / Israel, Yokneam / Israel, Raanana / Israel, Tel Hai",
-   "url": "https://jobs.nvidia.com/careers/job/893382767972",
-   "posted": "2026-07-14",
-   "id": "nvidia-893382767972"
   },
   {
    "source": "NVIDIA",
@@ -8546,11 +8546,11 @@
   {
    "source": "NVIDIA",
    "company": "NVIDIA",
-   "title": "Senior AI Engineer, Auto- Ontology",
-   "location": "Israel, Tel Aviv / Israel, Beer Sheva / Israel, Yokneam / Israel, Raanana / Israel, Tel Hai",
-   "url": "https://jobs.nvidia.com/careers/job/893399328935",
-   "posted": "2026-12-16",
-   "id": "nvidia-893399328935"
+   "title": "Senior Software and System Architect",
+   "location": "Israel, Yokneam / Israel, Raanana / Israel, Beer Sheva / Israel, Tel Aviv",
+   "url": "https://jobs.nvidia.com/careers/job/893396811193",
+   "posted": "2026-07-31",
+   "id": "nvidia-893396811193"
   },
   {
    "source": "NVIDIA",
@@ -8564,11 +8564,20 @@
   {
    "source": "NVIDIA",
    "company": "NVIDIA",
-   "title": "Senior Software and System Architect",
-   "location": "Israel, Yokneam / Israel, Raanana / Israel, Beer Sheva / Israel, Tel Aviv",
-   "url": "https://jobs.nvidia.com/careers/job/893396811193",
-   "posted": "2026-07-31",
-   "id": "nvidia-893396811193"
+   "title": "Senior AI Engineer, Auto- Ontology",
+   "location": "Israel, Tel Aviv / Israel, Beer Sheva / Israel, Yokneam / Israel, Raanana / Israel, Tel Hai",
+   "url": "https://jobs.nvidia.com/careers/job/893399328935",
+   "posted": "2026-12-16",
+   "id": "nvidia-893399328935"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "title": "Senior Software Architect, AI Cloud",
+   "location": "Israel, Tel Aviv / Israel, Beer Sheva / Israel, Yokneam / Israel, Raanana / Israel, Tel Hai",
+   "url": "https://jobs.nvidia.com/careers/job/893382767972",
+   "posted": "2026-07-14",
+   "id": "nvidia-893382767972"
   },
   {
    "source": "NVIDIA",
@@ -8600,15 +8609,6 @@
   {
    "source": "NVIDIA",
    "company": "NVIDIA",
-   "title": "Principal Software Architect",
-   "location": "Israel, Tel Aviv",
-   "url": "https://jobs.nvidia.com/careers/job/893399094814",
-   "posted": "2026-12-03",
-   "id": "nvidia-893399094814"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
    "title": "Senior Software Engineer, AI Infrastructure - Developer Experience",
    "location": "Israel, Tel Aviv",
    "url": "https://jobs.nvidia.com/careers/job/893398401973",
@@ -8618,200 +8618,11 @@
   {
    "source": "NVIDIA",
    "company": "NVIDIA",
-   "title": "Senior High-Performance System Architect",
-   "location": "Israel, Tel Aviv / Israel, Raanana / Israel, Yokneam",
-   "url": "https://jobs.nvidia.com/careers/job/893392960023",
-   "posted": "2026-01-28",
-   "id": "nvidia-893392960023"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
-   "title": "Senior Chip Design Engineer",
-   "location": "Israel, Tel Aviv",
-   "url": "https://jobs.nvidia.com/careers/job/893393118095",
-   "posted": "2026-07-22",
-   "id": "nvidia-893393118095"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
-   "title": "Senior Physical Design Engineer",
-   "location": "Israel, Tel Aviv / Israel, Yokneam",
-   "url": "https://jobs.nvidia.com/careers/job/893393144753",
-   "posted": "2026-08-30",
-   "id": "nvidia-893393144753"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
-   "title": "Senior HPC AI Cluster Engineer",
-   "location": "Israel, Yokneam / Israel, Raanana / Israel, Tel Aviv",
-   "url": "https://jobs.nvidia.com/careers/job/893393336796",
-   "posted": "2026-12-14",
-   "id": "nvidia-893393336796"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
-   "title": "Senior Software Architect, Advanced Development",
-   "location": "Israel, Yokneam / Israel, Tel Aviv",
-   "url": "https://jobs.nvidia.com/careers/job/893382769079",
-   "posted": "2025-12-14",
-   "id": "nvidia-893382769079"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
-   "title": "Senior Software and System Architect",
-   "location": "Israel, Raanana / Israel, Tel Aviv / Israel, Yokneam",
-   "url": "https://jobs.nvidia.com/careers/job/893383081667",
-   "posted": "2026-04-06",
-   "id": "nvidia-893383081667"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
-   "title": "Senior Software Architect, Cyber Security",
-   "location": "Israel, Raanana / Israel, Tel Aviv / Israel, Yokneam",
-   "url": "https://jobs.nvidia.com/careers/job/893383489996",
-   "posted": "2025-12-14",
-   "id": "nvidia-893383489996"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
-   "title": "Senior Advanced Development Engineer, GPU Networking",
-   "location": "Israel, Tel Aviv / Israel, Raanana / Israel, Yokneam",
-   "url": "https://jobs.nvidia.com/careers/job/893383731678",
-   "posted": "2026-11-04",
-   "id": "nvidia-893383731678"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
-   "title": "Senior ASIC Architect",
-   "location": "Israel, Tel Aviv",
-   "url": "https://jobs.nvidia.com/careers/job/893379045128",
-   "posted": "2025-06-29",
-   "id": "nvidia-893379045128"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
-   "title": "Senior AI Storage Software Architect",
-   "location": "Israel, Raanana / Israel, Tel Aviv / Israel, Yokneam",
-   "url": "https://jobs.nvidia.com/careers/job/893382594663",
-   "posted": "2026-08-04",
-   "id": "nvidia-893382594663"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
-   "title": "Senior AI Developer Technology Engineer",
-   "location": "Israel, Tel Aviv",
-   "url": "https://jobs.nvidia.com/careers/job/893394159949",
-   "posted": "2026-08-04",
-   "id": "nvidia-893394159949"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
-   "title": "Senior Software Developer",
-   "location": "Israel, Tel Aviv / Israel, Raanana / Israel, Yokneam",
-   "url": "https://jobs.nvidia.com/careers/job/893391509765",
-   "posted": "2026-12-07",
-   "id": "nvidia-893391509765"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
-   "title": "Senior System Software Architect, AI Networking",
-   "location": "Israel, Yokneam / Israel, Raanana / Israel, Tel Aviv",
-   "url": "https://jobs.nvidia.com/careers/job/893391949021",
-   "posted": "2026-12-01",
-   "id": "nvidia-893391949021"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
-   "title": "Senior Firmware PHY Verification Engineer",
-   "location": "Israel, Tel Aviv",
-   "url": "https://jobs.nvidia.com/careers/job/893392128462",
-   "posted": "2026-10-20",
-   "id": "nvidia-893392128462"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
-   "title": "SoC Power Architect",
-   "location": "Israel, Yokneam / Israel, Tel Aviv",
-   "url": "https://jobs.nvidia.com/careers/job/893392506646",
-   "posted": "2026-05-19",
-   "id": "nvidia-893392506646"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
    "title": "Senior HPC Site Reliability Engineer",
    "location": "Israel, Yokneam / Israel, Tel Aviv",
    "url": "https://jobs.nvidia.com/careers/job/893394014090",
    "posted": "2026-10-21",
    "id": "nvidia-893394014090"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
-   "title": "Senior Deep Learning Researcher, Diffusion",
-   "location": "Israel, Tel Aviv",
-   "url": "https://jobs.nvidia.com/careers/job/893394937909",
-   "posted": "2026-08-26",
-   "id": "nvidia-893394937909"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
-   "title": "Senior Physical Design Backend Engineer",
-   "location": "Israel, Tel Aviv",
-   "url": "https://jobs.nvidia.com/careers/job/893393646513",
-   "posted": "2026-08-30",
-   "id": "nvidia-893393646513"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
-   "title": "Principal Verification Chip Design Engineer",
-   "location": "Israel, Yokneam / Israel, Tel Aviv",
-   "url": "https://jobs.nvidia.com/careers/job/893394013937",
-   "posted": "2026-03-12",
-   "id": "nvidia-893394013937"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
-   "title": "Senior DFT ATPG Engineer",
-   "location": "Israel, Yokneam / Israel, Tel Aviv",
-   "url": "https://jobs.nvidia.com/careers/job/893393561562",
-   "posted": "2026-11-02",
-   "id": "nvidia-893393561562"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
-   "title": "Physical Design Power Integrity Engineer",
-   "location": "Israel, Tel Aviv / Israel, Yokneam",
-   "url": "https://jobs.nvidia.com/careers/job/893393287327",
-   "posted": "2026-02-08",
-   "id": "nvidia-893393287327"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
-   "title": "Senior Chip Design Verification Engineer",
-   "location": "Israel, Yokneam / Israel, Tel Aviv",
-   "url": "https://jobs.nvidia.com/careers/job/893393489359",
-   "posted": "2026-10-28",
-   "id": "nvidia-893393489359"
   },
   {
    "source": "NVIDIA",
@@ -8965,15 +8776,6 @@
    "url": "https://jobs.nvidia.com/careers/job/893398592719",
    "posted": "2026-11-30",
    "id": "nvidia-893398592719"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
-   "title": "Senior Data Center Infrastructure Technical Lead, NCS",
-   "location": "Israel, Yokneam / Israel, Tel Aviv",
-   "url": "https://jobs.nvidia.com/careers/job/893398741571",
-   "posted": "2026-11-16",
-   "id": "nvidia-893398741571"
   },
   {
    "source": "NVIDIA",
@@ -9167,15 +8969,6 @@
   {
    "source": "NVIDIA",
    "company": "NVIDIA",
-   "title": "Senior AI Systems Engineer",
-   "location": "Israel, Yokneam / Israel, Tel Aviv",
-   "url": "https://jobs.nvidia.com/careers/job/893397644284",
-   "posted": "2026-12-03",
-   "id": "nvidia-893397644284"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
    "title": "Chip Design Verification Engineer",
    "location": "Israel, Tel Aviv",
    "url": "https://jobs.nvidia.com/careers/job/893399030982",
@@ -9217,15 +9010,6 @@
    "url": "https://jobs.nvidia.com/careers/job/893398847910",
    "posted": "2026-11-21",
    "id": "nvidia-893398847910"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
-   "title": "DFT ATPG Engineer",
-   "location": "Israel, Yokneam / Israel, Tel Aviv",
-   "url": "https://jobs.nvidia.com/careers/job/893398637404",
-   "posted": "2026-11-09",
-   "id": "nvidia-893398637404"
   },
   {
    "source": "NVIDIA",
@@ -9361,15 +9145,6 @@
    "url": "https://jobs.nvidia.com/careers/job/893398076243",
    "posted": "2026-10-09",
    "id": "nvidia-893398076243"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
-   "title": "SDK Eth Software Team Manager",
-   "location": "Israel, Tel Aviv / Israel, Raanana",
-   "url": "https://jobs.nvidia.com/careers/job/893397706698",
-   "posted": "2026-09-15",
-   "id": "nvidia-893397706698"
   },
   {
    "source": "NVIDIA",
@@ -9815,29 +9590,11 @@
   {
    "source": "NVIDIA",
    "company": "NVIDIA",
-   "title": "Firmware Engineer – Ethernet Switching",
-   "location": "Israel, Tel Aviv / Israel, Raanana",
-   "url": "https://jobs.nvidia.com/careers/job/893393805253",
-   "posted": "2026-05-26",
-   "id": "nvidia-893393805253"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
    "title": "Senior Software Engineer - Ethernet Switch",
    "location": "Israel, Tel Aviv / Israel, Raanana",
    "url": "https://jobs.nvidia.com/careers/job/893393805345",
    "posted": "2026-03-02",
    "id": "nvidia-893393805345"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
-   "title": "Chip Design Verification Engineer",
-   "location": "Israel, Tel Aviv",
-   "url": "https://jobs.nvidia.com/careers/job/893393815225",
-   "posted": "2026-08-30",
-   "id": "nvidia-893393815225"
   },
   {
    "source": "NVIDIA",
@@ -10040,6 +9797,24 @@
   {
    "source": "NVIDIA",
    "company": "NVIDIA",
+   "title": "Software Architect",
+   "location": "Israel, Yokneam / Israel, Tel Aviv",
+   "url": "https://jobs.nvidia.com/careers/job/893396811162",
+   "posted": "2026-07-31",
+   "id": "nvidia-893396811162"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "title": "SOC Clock Distribution Engineer",
+   "location": "Israel, Tel Aviv / Israel, Yokneam",
+   "url": "https://jobs.nvidia.com/careers/job/893395449408",
+   "posted": "2026-07-19",
+   "id": "nvidia-893395449408"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
    "title": "Senior Software Engineer, AI Infrastructure",
    "location": "Israel, Tel Aviv",
    "url": "https://jobs.nvidia.com/careers/job/893398401951",
@@ -10067,24 +9842,6 @@
   {
    "source": "NVIDIA",
    "company": "NVIDIA",
-   "title": "SOC Clock Distribution Engineer",
-   "location": "Israel, Tel Aviv / Israel, Yokneam",
-   "url": "https://jobs.nvidia.com/careers/job/893395449408",
-   "posted": "2026-07-19",
-   "id": "nvidia-893395449408"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
-   "title": "Software Architect",
-   "location": "Israel, Yokneam / Israel, Tel Aviv",
-   "url": "https://jobs.nvidia.com/careers/job/893396811162",
-   "posted": "2026-07-31",
-   "id": "nvidia-893396811162"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
    "title": "Software Engineer, NVLink",
    "location": "Israel, Raanana / Israel, Tel Aviv",
    "url": "https://jobs.nvidia.com/careers/job/893397724662",
@@ -10103,56 +9860,254 @@
   {
    "source": "NVIDIA",
    "company": "NVIDIA",
-   "title": "Senior Pre-Silicon Switch Technical Lead",
-   "location": "Israel, Raanana",
-   "url": "https://jobs.nvidia.com/careers/job/893393661061",
-   "posted": "2026-02-25",
-   "id": "nvidia-893393661061"
+   "title": "Senior Business Solution Architect - PLM",
+   "location": "Israel, Tel Aviv",
+   "url": "https://jobs.nvidia.com/careers/job/893399354235",
+   "posted": "2026-12-16",
+   "id": "nvidia-893399354235"
   },
   {
    "source": "NVIDIA",
    "company": "NVIDIA",
-   "title": "Senior Hardware Manager, Co Package Optics Switch Design",
-   "location": "Israel, Yokneam / Israel, Raanana",
-   "url": "https://jobs.nvidia.com/careers/job/893392901173",
-   "posted": "2026-01-22",
-   "id": "nvidia-893392901173"
+   "title": "Senior SW Engineer for Tools and AI Automation, Program Management",
+   "location": "Israel, Yokneam / Israel, Raanana / Israel, Tel Aviv",
+   "url": "https://jobs.nvidia.com/careers/job/893398076382",
+   "posted": "2026-12-16",
+   "id": "nvidia-893398076382"
   },
   {
    "source": "NVIDIA",
    "company": "NVIDIA",
-   "title": "Senior System Architect, High-Speed Interconnects",
-   "location": "Israel, Yokneam / Israel, Raanana",
-   "url": "https://jobs.nvidia.com/careers/job/893392948043",
-   "posted": "2026-01-27",
-   "id": "nvidia-893392948043"
+   "title": "Senior ASIC Architect",
+   "location": "Israel, Tel Aviv",
+   "url": "https://jobs.nvidia.com/careers/job/893379045128",
+   "posted": "2025-06-29",
+   "id": "nvidia-893379045128"
   },
   {
    "source": "NVIDIA",
    "company": "NVIDIA",
-   "title": "Infiniband Network Software Engineer",
-   "location": "Israel, Raanana",
-   "url": "https://jobs.nvidia.com/careers/job/893391907505",
-   "posted": "2026-10-08",
-   "id": "nvidia-893391907505"
+   "title": "Senior AI Storage Software Architect",
+   "location": "Israel, Raanana / Israel, Tel Aviv / Israel, Yokneam",
+   "url": "https://jobs.nvidia.com/careers/job/893382594663",
+   "posted": "2026-08-04",
+   "id": "nvidia-893382594663"
   },
   {
    "source": "NVIDIA",
    "company": "NVIDIA",
-   "title": "Senior Software Technical Program Manager",
-   "location": "Israel, Yokneam / Israel, Raanana",
-   "url": "https://jobs.nvidia.com/careers/job/893392128379",
-   "posted": "2026-12-08",
-   "id": "nvidia-893392128379"
+   "title": "Senior Chip Design Verification Engineer",
+   "location": "Israel, Yokneam / Israel, Tel Aviv",
+   "url": "https://jobs.nvidia.com/careers/job/893393489359",
+   "posted": "2026-10-28",
+   "id": "nvidia-893393489359"
   },
   {
    "source": "NVIDIA",
    "company": "NVIDIA",
-   "title": "Senior Software Engineer - SONiC Design Group",
-   "location": "Israel, Raanana",
-   "url": "https://jobs.nvidia.com/careers/job/893392351888",
-   "posted": "2026-11-27",
-   "id": "nvidia-893392351888"
+   "title": "Senior DFT ATPG Engineer",
+   "location": "Israel, Yokneam / Israel, Tel Aviv",
+   "url": "https://jobs.nvidia.com/careers/job/893393561562",
+   "posted": "2026-11-02",
+   "id": "nvidia-893393561562"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "title": "Senior Physical Design Backend Engineer",
+   "location": "Israel, Tel Aviv",
+   "url": "https://jobs.nvidia.com/careers/job/893393646513",
+   "posted": "2026-08-30",
+   "id": "nvidia-893393646513"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "title": "Firmware Engineer – Ethernet Switching",
+   "location": "Israel, Tel Aviv / Israel, Raanana",
+   "url": "https://jobs.nvidia.com/careers/job/893393805253",
+   "posted": "2026-05-26",
+   "id": "nvidia-893393805253"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "title": "Chip Design Verification Engineer",
+   "location": "Israel, Tel Aviv",
+   "url": "https://jobs.nvidia.com/careers/job/893393815225",
+   "posted": "2026-08-30",
+   "id": "nvidia-893393815225"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "title": "Principal Verification Chip Design Engineer",
+   "location": "Israel, Yokneam / Israel, Tel Aviv",
+   "url": "https://jobs.nvidia.com/careers/job/893394013937",
+   "posted": "2026-03-12",
+   "id": "nvidia-893394013937"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "title": "Senior AI Developer Technology Engineer",
+   "location": "Israel, Tel Aviv",
+   "url": "https://jobs.nvidia.com/careers/job/893394159949",
+   "posted": "2026-08-04",
+   "id": "nvidia-893394159949"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "title": "Senior Deep Learning Researcher, Diffusion",
+   "location": "Israel, Tel Aviv",
+   "url": "https://jobs.nvidia.com/careers/job/893394937909",
+   "posted": "2026-08-26",
+   "id": "nvidia-893394937909"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "title": "Physical Design Power Integrity Engineer",
+   "location": "Israel, Tel Aviv / Israel, Yokneam",
+   "url": "https://jobs.nvidia.com/careers/job/893393287327",
+   "posted": "2026-02-08",
+   "id": "nvidia-893393287327"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "title": "Principal Software Architect",
+   "location": "Israel, Tel Aviv",
+   "url": "https://jobs.nvidia.com/careers/job/893399094814",
+   "posted": "2026-12-17",
+   "id": "nvidia-893399094814"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "title": "Senior Software Architect, Advanced Development",
+   "location": "Israel, Yokneam / Israel, Tel Aviv",
+   "url": "https://jobs.nvidia.com/careers/job/893382769079",
+   "posted": "2025-12-14",
+   "id": "nvidia-893382769079"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "title": "Senior Software and System Architect",
+   "location": "Israel, Raanana / Israel, Tel Aviv / Israel, Yokneam",
+   "url": "https://jobs.nvidia.com/careers/job/893383081667",
+   "posted": "2026-04-06",
+   "id": "nvidia-893383081667"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "title": "Senior Software Architect, Cyber Security",
+   "location": "Israel, Raanana / Israel, Tel Aviv / Israel, Yokneam",
+   "url": "https://jobs.nvidia.com/careers/job/893383489996",
+   "posted": "2025-12-14",
+   "id": "nvidia-893383489996"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "title": "Senior Advanced Development Engineer, GPU Networking",
+   "location": "Israel, Tel Aviv / Israel, Raanana / Israel, Yokneam",
+   "url": "https://jobs.nvidia.com/careers/job/893383731678",
+   "posted": "2026-11-04",
+   "id": "nvidia-893383731678"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "title": "SoC Power Architect",
+   "location": "Israel, Yokneam / Israel, Tel Aviv",
+   "url": "https://jobs.nvidia.com/careers/job/893392506646",
+   "posted": "2026-05-19",
+   "id": "nvidia-893392506646"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "title": "Senior High-Performance System Architect",
+   "location": "Israel, Tel Aviv / Israel, Raanana / Israel, Yokneam",
+   "url": "https://jobs.nvidia.com/careers/job/893392960023",
+   "posted": "2026-01-28",
+   "id": "nvidia-893392960023"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "title": "Senior Chip Design Engineer",
+   "location": "Israel, Tel Aviv",
+   "url": "https://jobs.nvidia.com/careers/job/893393118095",
+   "posted": "2026-07-22",
+   "id": "nvidia-893393118095"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "title": "Senior Physical Design Engineer",
+   "location": "Israel, Tel Aviv / Israel, Yokneam",
+   "url": "https://jobs.nvidia.com/careers/job/893393144753",
+   "posted": "2026-08-30",
+   "id": "nvidia-893393144753"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "title": "Senior HPC AI Cluster Engineer",
+   "location": "Israel, Yokneam / Israel, Raanana / Israel, Tel Aviv",
+   "url": "https://jobs.nvidia.com/careers/job/893393336796",
+   "posted": "2026-12-14",
+   "id": "nvidia-893393336796"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "title": "Senior Software Developer",
+   "location": "Israel, Tel Aviv / Israel, Raanana / Israel, Yokneam",
+   "url": "https://jobs.nvidia.com/careers/job/893391509765",
+   "posted": "2026-12-07",
+   "id": "nvidia-893391509765"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "title": "Senior System Software Architect, AI Networking",
+   "location": "Israel, Yokneam / Israel, Raanana / Israel, Tel Aviv",
+   "url": "https://jobs.nvidia.com/careers/job/893391949021",
+   "posted": "2026-12-01",
+   "id": "nvidia-893391949021"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "title": "Senior Firmware PHY Verification Engineer",
+   "location": "Israel, Tel Aviv",
+   "url": "https://jobs.nvidia.com/careers/job/893392128462",
+   "posted": "2026-10-20",
+   "id": "nvidia-893392128462"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "title": "Senior Data Center Infrastructure Technical Lead, NCS",
+   "location": "Israel, Yokneam / Israel, Tel Aviv",
+   "url": "https://jobs.nvidia.com/careers/job/893398741571",
+   "posted": "2026-11-16",
+   "id": "nvidia-893398741571"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "title": "Senior AI Systems Engineer",
+   "location": "Israel, Yokneam / Israel, Tel Aviv",
+   "url": "https://jobs.nvidia.com/careers/job/893397644284",
+   "posted": "2026-12-03",
+   "id": "nvidia-893397644284"
   },
   {
    "source": "NVIDIA",
@@ -10310,6 +10265,15 @@
   {
    "source": "NVIDIA",
    "company": "NVIDIA",
+   "title": "Senior QA Automation Engineer, Network Simulation Platform",
+   "location": "Israel, Yokneam / Israel, Raanana",
+   "url": "https://jobs.nvidia.com/careers/job/893399060319",
+   "posted": "2026-12-02",
+   "id": "nvidia-893399060319"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
    "title": "Senior System Hardware Architect",
    "location": "Israel, Yokneam / Israel, Raanana",
    "url": "https://jobs.nvidia.com/careers/job/893398202762",
@@ -10328,11 +10292,56 @@
   {
    "source": "NVIDIA",
    "company": "NVIDIA",
-   "title": "Senior QA Automation Engineer, Network Simulation Platform",
+   "title": "Senior Pre-Silicon Switch Technical Lead",
+   "location": "Israel, Raanana",
+   "url": "https://jobs.nvidia.com/careers/job/893393661061",
+   "posted": "2026-02-25",
+   "id": "nvidia-893393661061"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "title": "Senior Hardware Manager, Co Package Optics Switch Design",
    "location": "Israel, Yokneam / Israel, Raanana",
-   "url": "https://jobs.nvidia.com/careers/job/893399060319",
-   "posted": "2026-12-02",
-   "id": "nvidia-893399060319"
+   "url": "https://jobs.nvidia.com/careers/job/893392901173",
+   "posted": "2026-01-22",
+   "id": "nvidia-893392901173"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "title": "Senior System Architect, High-Speed Interconnects",
+   "location": "Israel, Yokneam / Israel, Raanana",
+   "url": "https://jobs.nvidia.com/careers/job/893392948043",
+   "posted": "2026-01-27",
+   "id": "nvidia-893392948043"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "title": "Infiniband Network Software Engineer",
+   "location": "Israel, Raanana",
+   "url": "https://jobs.nvidia.com/careers/job/893391907505",
+   "posted": "2026-10-08",
+   "id": "nvidia-893391907505"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "title": "Senior Software Technical Program Manager",
+   "location": "Israel, Yokneam / Israel, Raanana",
+   "url": "https://jobs.nvidia.com/careers/job/893392128379",
+   "posted": "2026-12-08",
+   "id": "nvidia-893392128379"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "title": "Senior Software Engineer - SONiC Design Group",
+   "location": "Israel, Raanana",
+   "url": "https://jobs.nvidia.com/careers/job/893392351888",
+   "posted": "2026-11-27",
+   "id": "nvidia-893392351888"
   },
   {
    "source": "NVIDIA",
@@ -10378,186 +10387,6 @@
    "url": "https://jobs.nvidia.com/careers/job/893399060413",
    "posted": "2026-12-02",
    "id": "nvidia-893399060413"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
-   "title": "Senior System Validation Engineer",
-   "location": "Israel, Yokneam",
-   "url": "https://jobs.nvidia.com/careers/job/893392884086",
-   "posted": "2026-11-17",
-   "id": "nvidia-893392884086"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
-   "title": "Mechanical Team Manager",
-   "location": "Israel, Yokneam",
-   "url": "https://jobs.nvidia.com/careers/job/893392766993",
-   "posted": "2026-01-20",
-   "id": "nvidia-893392766993"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
-   "title": "Senior Software Test Development Engineer",
-   "location": "Israel, Yokneam",
-   "url": "https://jobs.nvidia.com/careers/job/893393316255",
-   "posted": "2026-10-29",
-   "id": "nvidia-893393316255"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
-   "title": "System Validation Engineer",
-   "location": "Israel, Yokneam",
-   "url": "https://jobs.nvidia.com/careers/job/893392931372",
-   "posted": "2026-10-28",
-   "id": "nvidia-893392931372"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
-   "title": "Test Product Engineer",
-   "location": "Israel, Yokneam",
-   "url": "https://jobs.nvidia.com/careers/job/893392983973",
-   "posted": "2026-01-30",
-   "id": "nvidia-893392983973"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
-   "title": "Software Manager, ITPE",
-   "location": "Israel, Yokneam",
-   "url": "https://jobs.nvidia.com/careers/job/893393287328",
-   "posted": "2026-12-10",
-   "id": "nvidia-893393287328"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
-   "title": "Senior Program Sourcing Manager, Operations",
-   "location": "Israel, Yokneam",
-   "url": "https://jobs.nvidia.com/careers/job/893393816103",
-   "posted": "2026-11-19",
-   "id": "nvidia-893393816103"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
-   "title": "Senior Software System Engineer",
-   "location": "Israel, Yokneam",
-   "url": "https://jobs.nvidia.com/careers/job/893383089896",
-   "posted": "2026-06-01",
-   "id": "nvidia-893383089896"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
-   "title": "Senior System Design Test Architect",
-   "location": "Israel, Yokneam",
-   "url": "https://jobs.nvidia.com/careers/job/893383222757",
-   "posted": "2026-09-03",
-   "id": "nvidia-893383222757"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
-   "title": "Senior System Test Design Engineer",
-   "location": "Israel, Yokneam",
-   "url": "https://jobs.nvidia.com/careers/job/893383930558",
-   "posted": "2025-08-12",
-   "id": "nvidia-893383930558"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
-   "title": "Senior Mechanical Engineer",
-   "location": "Israel, Yokneam",
-   "url": "https://jobs.nvidia.com/careers/job/893384010202",
-   "posted": "2026-10-13",
-   "id": "nvidia-893384010202"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
-   "title": "Senior Formal Verification Engineer",
-   "location": "Israel, Yokneam",
-   "url": "https://jobs.nvidia.com/careers/job/893382576389",
-   "posted": "2026-11-15",
-   "id": "nvidia-893382576389"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
-   "title": "Senior FC Verification Engineer",
-   "location": "Israel, Yokneam",
-   "url": "https://jobs.nvidia.com/careers/job/893393653853",
-   "posted": "2026-07-08",
-   "id": "nvidia-893393653853"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
-   "title": "Senior Software Engineer, NVLINK",
-   "location": "Israel, Yokneam",
-   "url": "https://jobs.nvidia.com/careers/job/893391509788",
-   "posted": "2026-09-18",
-   "id": "nvidia-893391509788"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
-   "title": "Manager, DFT Architecture",
-   "location": "Israel, Yokneam",
-   "url": "https://jobs.nvidia.com/careers/job/893391823673",
-   "posted": "2025-10-26",
-   "id": "nvidia-893391823673"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
-   "title": "Senior High Speed Optical Transceiver Design Engineer",
-   "location": "Israel, Yokneam",
-   "url": "https://jobs.nvidia.com/careers/job/893391850593",
-   "posted": "2026-06-17",
-   "id": "nvidia-893391850593"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
-   "title": "Senior Software Engineer - Networking",
-   "location": "Israel, Yokneam",
-   "url": "https://jobs.nvidia.com/careers/job/893392054624",
-   "posted": "2026-12-03",
-   "id": "nvidia-893392054624"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
-   "title": "Senior Networking Electrical Validation Engineer",
-   "location": "Israel, Yokneam",
-   "url": "https://jobs.nvidia.com/careers/job/893392258692",
-   "posted": "2026-10-06",
-   "id": "nvidia-893392258692"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
-   "title": "Hardware Architect, Deep Learning GPU and System",
-   "location": "Israel, Yokneam",
-   "url": "https://jobs.nvidia.com/careers/job/893392673461",
-   "posted": "2026-04-12",
-   "id": "nvidia-893392673461"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
-   "title": "Senior Firmware SerDes Verification Engineer",
-   "location": "Israel, Yokneam",
-   "url": "https://jobs.nvidia.com/careers/job/893393729215",
-   "posted": "2026-02-27",
-   "id": "nvidia-893393729215"
   },
   {
    "source": "NVIDIA",
@@ -10702,15 +10531,6 @@
    "url": "https://jobs.nvidia.com/careers/job/893398795701",
    "posted": "2026-11-18",
    "id": "nvidia-893398795701"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
-   "title": "Senior Mechanical Hardware Design Engineer, IC Product",
-   "location": "Israel, Yokneam",
-   "url": "https://jobs.nvidia.com/careers/job/893398991624",
-   "posted": "2026-11-27",
-   "id": "nvidia-893398991624"
   },
   {
    "source": "NVIDIA",
@@ -11093,15 +10913,6 @@
   {
    "source": "NVIDIA",
    "company": "NVIDIA",
-   "title": "IC Test Engineer",
-   "location": "Israel, Yokneam",
-   "url": "https://jobs.nvidia.com/careers/job/893397165033",
-   "posted": "2026-11-01",
-   "id": "nvidia-893397165033"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
    "title": "Mechanical Design Team Manager",
    "location": "Israel, Yokneam",
    "url": "https://jobs.nvidia.com/careers/job/893397346728",
@@ -11255,15 +11066,6 @@
   {
    "source": "NVIDIA",
    "company": "NVIDIA",
-   "title": "Manager, Mechanical Engineering",
-   "location": "Israel, Yokneam",
-   "url": "https://jobs.nvidia.com/careers/job/893393653967",
-   "posted": "2026-02-25",
-   "id": "nvidia-893393653967"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
    "title": "Test Reliability Engineer",
    "location": "Israel, Yokneam",
    "url": "https://jobs.nvidia.com/careers/job/893398023838",
@@ -11296,15 +11098,6 @@
    "url": "https://jobs.nvidia.com/careers/job/893396230055",
    "posted": "2026-07-09",
    "id": "nvidia-893396230055"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
-   "title": "Senior Power Engineer",
-   "location": "Israel, Yokneam",
-   "url": "https://jobs.nvidia.com/careers/job/893396547365",
-   "posted": "2026-07-23",
-   "id": "nvidia-893396547365"
   },
   {
    "source": "NVIDIA",
@@ -11444,11 +11237,11 @@
   {
    "source": "NVIDIA",
    "company": "NVIDIA",
-   "title": "Senior Firmware Performance Engineer",
+   "title": "Manager, Software Advanced Development",
    "location": "Israel, Yokneam",
-   "url": "https://jobs.nvidia.com/careers/job/893396516909",
-   "posted": "2026-10-14",
-   "id": "nvidia-893396516909"
+   "url": "https://jobs.nvidia.com/careers/job/893398503845",
+   "posted": "2026-11-02",
+   "id": "nvidia-893398503845"
   },
   {
    "source": "NVIDIA",
@@ -11462,15 +11255,6 @@
   {
    "source": "NVIDIA",
    "company": "NVIDIA",
-   "title": "Senior Software Verification Engineer",
-   "location": "Israel, Yokneam",
-   "url": "https://jobs.nvidia.com/careers/job/893397548023",
-   "posted": "2026-12-03",
-   "id": "nvidia-893397548023"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
    "title": "Lab Infrastructure and Integrated Systems Engineer",
    "location": "Israel, Yokneam",
    "url": "https://jobs.nvidia.com/careers/job/893398225785",
@@ -11480,20 +11264,227 @@
   {
    "source": "NVIDIA",
    "company": "NVIDIA",
-   "title": "Manager, Software Advanced Development",
+   "title": "Senior Firmware Performance Engineer",
    "location": "Israel, Yokneam",
-   "url": "https://jobs.nvidia.com/careers/job/893398503845",
-   "posted": "2026-11-02",
-   "id": "nvidia-893398503845"
+   "url": "https://jobs.nvidia.com/careers/job/893396516909",
+   "posted": "2026-10-14",
+   "id": "nvidia-893396516909"
   },
   {
    "source": "NVIDIA",
    "company": "NVIDIA",
-   "title": "Firmware Core Engineer",
-   "location": "Israel, Tel Hai",
-   "url": "https://jobs.nvidia.com/careers/job/893383425563",
-   "posted": "2026-08-09",
-   "id": "nvidia-893383425563"
+   "title": "Senior Software Verification Engineer",
+   "location": "Israel, Yokneam",
+   "url": "https://jobs.nvidia.com/careers/job/893397548023",
+   "posted": "2026-12-03",
+   "id": "nvidia-893397548023"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "title": "IC Test Engineer",
+   "location": "Israel, Yokneam",
+   "url": "https://jobs.nvidia.com/careers/job/893397165033",
+   "posted": "2026-11-01",
+   "id": "nvidia-893397165033"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "title": "Infrastructure ME Procurement Team Manager",
+   "location": "Israel, Yokneam",
+   "url": "https://jobs.nvidia.com/careers/job/893399354191",
+   "posted": "2026-12-16",
+   "id": "nvidia-893399354191"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "title": "Senior Formal Verification Engineer",
+   "location": "Israel, Yokneam",
+   "url": "https://jobs.nvidia.com/careers/job/893382576389",
+   "posted": "2026-11-15",
+   "id": "nvidia-893382576389"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "title": "System Validation Engineer",
+   "location": "Israel, Yokneam",
+   "url": "https://jobs.nvidia.com/careers/job/893392931372",
+   "posted": "2026-10-28",
+   "id": "nvidia-893392931372"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "title": "Senior FC Verification Engineer",
+   "location": "Israel, Yokneam",
+   "url": "https://jobs.nvidia.com/careers/job/893393653853",
+   "posted": "2026-07-08",
+   "id": "nvidia-893393653853"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "title": "Manager, Mechanical Engineering",
+   "location": "Israel, Yokneam",
+   "url": "https://jobs.nvidia.com/careers/job/893393653967",
+   "posted": "2026-02-25",
+   "id": "nvidia-893393653967"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "title": "Senior Software Test Development Engineer",
+   "location": "Israel, Yokneam",
+   "url": "https://jobs.nvidia.com/careers/job/893393316255",
+   "posted": "2026-10-29",
+   "id": "nvidia-893393316255"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "title": "Senior Firmware SerDes Verification Engineer",
+   "location": "Israel, Yokneam",
+   "url": "https://jobs.nvidia.com/careers/job/893393729215",
+   "posted": "2026-02-27",
+   "id": "nvidia-893393729215"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "title": "Senior Software System Engineer",
+   "location": "Israel, Yokneam",
+   "url": "https://jobs.nvidia.com/careers/job/893383089896",
+   "posted": "2026-06-01",
+   "id": "nvidia-893383089896"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "title": "Senior System Design Test Architect",
+   "location": "Israel, Yokneam",
+   "url": "https://jobs.nvidia.com/careers/job/893383222757",
+   "posted": "2026-09-03",
+   "id": "nvidia-893383222757"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "title": "Senior System Test Design Engineer",
+   "location": "Israel, Yokneam",
+   "url": "https://jobs.nvidia.com/careers/job/893383930558",
+   "posted": "2025-08-12",
+   "id": "nvidia-893383930558"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "title": "Senior Mechanical Engineer",
+   "location": "Israel, Yokneam",
+   "url": "https://jobs.nvidia.com/careers/job/893384010202",
+   "posted": "2026-10-13",
+   "id": "nvidia-893384010202"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "title": "Manager, DFT Architecture",
+   "location": "Israel, Yokneam",
+   "url": "https://jobs.nvidia.com/careers/job/893391823673",
+   "posted": "2025-10-26",
+   "id": "nvidia-893391823673"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "title": "Hardware Architect, Deep Learning GPU and System",
+   "location": "Israel, Yokneam",
+   "url": "https://jobs.nvidia.com/careers/job/893392673461",
+   "posted": "2026-04-12",
+   "id": "nvidia-893392673461"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "title": "Mechanical Team Manager",
+   "location": "Israel, Yokneam",
+   "url": "https://jobs.nvidia.com/careers/job/893392766993",
+   "posted": "2026-01-20",
+   "id": "nvidia-893392766993"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "title": "Senior System Validation Engineer",
+   "location": "Israel, Yokneam",
+   "url": "https://jobs.nvidia.com/careers/job/893392884086",
+   "posted": "2026-11-17",
+   "id": "nvidia-893392884086"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "title": "Test Product Engineer",
+   "location": "Israel, Yokneam",
+   "url": "https://jobs.nvidia.com/careers/job/893392983973",
+   "posted": "2026-01-30",
+   "id": "nvidia-893392983973"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "title": "Software Manager, ITPE",
+   "location": "Israel, Yokneam",
+   "url": "https://jobs.nvidia.com/careers/job/893393287328",
+   "posted": "2026-12-10",
+   "id": "nvidia-893393287328"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "title": "Senior Program Sourcing Manager, Operations",
+   "location": "Israel, Yokneam",
+   "url": "https://jobs.nvidia.com/careers/job/893393816103",
+   "posted": "2026-11-19",
+   "id": "nvidia-893393816103"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "title": "Senior Software Engineer, NVLINK",
+   "location": "Israel, Yokneam",
+   "url": "https://jobs.nvidia.com/careers/job/893391509788",
+   "posted": "2026-09-18",
+   "id": "nvidia-893391509788"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "title": "Senior High Speed Optical Transceiver Design Engineer",
+   "location": "Israel, Yokneam",
+   "url": "https://jobs.nvidia.com/careers/job/893391850593",
+   "posted": "2026-06-17",
+   "id": "nvidia-893391850593"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "title": "Senior Software Engineer - Networking",
+   "location": "Israel, Yokneam",
+   "url": "https://jobs.nvidia.com/careers/job/893392054624",
+   "posted": "2026-12-03",
+   "id": "nvidia-893392054624"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "title": "Senior Networking Electrical Validation Engineer",
+   "location": "Israel, Yokneam",
+   "url": "https://jobs.nvidia.com/careers/job/893392258692",
+   "posted": "2026-10-06",
+   "id": "nvidia-893392258692"
   },
   {
    "source": "NVIDIA",
@@ -11505,13 +11496,13 @@
    "id": "nvidia-893398817917"
   },
   {
-   "source": "Microsoft",
-   "company": "Microsoft",
-   "title": "Principal Product Security Architect - Microsoft Security",
-   "location": "Israel, Multiple Locations, Multiple Locations / Israel, Tel Aviv, Herzliya",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557056077",
-   "posted": "2026-11-25",
-   "id": "microsoft-1970393557056077"
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "title": "Firmware Core Engineer",
+   "location": "Israel, Tel Hai",
+   "url": "https://jobs.nvidia.com/careers/job/893383425563",
+   "posted": "2026-08-09",
+   "id": "nvidia-893383425563"
   },
   {
    "source": "Microsoft",
@@ -11521,96 +11512,6 @@
    "url": "https://apply.careers.microsoft.com/careers/job/1970393556997829",
    "posted": "2026-09-23",
    "id": "microsoft-1970393556997829"
-  },
-  {
-   "source": "Microsoft",
-   "company": "Microsoft",
-   "title": "Full Stack Software Engineer II and Senior Software Engineer- Microsoft Security - Multiple roles",
-   "location": "Israel, Multiple Locations, Multiple Locations",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393556990414",
-   "posted": "2026-11-12",
-   "id": "microsoft-1970393556990414"
-  },
-  {
-   "source": "Microsoft",
-   "company": "Microsoft",
-   "title": "Senior Software Engineer - GSA Windows Client",
-   "location": "Israel, Multiple Locations, Multiple Locations",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557137454",
-   "posted": "2026-12-16",
-   "id": "microsoft-1970393557137454"
-  },
-  {
-   "source": "Microsoft",
-   "company": "Microsoft",
-   "title": "Senior Security Researcher- Red Team",
-   "location": "Israel, Multiple Locations, Multiple Locations",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557048175",
-   "posted": "2026-12-04",
-   "id": "microsoft-1970393557048175"
-  },
-  {
-   "source": "Microsoft",
-   "company": "Microsoft",
-   "title": "Principal Security Researcher - Red Team",
-   "location": "Israel, Multiple Locations, Multiple Locations",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557048177",
-   "posted": "2026-12-04",
-   "id": "microsoft-1970393557048177"
-  },
-  {
-   "source": "Microsoft",
-   "company": "Microsoft",
-   "title": "Principal AI Researcher Red Team",
-   "location": "Israel, Multiple Locations, Multiple Locations",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557048179",
-   "posted": "2026-12-04",
-   "id": "microsoft-1970393557048179"
-  },
-  {
-   "source": "Microsoft",
-   "company": "Microsoft",
-   "title": "Senior Applied Scientist - Microsoft Security",
-   "location": "Israel, Multiple Locations, Multiple Locations",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557073112",
-   "posted": "2026-11-19",
-   "id": "microsoft-1970393557073112"
-  },
-  {
-   "source": "Microsoft",
-   "company": "Microsoft",
-   "title": "Security Researcher II /Senior Security Researcher - Microsoft Defender (Multiple Roles)",
-   "location": "Israel, Multiple Locations, Multiple Locations / Israel, Tel Aviv, Herzliya",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557075894",
-   "posted": "2026-11-22",
-   "id": "microsoft-1970393557075894"
-  },
-  {
-   "source": "Microsoft",
-   "company": "Microsoft",
-   "title": "Principal Technical Product Manager (TPM) - Cryptography & Post-Quantum Security",
-   "location": "Israel, Multiple Locations, Multiple Locations / Israel, Tel Aviv, Herzliya / Israel, Tel Aviv, Tel Aviv",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557054001",
-   "posted": "2026-11-10",
-   "id": "microsoft-1970393557054001"
-  },
-  {
-   "source": "Microsoft",
-   "company": "Microsoft",
-   "title": "Principal Software Engineering Manager - Cryptographic Agility & Quantum-Safe Security",
-   "location": "Israel, Multiple Locations, Multiple Locations",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557055355",
-   "posted": "2026-11-12",
-   "id": "microsoft-1970393557055355"
-  },
-  {
-   "source": "Microsoft",
-   "company": "Microsoft",
-   "title": "Senior Software Engineer- Microsoft Security",
-   "location": "Israel, Multiple Locations, Multiple Locations",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393556983893",
-   "posted": "2026-12-13",
-   "id": "microsoft-1970393556983893"
   },
   {
    "source": "Microsoft",
@@ -11633,6 +11534,42 @@
   {
    "source": "Microsoft",
    "company": "Microsoft",
+   "title": "Principal AI Researcher Red Team",
+   "location": "Israel, Multiple Locations, Multiple Locations",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557048179",
+   "posted": "2026-12-04",
+   "id": "microsoft-1970393557048179"
+  },
+  {
+   "source": "Microsoft",
+   "company": "Microsoft",
+   "title": "Full Stack Software Engineer II and Senior Software Engineer- Microsoft Security - Multiple roles",
+   "location": "Israel, Multiple Locations, Multiple Locations",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393556990414",
+   "posted": "2026-11-12",
+   "id": "microsoft-1970393556990414"
+  },
+  {
+   "source": "Microsoft",
+   "company": "Microsoft",
+   "title": "Senior Security Researcher- Red Team",
+   "location": "Israel, Multiple Locations, Multiple Locations",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557048175",
+   "posted": "2026-12-04",
+   "id": "microsoft-1970393557048175"
+  },
+  {
+   "source": "Microsoft",
+   "company": "Microsoft",
+   "title": "Principal Security Researcher - Red Team",
+   "location": "Israel, Multiple Locations, Multiple Locations",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557048177",
+   "posted": "2026-12-04",
+   "id": "microsoft-1970393557048177"
+  },
+  {
+   "source": "Microsoft",
+   "company": "Microsoft",
    "title": "Senior Logic Design Engineer - Microsoft Azure",
    "location": "Israel, Multiple Locations, Multiple Locations / Israel, Haifa, Haifa",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557024893",
@@ -11647,6 +11584,69 @@
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557038901",
    "posted": "2026-12-08",
    "id": "microsoft-1970393557038901"
+  },
+  {
+   "source": "Microsoft",
+   "company": "Microsoft",
+   "title": "Principal Technical Product Manager (TPM) - Cryptography & Post-Quantum Security",
+   "location": "Israel, Multiple Locations, Multiple Locations / Israel, Tel Aviv, Herzliya / Israel, Tel Aviv, Tel Aviv",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557054001",
+   "posted": "2026-11-10",
+   "id": "microsoft-1970393557054001"
+  },
+  {
+   "source": "Microsoft",
+   "company": "Microsoft",
+   "title": "Principal Software Engineering Manager - Cryptographic Agility & Quantum-Safe Security",
+   "location": "Israel, Multiple Locations, Multiple Locations",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557055355",
+   "posted": "2026-11-12",
+   "id": "microsoft-1970393557055355"
+  },
+  {
+   "source": "Microsoft",
+   "company": "Microsoft",
+   "title": "Senior Applied Scientist - Microsoft Security",
+   "location": "Israel, Multiple Locations, Multiple Locations",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557073112",
+   "posted": "2026-11-19",
+   "id": "microsoft-1970393557073112"
+  },
+  {
+   "source": "Microsoft",
+   "company": "Microsoft",
+   "title": "Security Researcher II /Senior Security Researcher - Microsoft Defender (Multiple Roles)",
+   "location": "Israel, Multiple Locations, Multiple Locations / Israel, Tel Aviv, Herzliya",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557075894",
+   "posted": "2026-11-22",
+   "id": "microsoft-1970393557075894"
+  },
+  {
+   "source": "Microsoft",
+   "company": "Microsoft",
+   "title": "Senior Software Engineer- Microsoft Security",
+   "location": "Israel, Multiple Locations, Multiple Locations",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393556983893",
+   "posted": "2026-12-13",
+   "id": "microsoft-1970393556983893"
+  },
+  {
+   "source": "Microsoft",
+   "company": "Microsoft",
+   "title": "Principal Product Security Architect - Microsoft Security",
+   "location": "Israel, Multiple Locations, Multiple Locations / Israel, Tel Aviv, Herzliya",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557056077",
+   "posted": "2026-11-25",
+   "id": "microsoft-1970393557056077"
+  },
+  {
+   "source": "Microsoft",
+   "company": "Microsoft",
+   "title": "Senior Software Engineer - GSA Windows Client",
+   "location": "Israel, Multiple Locations, Multiple Locations",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557137454",
+   "posted": "2026-12-16",
+   "id": "microsoft-1970393557137454"
   },
   {
    "source": "Microsoft",
@@ -11678,15 +11678,6 @@
   {
    "source": "Microsoft",
    "company": "Microsoft",
-   "title": "Security Research Internship Opportunities",
-   "location": "Israel, Tel Aviv, Herzliya",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557042488",
-   "posted": "2026-12-15",
-   "id": "microsoft-1970393557042488"
-  },
-  {
-   "source": "Microsoft",
-   "company": "Microsoft",
    "title": "Senior Data Scietist",
    "location": "Israel, Tel Aviv, Herzliya",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557041799",
@@ -11703,13 +11694,13 @@
    "id": "microsoft-1970393557043540"
   },
   {
-   "source": "Qualcomm",
-   "company": "Qualcomm",
-   "title": "PHY/Radio Validation Engineer - Kfar-Netter - Israel",
-   "location": "Kfar-Netter, Israel",
-   "url": "https://careers.qualcomm.com/careers/job/446720933472",
-   "posted": "2026-09-02",
-   "id": "qualcomm-446720933472"
+   "source": "Microsoft",
+   "company": "Microsoft",
+   "title": "Security Research Internship Opportunities",
+   "location": "Israel, Tel Aviv, Herzliya",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557042488",
+   "posted": "2026-12-15",
+   "id": "microsoft-1970393557042488"
   },
   {
    "source": "Qualcomm",
@@ -11728,6 +11719,141 @@
    "url": "https://careers.qualcomm.com/careers/job/446720516229",
    "posted": "2026-08-19",
    "id": "qualcomm-446720516229"
+  },
+  {
+   "source": "Qualcomm",
+   "company": "Qualcomm",
+   "title": "PHY/Radio Validation Engineer - Kfar-Netter - Israel",
+   "location": "Kfar-Netter, Israel",
+   "url": "https://careers.qualcomm.com/careers/job/446720933472",
+   "posted": "2026-09-02",
+   "id": "qualcomm-446720933472"
+  },
+  {
+   "source": "Qualcomm",
+   "company": "Qualcomm",
+   "title": "Physical Design Engineer, Senior Staff  - Hod Hasharon",
+   "location": "Hod Hasharon, Haifa District, Israel",
+   "url": "https://careers.qualcomm.com/careers/job/446719451179",
+   "posted": "2026-10-01",
+   "id": "qualcomm-446719451179"
+  },
+  {
+   "source": "Qualcomm",
+   "company": "Qualcomm",
+   "title": "Senior Design Verification Engineer- Haifa, Hod Hasharon, Ramat Gan",
+   "location": "Haifa, Haifa District, Israel / Hod Hasharon, Haifa District, Israel",
+   "url": "https://careers.qualcomm.com/careers/job/446718371395",
+   "posted": "2026-08-04",
+   "id": "qualcomm-446718371395"
+  },
+  {
+   "source": "Qualcomm",
+   "company": "Qualcomm",
+   "title": "RTL Verification Engineer  - Hod HaSharon",
+   "location": "Hod Hasharon, Haifa District, Israel",
+   "url": "https://careers.qualcomm.com/careers/job/446722610336",
+   "posted": "2026-12-10",
+   "id": "qualcomm-446722610336"
+  },
+  {
+   "source": "Qualcomm",
+   "company": "Qualcomm",
+   "title": "System Validation Engineer, Senior",
+   "location": "Hod Hasharon, Haifa District, Israel",
+   "url": "https://careers.qualcomm.com/careers/job/446718592961",
+   "posted": "2026-05-21",
+   "id": "qualcomm-446718592961"
+  },
+  {
+   "source": "Qualcomm",
+   "company": "Qualcomm",
+   "title": "Senior Test Engineer - Hod Hasharon",
+   "location": "Hod Hasharon, Haifa District, Israel",
+   "url": "https://careers.qualcomm.com/careers/job/446720247451",
+   "posted": "2026-12-10",
+   "id": "qualcomm-446720247451"
+  },
+  {
+   "source": "Qualcomm",
+   "company": "Qualcomm",
+   "title": "Architecture Engineer, Senior Staff - Hod HaSharon",
+   "location": "Hod Hasharon, Haifa District, Israel",
+   "url": "https://careers.qualcomm.com/careers/job/446719863448",
+   "posted": "2026-07-20",
+   "id": "qualcomm-446719863448"
+  },
+  {
+   "source": "Qualcomm",
+   "company": "Qualcomm",
+   "title": "RISCV CPU Architect (SW position) – Performance Modeling - Hod Hasharon",
+   "location": "Hod Hasharon, Haifa District, Israel",
+   "url": "https://careers.qualcomm.com/careers/job/446722355698",
+   "posted": "2026-11-26",
+   "id": "qualcomm-446722355698"
+  },
+  {
+   "source": "Qualcomm",
+   "company": "Qualcomm",
+   "title": "Algorithm Engineer - Hod Hasharon",
+   "location": "Hod Hasharon, Haifa District, Israel",
+   "url": "https://careers.qualcomm.com/careers/job/446721222578",
+   "posted": "2026-10-06",
+   "id": "qualcomm-446721222578"
+  },
+  {
+   "source": "Qualcomm",
+   "company": "Qualcomm",
+   "title": "Pre-Silicon Verification Engineer - Hod Hasharon",
+   "location": "Hod Hasharon, Haifa District, Israel",
+   "url": "https://careers.qualcomm.com/careers/job/446720273102",
+   "posted": "2026-08-27",
+   "id": "qualcomm-446720273102"
+  },
+  {
+   "source": "Qualcomm",
+   "company": "Qualcomm",
+   "title": "Algorithm Engineer, Senior  - Hod Hasharon",
+   "location": "Hod Hasharon, Haifa District, Israel",
+   "url": "https://careers.qualcomm.com/careers/job/446721223819",
+   "posted": "2026-10-06",
+   "id": "qualcomm-446721223819"
+  },
+  {
+   "source": "Qualcomm",
+   "company": "Qualcomm",
+   "title": "Design Engineer - Hod Hasharon",
+   "location": "Hod Hasharon, Haifa District, Israel",
+   "url": "https://careers.qualcomm.com/careers/job/446720932891",
+   "posted": "2026-10-07",
+   "id": "qualcomm-446720932891"
+  },
+  {
+   "source": "Qualcomm",
+   "company": "Qualcomm",
+   "title": "Physical Design Engineer, Staff - Hod Hasharon",
+   "location": "Hod Hasharon, Haifa District, Israel",
+   "url": "https://careers.qualcomm.com/careers/job/446720273139",
+   "posted": "2026-10-01",
+   "id": "qualcomm-446720273139"
+  },
+  {
+   "source": "Qualcomm",
+   "company": "Qualcomm",
+   "title": "Staff Hardware Engineer - Hod Hasharon",
+   "location": "Hod Hasharon, Haifa District, Israel",
+   "url": "https://careers.qualcomm.com/careers/job/446722593370",
+   "posted": "2026-12-10",
+   "id": "qualcomm-446722593370"
+  },
+  {
+   "source": "Qualcomm",
+   "company": "Qualcomm",
+   "title": "Hardware Engineer Senior - Hod Hasharon",
+   "location": "Hod Hasharon, Haifa District, Israel",
+   "url": "https://careers.qualcomm.com/careers/job/446722593388",
+   "posted": "2026-12-10",
+   "id": "qualcomm-446722593388"
   },
   {
    "source": "Qualcomm",
@@ -11759,24 +11885,6 @@
   {
    "source": "Qualcomm",
    "company": "Qualcomm",
-   "title": "Physical Design Engineer, Staff - Hod Hasharon",
-   "location": "Hod Hasharon, Haifa District, Israel",
-   "url": "https://careers.qualcomm.com/careers/job/446720273139",
-   "posted": "2026-10-01",
-   "id": "qualcomm-446720273139"
-  },
-  {
-   "source": "Qualcomm",
-   "company": "Qualcomm",
-   "title": "RTL Verification Engineer  - Hod HaSharon",
-   "location": "Hod Hasharon, Haifa District, Israel",
-   "url": "https://careers.qualcomm.com/careers/job/446722610336",
-   "posted": "2026-12-10",
-   "id": "qualcomm-446722610336"
-  },
-  {
-   "source": "Qualcomm",
-   "company": "Qualcomm",
    "title": "Senior Staff RTL Design Engineer - Haifa or Hod HaSharon",
    "location": "Hod Hasharon, Haifa District, Israel / Haifa, Haifa District, Israel",
    "url": "https://careers.qualcomm.com/careers/job/446720699940",
@@ -11786,38 +11894,11 @@
   {
    "source": "Qualcomm",
    "company": "Qualcomm",
-   "title": "Architecture Engineer, Senior Staff - Hod HaSharon",
+   "title": "FY27 Intern - Firmware Engineer Intern | 5G/6G Modem FW/RF - Hod Hasharon",
    "location": "Hod Hasharon, Haifa District, Israel",
-   "url": "https://careers.qualcomm.com/careers/job/446719863448",
-   "posted": "2026-07-20",
-   "id": "qualcomm-446719863448"
-  },
-  {
-   "source": "Qualcomm",
-   "company": "Qualcomm",
-   "title": "Pre-Silicon Verification Engineer - Hod Hasharon",
-   "location": "Hod Hasharon, Haifa District, Israel",
-   "url": "https://careers.qualcomm.com/careers/job/446720273102",
-   "posted": "2026-08-27",
-   "id": "qualcomm-446720273102"
-  },
-  {
-   "source": "Qualcomm",
-   "company": "Qualcomm",
-   "title": "Algorithm Engineer - Hod Hasharon",
-   "location": "Hod Hasharon, Haifa District, Israel",
-   "url": "https://careers.qualcomm.com/careers/job/446721222578",
-   "posted": "2026-10-06",
-   "id": "qualcomm-446721222578"
-  },
-  {
-   "source": "Qualcomm",
-   "company": "Qualcomm",
-   "title": "Algorithm Engineer, Senior  - Hod Hasharon",
-   "location": "Hod Hasharon, Haifa District, Israel",
-   "url": "https://careers.qualcomm.com/careers/job/446721223819",
-   "posted": "2026-10-06",
-   "id": "qualcomm-446721223819"
+   "url": "https://careers.qualcomm.com/careers/job/446722756792",
+   "posted": "2026-12-16",
+   "id": "qualcomm-446722756792"
   },
   {
    "source": "Qualcomm",
@@ -11831,92 +11912,11 @@
   {
    "source": "Qualcomm",
    "company": "Qualcomm",
-   "title": "Staff Hardware Engineer - Hod Hasharon",
-   "location": "Hod Hasharon, Haifa District, Israel",
-   "url": "https://careers.qualcomm.com/careers/job/446722593370",
-   "posted": "2026-12-10",
-   "id": "qualcomm-446722593370"
-  },
-  {
-   "source": "Qualcomm",
-   "company": "Qualcomm",
-   "title": "Hardware Engineer Senior - Hod Hasharon",
-   "location": "Hod Hasharon, Haifa District, Israel",
-   "url": "https://careers.qualcomm.com/careers/job/446722593388",
-   "posted": "2026-12-10",
-   "id": "qualcomm-446722593388"
-  },
-  {
-   "source": "Qualcomm",
-   "company": "Qualcomm",
-   "title": "Design Engineer - Hod Hasharon",
-   "location": "Hod Hasharon, Haifa District, Israel",
-   "url": "https://careers.qualcomm.com/careers/job/446720932891",
-   "posted": "2026-10-07",
-   "id": "qualcomm-446720932891"
-  },
-  {
-   "source": "Qualcomm",
-   "company": "Qualcomm",
-   "title": "RISCV CPU Architect (SW position) – Performance Modeling - Hod Hasharon",
-   "location": "Hod Hasharon, Haifa District, Israel",
-   "url": "https://careers.qualcomm.com/careers/job/446722355698",
-   "posted": "2026-11-26",
-   "id": "qualcomm-446722355698"
-  },
-  {
-   "source": "Qualcomm",
-   "company": "Qualcomm",
-   "title": "Senior Test Engineer - Hod Hasharon",
-   "location": "Hod Hasharon, Haifa District, Israel",
-   "url": "https://careers.qualcomm.com/careers/job/446720247451",
-   "posted": "2026-12-10",
-   "id": "qualcomm-446720247451"
-  },
-  {
-   "source": "Qualcomm",
-   "company": "Qualcomm",
-   "title": "Senior Design Verification Engineer- Haifa, Hod Hasharon, Ramat Gan",
-   "location": "Haifa, Haifa District, Israel / Hod Hasharon, Haifa District, Israel",
-   "url": "https://careers.qualcomm.com/careers/job/446718371395",
-   "posted": "2026-08-04",
-   "id": "qualcomm-446718371395"
-  },
-  {
-   "source": "Qualcomm",
-   "company": "Qualcomm",
-   "title": "System Validation Engineer, Senior",
-   "location": "Hod Hasharon, Haifa District, Israel",
-   "url": "https://careers.qualcomm.com/careers/job/446718592961",
-   "posted": "2026-05-21",
-   "id": "qualcomm-446718592961"
-  },
-  {
-   "source": "Qualcomm",
-   "company": "Qualcomm",
-   "title": "Physical Design Engineer, Senior Staff  - Hod Hasharon",
-   "location": "Hod Hasharon, Haifa District, Israel",
-   "url": "https://careers.qualcomm.com/careers/job/446719451179",
-   "posted": "2026-10-01",
-   "id": "qualcomm-446719451179"
-  },
-  {
-   "source": "Qualcomm",
-   "company": "Qualcomm",
    "title": "Senior Software Engineer, Core AI Software - Haifa",
    "location": "Haifa, Haifa District, Israel",
    "url": "https://careers.qualcomm.com/careers/job/446718149954",
    "posted": "2026-10-22",
    "id": "qualcomm-446718149954"
-  },
-  {
-   "source": "Qualcomm",
-   "company": "Qualcomm",
-   "title": "Design Verification Engineer  - Haifa",
-   "location": "Haifa, Haifa District, Israel",
-   "url": "https://careers.qualcomm.com/careers/job/446721455859",
-   "posted": "2026-12-02",
-   "id": "qualcomm-446721455859"
   },
   {
    "source": "Qualcomm",
@@ -11930,11 +11930,11 @@
   {
    "source": "Qualcomm",
    "company": "Qualcomm",
-   "title": "Camera Modeling Engineer - Haifa",
+   "title": "Senior Engineer, Camera - Qualcomm, Haifa, Israel",
    "location": "Haifa, Haifa District, Israel",
-   "url": "https://careers.qualcomm.com/careers/job/446722329162",
-   "posted": "2026-11-24",
-   "id": "qualcomm-446722329162"
+   "url": "https://careers.qualcomm.com/careers/job/446722241561",
+   "posted": "2026-11-20",
+   "id": "qualcomm-446722241561"
   },
   {
    "source": "Qualcomm",
@@ -11957,11 +11957,20 @@
   {
    "source": "Qualcomm",
    "company": "Qualcomm",
-   "title": "Senior Engineer, Camera - Qualcomm, Haifa, Israel",
+   "title": "Camera Modeling Engineer - Haifa",
    "location": "Haifa, Haifa District, Israel",
-   "url": "https://careers.qualcomm.com/careers/job/446722241561",
-   "posted": "2026-11-20",
-   "id": "qualcomm-446722241561"
+   "url": "https://careers.qualcomm.com/careers/job/446722329162",
+   "posted": "2026-11-24",
+   "id": "qualcomm-446722329162"
+  },
+  {
+   "source": "Qualcomm",
+   "company": "Qualcomm",
+   "title": "Design Verification Engineer  - Haifa",
+   "location": "Haifa, Haifa District, Israel",
+   "url": "https://careers.qualcomm.com/careers/job/446721455859",
+   "posted": "2026-12-02",
+   "id": "qualcomm-446721455859"
   },
   {
    "source": "PayPal",
@@ -11984,15 +11993,6 @@
   {
    "source": "Millennium",
    "company": "Millennium",
-   "title": "Quantitative Developer - Java",
-   "location": "Tel Aviv, Israel",
-   "url": "https://mlp.eightfold.ai/careers/job/755959686241",
-   "posted": "2026-11-09",
-   "id": "mlp-755959686241"
-  },
-  {
-   "source": "Millennium",
-   "company": "Millennium",
    "title": "Cloud Engineer",
    "location": "Tel Aviv, Israel",
    "url": "https://mlp.eightfold.ai/careers/job/755959348515",
@@ -12007,6 +12007,15 @@
    "url": "https://mlp.eightfold.ai/careers/job/755956179163",
    "posted": "2026-05-14",
    "id": "mlp-755956179163"
+  },
+  {
+   "source": "Millennium",
+   "company": "Millennium",
+   "title": "Quantitative Developer - Java",
+   "location": "Tel Aviv, Israel",
+   "url": "https://mlp.eightfold.ai/careers/job/755959686241",
+   "posted": "2026-11-09",
+   "id": "mlp-755959686241"
   },
   {
    "source": "Amazon",
@@ -13294,6 +13303,15 @@
    "url": "https://www.amazon.jobs/en/jobs/3038930/embedded-software-engineer-aws-annapurna-labs",
    "posted": "2025-07-21",
    "id": "amazon-3038930"
+  },
+  {
+   "source": "Elbit",
+   "company": "Elbit Systems",
+   "title": "Flight Test Engineer",
+   "location": "Jerusalem Area Israel",
+   "url": "https://elbitsystemscareer.com/job/?jid=20453",
+   "posted": "2026-05-04",
+   "id": "el-20453"
   },
   {
    "source": "Elbit",
@@ -17308,15 +17326,6 @@
    "url": "https://elbitsystemscareer.com/job/?jid=20291",
    "posted": "2026-03-30",
    "id": "el-20291"
-  },
-  {
-   "source": "Elbit",
-   "company": "Elbit Systems",
-   "title": "Flight Test Engineer",
-   "location": "Jerusalem Area Israel",
-   "url": "https://elbitsystemscareer.com/job/?jid=20453",
-   "posted": "2026-05-04",
-   "id": "el-20453"
   },
   {
    "source": "Elbit",
