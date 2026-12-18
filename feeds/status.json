@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T09:54:35.857607+00:00",
+ "generated": "2026-12-18T00:44:30.938395+00:00",
  "sources": {
   "goozali": {
    "count": null,
@@ -22,7 +22,7 @@
    "error": null
   },
   "greenhouse:appsflyer": {
-   "count": 22,
+   "count": 21,
    "error": null
   },
   "greenhouse:riskified": {
@@ -38,7 +38,7 @@
    "error": null
   },
   "greenhouse:catonetworks": {
-   "count": 47,
+   "count": 46,
    "error": null
   },
   "greenhouse:forter": {
@@ -46,7 +46,7 @@
    "error": null
   },
   "greenhouse:payoneer": {
-   "count": 18,
+   "count": 20,
    "error": null
   },
   "greenhouse:yotpo": {
@@ -82,7 +82,7 @@
    "error": null
   },
   "greenhouse:augury": {
-   "count": 2,
+   "count": 1,
    "error": null
   },
   "greenhouse:duda": {
@@ -98,11 +98,11 @@
    "error": null
   },
   "greenhouse:elastic": {
-   "count": 4,
+   "count": 5,
    "error": null
   },
   "greenhouse:gitlab": {
-   "count": 5,
+   "count": 4,
    "error": null
   },
   "greenhouse:okta": {
@@ -122,7 +122,7 @@
    "error": null
   },
   "greenhouse:tripactions": {
-   "count": 9,
+   "count": 10,
    "error": null
   },
   "greenhouse:eonio": {
@@ -150,11 +150,11 @@
    "error": "404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/monticelloam/jobs"
   },
   "greenhouse:beyondtrust": {
-   "count": 1,
+   "count": 0,
    "error": null
   },
   "greenhouse:via": {
-   "count": 23,
+   "count": 24,
    "error": null
   },
   "greenhouse:phasev": {
@@ -174,7 +174,7 @@
    "error": null
   },
   "greenhouse:nice": {
-   "count": 15,
+   "count": 18,
    "error": null
   },
   "greenhouse:rubrik": {
@@ -206,15 +206,15 @@
    "error": null
   },
   "lever:mobileye": {
-   "count": 142,
+   "count": 139,
    "error": null
   },
   "ashby:lemonade": {
-   "count": 20,
+   "count": 22,
    "error": null
   },
   "ashby:honeybook": {
-   "count": 7,
+   "count": 8,
    "error": null
   },
   "ashby:finout": {
@@ -250,7 +250,7 @@
    "error": null
   },
   "smartrecruiters:CheckPointSoftwareTechnologies2": {
-   "count": 35,
+   "count": 36,
    "error": null
   },
   "smartrecruiters:kalturainc": {
@@ -274,7 +274,7 @@
    "error": null
   },
   "comeet:SolarEdge": {
-   "count": 29,
+   "count": 31,
    "error": null
   },
   "comeet:Cyera": {
@@ -282,7 +282,7 @@
    "error": null
   },
   "comeet:DriveNets": {
-   "count": 49,
+   "count": 50,
    "error": null
   },
   "comeet:Samsung": {
@@ -310,19 +310,19 @@
    "error": null
   },
   "workday:Motorola Solutions": {
-   "count": 12,
-   "error": null
+   "count": null,
+   "error": "429 Client Error: Too Many Requests for url: https://motorolasolutions.wd5.myworkdayjobs.com/wday/cxs/motorolasolutions/"
   },
   "workday:Intel": {
    "count": null,
    "error": "429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
   },
   "pcsx:NVIDIA": {
-   "count": 344,
+   "count": 346,
    "error": null
   },
   "pcsx:Microsoft": {
-   "count": 22,
+   "count": 23,
    "error": null
   },
   "pcsx:Qualcomm": {
@@ -338,11 +338,11 @@
    "error": null
   },
   "amazon": {
-   "count": 143,
+   "count": 142,
    "error": null
   },
   "elbit": {
-   "count": 561,
+   "count": 557,
    "error": null
   }
  }
