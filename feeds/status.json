@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T00:44:30.938395+00:00",
+ "generated": "2026-12-18T09:39:37.429054+00:00",
  "sources": {
   "goozali": {
    "count": null,
@@ -298,8 +298,8 @@
    "error": null
   },
   "workday:Palo Alto Networks": {
-   "count": null,
-   "error": "429 Client Error: Too Many Requests for url: https://paloaltonetworks.wd5.myworkdayjobs.com/wday/cxs/paloaltonetworks/pa"
+   "count": 112,
+   "error": null
   },
   "workday:Cisco": {
    "count": null,
@@ -318,7 +318,7 @@
    "error": "429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
   },
   "pcsx:NVIDIA": {
-   "count": 346,
+   "count": 344,
    "error": null
   },
   "pcsx:Microsoft": {
