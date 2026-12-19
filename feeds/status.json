@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T09:39:37.429054+00:00",
+ "generated": "2026-12-19T00:38:48.493309+00:00",
  "sources": {
   "goozali": {
    "count": null,
@@ -166,7 +166,7 @@
    "error": null
   },
   "greenhouse:tipaltisolutions": {
-   "count": 5,
+   "count": 6,
    "error": null
   },
   "greenhouse:torq": {
@@ -178,7 +178,7 @@
    "error": null
   },
   "greenhouse:rubrik": {
-   "count": 4,
+   "count": 5,
    "error": null
   },
   "greenhouse:databricks": {
@@ -186,7 +186,7 @@
    "error": null
   },
   "greenhouse:stripe": {
-   "count": 19,
+   "count": 20,
    "error": null
   },
   "greenhouse:samsara": {
@@ -242,7 +242,7 @@
    "error": null
   },
   "ashby:snowflake": {
-   "count": 16,
+   "count": 17,
    "error": null
   },
   "smartrecruiters:Wix2": {
@@ -250,7 +250,7 @@
    "error": null
   },
   "smartrecruiters:CheckPointSoftwareTechnologies2": {
-   "count": 36,
+   "count": 37,
    "error": null
   },
   "smartrecruiters:kalturainc": {
@@ -310,19 +310,19 @@
    "error": null
   },
   "workday:Motorola Solutions": {
-   "count": null,
-   "error": "429 Client Error: Too Many Requests for url: https://motorolasolutions.wd5.myworkdayjobs.com/wday/cxs/motorolasolutions/"
+   "count": 13,
+   "error": null
   },
   "workday:Intel": {
    "count": null,
    "error": "429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
   },
   "pcsx:NVIDIA": {
-   "count": 344,
+   "count": 343,
    "error": null
   },
   "pcsx:Microsoft": {
-   "count": 23,
+   "count": 20,
    "error": null
   },
   "pcsx:Qualcomm": {
