@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T00:38:48.493309+00:00",
+ "generated": "2026-12-19T09:16:00.875422+00:00",
  "sources": {
   "goozali": {
    "count": null,
@@ -102,7 +102,7 @@
    "error": null
   },
   "greenhouse:gitlab": {
-   "count": 4,
+   "count": 5,
    "error": null
   },
   "greenhouse:okta": {
@@ -298,8 +298,8 @@
    "error": null
   },
   "workday:Palo Alto Networks": {
-   "count": 112,
-   "error": null
+   "count": null,
+   "error": "429 Client Error: Too Many Requests for url: https://paloaltonetworks.wd5.myworkdayjobs.com/wday/cxs/paloaltonetworks/pa"
   },
   "workday:Cisco": {
    "count": null,
@@ -310,15 +310,15 @@
    "error": null
   },
   "workday:Motorola Solutions": {
-   "count": 13,
-   "error": null
+   "count": null,
+   "error": "429 Client Error: Too Many Requests for url: https://motorolasolutions.wd5.myworkdayjobs.com/wday/cxs/motorolasolutions/"
   },
   "workday:Intel": {
    "count": null,
    "error": "429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
   },
   "pcsx:NVIDIA": {
-   "count": 343,
+   "count": 342,
    "error": null
   },
   "pcsx:Microsoft": {
