@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T09:16:00.875422+00:00",
+ "generated": "2026-12-19T23:55:22.248712+00:00",
  "sources": {
   "goozali": {
    "count": null,
@@ -134,7 +134,7 @@
    "error": null
   },
   "greenhouse:scaleops": {
-   "count": 36,
+   "count": 37,
    "error": null
   },
   "greenhouse:nift": {
@@ -310,15 +310,15 @@
    "error": null
   },
   "workday:Motorola Solutions": {
-   "count": null,
-   "error": "429 Client Error: Too Many Requests for url: https://motorolasolutions.wd5.myworkdayjobs.com/wday/cxs/motorolasolutions/"
+   "count": 13,
+   "error": null
   },
   "workday:Intel": {
    "count": null,
    "error": "429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
   },
   "pcsx:NVIDIA": {
-   "count": 342,
+   "count": 341,
    "error": null
   },
   "pcsx:Microsoft": {
