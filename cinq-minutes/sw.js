@@ -1,6 +1,35 @@
 // Service worker : réseau d'abord (toujours la dernière version en ligne), cache en secours (hors ligne).
-const VERSION = 'cinq-dev';
-const PRECACHE = [];
+const VERSION = 'cinq-15d17567c1';
+const PRECACHE = [
+  "./",
+  "./css/admin.css",
+  "./css/app.css",
+  "./data/packs/index.json",
+  "./data/packs/torah-30/meta.json",
+  "./data/packs/torah-30/pack.json",
+  "./icons/icon-180.png",
+  "./icons/icon-192.png",
+  "./icons/icon-512.png",
+  "./icons/icon-maskable-512.png",
+  "./icons/icon.svg",
+  "./index.html",
+  "./js/app.js",
+  "./js/core/challenge.js",
+  "./js/core/dates.js",
+  "./js/core/ics.js",
+  "./js/core/jewish.js",
+  "./js/core/packs.js",
+  "./js/core/prompt.js",
+  "./js/core/store.js",
+  "./js/ui/admin.js",
+  "./js/ui/calendar.js",
+  "./js/ui/dom.js",
+  "./js/ui/profile.js",
+  "./js/ui/stats.js",
+  "./js/ui/today.js",
+  "./js/ui/welcome.js",
+  "./manifest.webmanifest"
+];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(VERSION).then((c) => c.addAll(PRECACHE)).then(() => self.skipWaiting()));
 });
