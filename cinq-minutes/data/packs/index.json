@@ -1,0 +1,5 @@
+{
+  "packs": [
+    { "id": "torah-30", "file": "torah-30/pack.json" }
+  ]
+}

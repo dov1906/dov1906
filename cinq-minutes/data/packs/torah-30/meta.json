@@ -1,0 +1,12 @@
+{
+  "name": "Torah · 30 jours",
+  "description": "Cinq minutes de Torah par jour : bitahon, moussar, psychologie de la paracha, Pirkei Avot, et une petite halakha pratique chaque jour.",
+  "duration_days": 30,
+  "language": "fr",
+  "takeaway_label": "Halakha pratique",
+  "question_label": "Question de réflexion",
+  "action_label": "Action du jour",
+  "observes_shabbat": true,
+  "accent": "indigo",
+  "reminder_messages": null
+}
