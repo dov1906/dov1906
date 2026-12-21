@@ -320,3 +320,10 @@ dialog.modal h2 { font-size: 1.3rem; margin-bottom: 8px; }
 @media (max-width: 380px) { .cell .dt { display: none; } .cal-grid, .cal-head { gap: 4px; } }
 .row > svg { width: 22px; height: 22px; flex: none; color: var(--ink-2); }
 a.card.row:hover { border-color: var(--brand); }
+
+/* Sélecteur de langue discret (accueil, choix du profil) */
+.lang-toggle { display: flex; justify-content: flex-end; align-items: center; gap: 2px; font-size: .8rem; color: var(--ink-2); }
+.lang-toggle button { border: 0; background: transparent; color: var(--ink-2); font: inherit; font-weight: 600; letter-spacing: .04em; padding: 6px 8px; border-radius: 8px; cursor: pointer; opacity: .7; }
+.lang-toggle button[aria-pressed="true"] { color: var(--ink); opacity: 1; background: var(--surface-2); }
+.lang-toggle button:hover { opacity: 1; }
+.lang-toggle span { opacity: .4; }

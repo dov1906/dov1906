@@ -10,6 +10,7 @@ import * as Calendar from './ui/calendar.js';
 import * as Stats from './ui/stats.js';
 import * as Profile from './ui/profile.js';
 import * as Welcome from './ui/welcome.js';
+import { L, setLang, detectLang, getLang } from './i18n.js';
 
 const store = createStore();
 let builtin = [];
@@ -91,17 +92,30 @@ export function navigate(path, { replace = false } = {}) {
 function currentPath() { return (location.hash.replace(/^#/, '') || '/').split('?')[0]; }
 
 
-const TABS = [
-  { id: 'today', href: '#/', label: 'Aujourd’hui', icon: 'today' },
-  { id: 'calendar', href: '#/calendrier', label: 'Calendrier', icon: 'calendar' },
+const TABS = () => [
+  { id: 'today', href: '#/', label: L('Aujourd’hui', 'Today'), icon: 'today' },
+  { id: 'calendar', href: '#/calendrier', label: L('Calendrier', 'Calendar'), icon: 'calendar' },
   { id: 'stats', href: '#/stats', label: 'Stats', icon: 'chart' },
-  { id: 'profile', href: '#/profil', label: 'Profil', icon: 'user' },
+  { id: 'profile', href: '#/profil', label: L('Profil', 'Profile'), icon: 'user' },
 ];
+
+/** Titre, langue du document et textes d'installation suivent la langue choisie. */
+function applyLang() {
+  const lang = setLang(store.get().settings.lang || getLang());
+  const name = L('Cinq Minutes', 'Five Minutes');
+  if (document.title !== name) document.title = name;
+  document.querySelector('meta[name="apple-mobile-web-app-title"]')?.setAttribute('content', name);
+  document.querySelector('meta[name="description"]')?.setAttribute('content', L(
+    'Cinq minutes d’étude par jour, pendant trente jours. Un contenu chaque matin à 8 h, Chabbat et fêtes respectés.',
+    'Five minutes of study a day, for thirty days. A new lesson every morning at 8, Shabbat and holidays respected.'));
+  return lang;
+}
 
 let renderSeq = 0;
 export async function render() {
   const seq = ++renderSeq;
   applyTheme();
+  applyLang();
   const path = currentPath();
   const route = ROUTES.find((r) => r.re.test(path)) || ROUTES[0];
   const state = store.get();
@@ -117,12 +131,12 @@ export async function render() {
   if (seq !== renderSeq || out == null) return;
   const root = $('#app');
   const nav = route.bare ? '' : html`
-    <nav class="tabbar" aria-label="Navigation">${TABS.map((t) => html`<a href="${t.href}" ${t.id === route.tab ? raw('aria-current="page"') : ''}>${icon(t.icon)}<span>${t.label}</span></a>`)}</nav>`;
+    <nav class="tabbar" aria-label="Navigation">${TABS().map((t) => html`<a href="${t.href}" ${t.id === route.tab ? raw('aria-current="page"') : ''}>${icon(t.icon)}<span>${t.label}</span></a>`)}</nav>`;
   const top = route.bare ? '' : html`
     <header class="topbar">
-      <a class="brand" href="#/">${logo()}<span>Cinq Minutes</span></a>
+      <a class="brand" href="#/">${logo()}<span>${L('Cinq Minutes', 'Five Minutes')}</span></a>
       <span class="spacer"></span>
-      <nav class="topnav" aria-label="Navigation">${TABS.map((t) => html`<a href="${t.href}" ${t.id === route.tab ? raw('aria-current="page"') : ''}>${t.label}</a>`)}</nav>
+      <nav class="topnav" aria-label="Navigation">${TABS().map((t) => html`<a href="${t.href}" ${t.id === route.tab ? raw('aria-current="page"') : ''}>${t.label}</a>`)}</nav>
     </header>`;
   root.innerHTML = String(html`<div class="app">${top}<main id="main">${out.html ?? out}</main>${nav}</div>`);
   out.mount?.(root.querySelector('main'), ctx);
@@ -131,9 +145,14 @@ export async function render() {
 
 // ---------- Démarrage ----------
 async function boot() {
+  // Langue : ?lang=en dans l'adresse (lien à partager) est retenu, puis retiré de l'adresse.
+  const lang = detectLang(store.get().settings.lang);
+  if (store.get().settings.lang !== lang) store.update((d) => { d.settings.lang = lang; });
+  if (new URLSearchParams(location.search).has('lang')) history.replaceState(null, '', location.pathname + location.hash);
+  applyLang();
   applyTheme();
   try { builtin = await loadBuiltinPacks(); }
-  catch { toast('Impossible de charger les contenus. Vérifie la connexion.'); }
+  catch { toast(L('Impossible de charger les contenus. Vérifie la connexion.', 'Could not load the lessons. Check your connection.')); }
   window.addEventListener('hashchange', render);
   window.addEventListener('storage', (e) => { if (e.key === STORAGE_KEY) location.reload(); });
   // À 8 h pile (ou au retour sur l'onglet), le contenu du jour change : on redessine.

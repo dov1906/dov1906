@@ -9,6 +9,7 @@
 
 import { addDays, diffDays } from './dates.js';
 import { restInfo } from './jewish.js';
+import { L } from '../i18n.js';
 
 export const STATUS = {
   COMPLETED: 'completed', MISSED: 'missed', TODAY: 'today', LOCKED: 'locked', REST: 'rest',
@@ -75,7 +76,7 @@ export function stats(entries, pack, today) {
   const avg = (xs) => (xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : null);
   const byCat = new Map();
   for (const e of rated) {
-    const cat = pack?.days?.find((x) => x.day_number === e.day)?.category || 'Sans catégorie';
+    const cat = pack?.days?.find((x) => x.day_number === e.day)?.category || L('Sans catégorie', 'Uncategorized');
     if (!byCat.has(cat)) byCat.set(cat, []);
     byCat.get(cat).push(e.progress.rating);
   }
@@ -106,21 +107,25 @@ export function stats(entries, pack, today) {
 export function insight(s) {
   if (s.ratedCount < 3) {
     const left = 3 - s.ratedCount;
-    return `Encore ${left} note${left > 1 ? 's' : ''} et une première tendance apparaîtra.`;
+    return L(`Encore ${left} note${left > 1 ? 's' : ''} et une première tendance apparaîtra.`,
+      `${left} more rating${left === 1 ? '' : 's'} and a first trend will appear.`);
   }
   const top = s.categories[0];
   const low = s.categories.length > 1 ? s.categories[s.categories.length - 1] : null;
-  let txt = `Ce qui te parle le plus pour l'instant : « ${top.category} » (${top.average.toFixed(1)}/5).`;
-  if (low && low.average < top.average - 0.4) txt += ` Moins : « ${low.category} » (${low.average.toFixed(1)}/5).`;
+  let txt = L(`Ce qui te parle le plus pour l'instant : « ${top.category} » (${top.average.toFixed(1)}/5).`,
+    `What speaks to you most so far: “${top.category}” (${top.average.toFixed(1)}/5).`);
+  if (low && low.average < top.average - 0.4) {
+    txt += L(` Moins : « ${low.category} » (${low.average.toFixed(1)}/5).`, ` Less so: “${low.category}” (${low.average.toFixed(1)}/5).`);
+  }
   return txt;
 }
 
-/** Les jalons de régularité, sobres. */
-export const MILESTONES = [
-  { days: 3, label: 'Trois jours d’affilée', text: 'Le rituel commence à prendre.' },
-  { days: 7, label: 'Une semaine', text: 'Sept jours de suite. La régularité s’installe.' },
-  { days: 14, label: 'Deux semaines', text: 'Quatorze jours. Ce n’est plus un effort, c’est une habitude.' },
-  { days: 21, label: 'Trois semaines', text: 'Vingt et un jours de suite.' },
-  { days: 30, label: 'Trente jours', text: 'Le défi entier, sans interruption.' },
+/** Les jalons de régularité, sobres (fonction : les textes suivent la langue courante). */
+export const milestones = () => [
+  { days: 3, label: L('Trois jours d’affilée', 'Three days in a row'), text: L('Le rituel commence à prendre.', 'The ritual is starting to take hold.') },
+  { days: 7, label: L('Une semaine', 'One week'), text: L('Sept jours de suite. La régularité s’installe.', 'Seven days in a row. Consistency is settling in.') },
+  { days: 14, label: L('Deux semaines', 'Two weeks'), text: L('Quatorze jours. Ce n’est plus un effort, c’est une habitude.', 'Fourteen days. It is no longer an effort, it is a habit.') },
+  { days: 21, label: L('Trois semaines', 'Three weeks'), text: L('Vingt et un jours de suite.', 'Twenty-one days in a row.') },
+  { days: 30, label: L('Trente jours', 'Thirty days'), text: L('Le défi entier, sans interruption.', 'The whole challenge, without a break.') },
 ];
-export function milestoneReached(streak) { return MILESTONES.filter((m) => m.days === streak)[0] || null; }
+export function milestoneReached(streak) { return milestones().find((m) => m.days === streak) || null; }

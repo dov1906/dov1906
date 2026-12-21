@@ -39,3 +39,38 @@ test('calendrier embarqué : chaque ville, Roch Hachana 5788 à Paris', async ()
   assert.ok(tl.find((e) => e.date === '2027-10-02').rest);
   assert.ok(tl.find((e) => e.date === '2027-10-03').rest);
 });
+
+const CATS_EN = ['Bitachon & Letting Go', 'Mussar & Character', 'Parasha & Psychology', 'Pirkei Avot', 'Halacha in Daily Life',
+  'Chesed & Tzedakah', 'Speech & Self-Control', 'Ambition & Humility', 'Family & Gratitude', 'Discipline & Truth'];
+
+test('pack Torah anglais : 30 jours, mêmes sources que le français, longueurs', async () => {
+  const pack = await read('../data/packs/torah-30-en/pack.json');
+  const fr = await read('../data/packs/torah-30/pack.json');
+  const { days, errors } = parsePackJson(pack);
+  assert.deepEqual(errors, []);
+  assert.equal(pack.language, 'en');
+  assert.deepEqual(days.map((d) => d.day_number), Array.from({ length: 30 }, (_, i) => i + 1));
+  days.forEach((d, i) => {
+    assert.equal(CATS_EN.indexOf(d.category), CATS.indexOf(fr.days[i].category), `day ${d.day_number}: category ${d.category}`);
+    for (const f of ['title', 'source_inspiration', 'reflection_question', 'mini_action', 'practical_takeaway']) assert.ok(d[f], `day ${d.day_number}: ${f}`);
+    const w = wordCount(d.main_text);
+    assert.ok(w >= 420 && w <= 680, `day ${d.day_number}: ${w} words`);
+    assert.doesNotMatch(d.main_text, /\b(le|la|les|une|est|dans)\b/, `day ${d.day_number}: French left in main text`);
+  });
+});
+
+test('i18n : dates, fêtes et villes en anglais', async () => {
+  const { setLang } = await import('../js/i18n.js');
+  const { frDate, frMonth, daysShort } = await import('../js/core/dates.js');
+  const { restInfo, cityName, CITIES } = await import('../js/core/jewish.js');
+  setLang('en');
+  try {
+    assert.equal(frDate('2026-12-21'), 'Monday, 21 December');
+    assert.equal(frMonth('2027-01-04'), 'January 2027');
+    assert.equal(daysShort()[1], 'M');
+    assert.deepEqual(restInfo('2026-12-26', {}), { kind: 'shabbat', label: 'Shabbat' });
+    assert.equal(restInfo('2026-09-21', { yomtov: { '2026-09-21': 'Yom Kippour' } }).label, 'Yom Kippur');
+    assert.equal(cityName(CITIES.find((c) => c.id === 2643743)), 'London');
+  } finally { setLang('fr'); }
+  assert.equal(frDate('2026-12-01'), 'mardi 1er décembre');
+});
