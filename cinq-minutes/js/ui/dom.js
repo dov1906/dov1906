@@ -1,4 +1,5 @@
 // Petits outils d'interface : gabarits HTML échappés, icônes, dialogues, toasts.
+import { L } from '../i18n.js';
 
 const ESC = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
 export const esc = (v) => String(v ?? '').replace(/[&<>"']/g, (c) => ESC[c]);
@@ -86,7 +87,7 @@ export function toast(msg, ms = 2600) {
 }
 
 /** Dialogue modal. Renvoie une promesse résolue avec la valeur du bouton cliqué (ou null). */
-export function dialog({ title, body = '', actions = [{ label: 'OK', value: true, cls: 'primary' }], wide = false, onOpen }) {
+export function dialog({ title, body = '', actions = [{ label: L('OK', 'OK'), value: true, cls: 'primary' }], wide = false, onOpen }) {
   return new Promise((resolve) => {
     const d = document.createElement('dialog');
     d.className = `modal${wide ? ' wide' : ''}`;
@@ -104,7 +105,7 @@ export function dialog({ title, body = '', actions = [{ label: 'OK', value: true
   });
 }
 
-export function confirmDialog(title, text, { ok = 'Confirmer', danger = false, cancel = 'Annuler' } = {}) {
+export function confirmDialog(title, text, { ok = L('Confirmer', 'Confirm'), danger = false, cancel = L('Annuler', 'Cancel') } = {}) {
   return dialog({ title, body: html`<p class="muted">${text}</p>`, actions: [
     { label: cancel, value: false, cls: 'ghost' },
     { label: ok, value: true, cls: danger ? 'danger' : 'primary' },

@@ -1,12 +1,15 @@
 // Service worker : réseau d'abord (toujours la dernière version en ligne), cache en secours (hors ligne).
-const VERSION = 'cinq-15d17567c1';
+const VERSION = 'cinq-62f27a2a5c';
 const PRECACHE = [
   "./",
   "./css/admin.css",
   "./css/app.css",
   "./data/packs/index.json",
+  "./data/packs/torah-30-en/meta.json",
+  "./data/packs/torah-30-en/pack.json",
   "./data/packs/torah-30/meta.json",
   "./data/packs/torah-30/pack.json",
+  "./en/index.html",
   "./icons/icon-180.png",
   "./icons/icon-192.png",
   "./icons/icon-512.png",
@@ -21,6 +24,7 @@ const PRECACHE = [
   "./js/core/packs.js",
   "./js/core/prompt.js",
   "./js/core/store.js",
+  "./js/i18n.js",
   "./js/ui/admin.js",
   "./js/ui/calendar.js",
   "./js/ui/dom.js",

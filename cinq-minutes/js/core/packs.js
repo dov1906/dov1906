@@ -2,6 +2,7 @@
 // Un pack = des réglages (libellés, durée, Chabbat…) + une liste de jours.
 
 import { uid } from './store.js';
+import { L, getLang } from '../i18n.js';
 
 export const PACK_DEFAULTS = {
   name: 'Nouveau pack', description: '', duration_days: 30, language: 'fr',
@@ -20,8 +21,19 @@ export const DEFAULT_REMINDERS = {
   '19:00': 'Rappel du soir : le contenu du jour t’attend.',
   '20:00': 'Dernier rappel de la journée : cinq minutes suffisent. Fais-le simplement, sans pression.',
 };
+export const DEFAULT_REMINDERS_EN = {
+  '08:00': 'Today’s lesson is ready. Five minutes is enough.',
+  '09:00': 'Today’s lesson is ready. Five minutes is enough to stay connected.',
+  '11:00': 'A quiet reminder: take five minutes today.',
+  '13:00': 'It can be simple: five minutes, one idea, one action.',
+  '16:00': 'There is still time today for your five minutes.',
+  '19:00': 'Evening reminder: today’s lesson is waiting for you.',
+  '20:00': 'Last reminder of the day: five minutes is enough. Keep it simple, no pressure.',
+};
+export function defaultReminders() { return getLang() === 'en' ? DEFAULT_REMINDERS_EN : DEFAULT_REMINDERS; }
 export function reminderText(pack, slot) {
-  return (pack?.reminder_messages && String(pack.reminder_messages[slot] || '').trim()) || DEFAULT_REMINDERS[slot] || DEFAULT_REMINDERS['09:00'];
+  const def = defaultReminders();
+  return (pack?.reminder_messages && String(pack.reminder_messages[slot] || '').trim()) || def[slot] || def['09:00'];
 }
 
 const FIELDS = ['title', 'category', 'source_inspiration', 'main_text', 'reflection_question', 'mini_action', 'practical_takeaway', 'image_url'];
@@ -45,21 +57,21 @@ export function parsePackJson(text) {
   const errors = []; const warnings = [];
   let data;
   try { data = typeof text === 'string' ? JSON.parse(stripFences(text)) : text; }
-  catch (e) { return { days: [], meta: {}, errors: [`Le texte n’est pas un JSON valide (${e.message}).`], warnings }; }
+  catch (e) { return { days: [], meta: {}, errors: [L(`Le texte n’est pas un JSON valide (${e.message}).`, `This text is not valid JSON (${e.message}).`)], warnings }; }
   const list = Array.isArray(data) ? data : Array.isArray(data?.days) ? data.days : null;
-  if (!list) return { days: [], meta: {}, errors: ['Le JSON doit être une liste de jours, ou un objet avec une clé « days ».'], warnings };
+  if (!list) return { days: [], meta: {}, errors: [L('Le JSON doit être une liste de jours, ou un objet avec une clé « days ».', 'The JSON must be a list of days, or an object with a "days" key.')], warnings };
   const meta = Array.isArray(data) ? {} : pickMeta(data);
   const days = list.map((x, i) => normalizeDay(x, i + 1));
   const seen = new Set();
   days.forEach((d, i) => {
-    const where = `Jour ${Number.isFinite(d.day_number) ? d.day_number : `n° ${i + 1}`}`;
-    if (!Number.isInteger(d.day_number) || d.day_number < 1) errors.push(`${where} : « day_number » doit être un entier à partir de 1.`);
-    else if (seen.has(d.day_number)) errors.push(`${where} : numéro en double.`);
+    const where = L(`Jour ${Number.isFinite(d.day_number) ? d.day_number : `n° ${i + 1}`}`, `Day ${Number.isFinite(d.day_number) ? d.day_number : `#${i + 1}`}`);
+    if (!Number.isInteger(d.day_number) || d.day_number < 1) errors.push(L(`${where} : « day_number » doit être un entier à partir de 1.`, `${where}: "day_number" must be a whole number from 1.`));
+    else if (seen.has(d.day_number)) errors.push(L(`${where} : numéro en double.`, `${where}: duplicate number.`));
     seen.add(d.day_number);
-    if (!d.title) errors.push(`${where} : titre manquant.`);
-    if (!d.main_text) errors.push(`${where} : texte principal (« main_text ») manquant.`);
-    if (d.main_text && wordCount(d.main_text) < 120) warnings.push(`${where} : texte principal court (${wordCount(d.main_text)} mots).`);
-    if (d.image_url && !/^https?:\/\//.test(d.image_url)) warnings.push(`${where} : « image_url » ignorée (adresse non valide).`);
+    if (!d.title) errors.push(L(`${where} : titre manquant.`, `${where}: missing title.`));
+    if (!d.main_text) errors.push(L(`${where} : texte principal (« main_text ») manquant.`, `${where}: missing main text ("main_text").`));
+    if (d.main_text && wordCount(d.main_text) < 120) warnings.push(L(`${where} : texte principal court (${wordCount(d.main_text)} mots).`, `${where}: short main text (${wordCount(d.main_text)} words).`));
+    if (d.image_url && !/^https?:\/\//.test(d.image_url)) warnings.push(L(`${where} : « image_url » ignorée (adresse non valide).`, `${where}: "image_url" ignored (invalid address).`));
   });
   days.sort((a, b) => a.day_number - b.day_number);
   return { days, meta, errors, warnings };
