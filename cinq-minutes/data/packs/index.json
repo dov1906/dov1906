@@ -1,5 +1,6 @@
 {
   "packs": [
-    { "id": "torah-30", "file": "torah-30/pack.json" }
+    { "id": "torah-30", "file": "torah-30/pack.json" },
+    { "id": "torah-30-en", "file": "torah-30-en/pack.json" }
   ]
 }

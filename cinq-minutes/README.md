@@ -5,6 +5,13 @@ Cinq minutes d’étude par jour, pendant trente jours. Un contenu sort chaque m
 montrent ce qui parle vraiment.
 
 Adresse : <https://dov1906.github.io/dov1906/cinq-minutes/>
+Version anglaise (*Five Minutes*) : <https://dov1906.github.io/dov1906/cinq-minutes/en/>
+
+## Langues
+
+L’interface existe en français et en anglais (`js/i18n.js`, fonction `L('français', 'English')`). La langue se choisit
+dans Profil, dans l’accueil, ou par le lien `…/cinq-minutes/en/` (qui ouvre `?lang=en`) ; sinon elle suit l’appareil.
+Le pack anglais est `data/packs/torah-30-en` (`node tools/build-pack.js torah-30-en`).
 
 Premier pack : **Torah · 30 jours** (bitahon, moussar, psychologie de la paracha, Pirkei Avot, hessed, parole,
 humilité, famille, discipline, et une petite halakha pratique chaque jour). La plateforme est générique : n’importe quel

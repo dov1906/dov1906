@@ -1,8 +1,9 @@
-// Assemble data/packs/torah-30/part-*.json en pack.json et vérifie chaque jour.
+// Assemble data/packs/<pack>/part-*.json en pack.json et vérifie chaque jour.
+// Usage : node tools/build-pack.js [torah-30|torah-30-en]
 import { readdir, readFile, writeFile } from 'node:fs/promises';
 import { parsePackJson, wordCount } from '../js/core/packs.js';
 
-const dir = new URL('../data/packs/torah-30/', import.meta.url);
+const dir = new URL(`../data/packs/${process.argv[2] || 'torah-30'}/`, import.meta.url);
 const parts = (await readdir(dir)).filter((f) => /^part-\d+\.json$/.test(f)).sort();
 const days = [];
 for (const f of parts) days.push(...JSON.parse(await readFile(new URL(f, dir), 'utf8')));

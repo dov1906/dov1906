@@ -1,0 +1,12 @@
+{
+  "name": "Torah · 30 days",
+  "description": "Five minutes of Torah a day: bitachon, mussar, the psychology of the parasha, Pirkei Avot, and a short practical halacha every day.",
+  "duration_days": 30,
+  "language": "en",
+  "takeaway_label": "Practical halacha",
+  "question_label": "Reflection question",
+  "action_label": "Today’s action",
+  "observes_shabbat": true,
+  "accent": "indigo",
+  "reminder_messages": null
+}

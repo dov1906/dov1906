@@ -69,13 +69,26 @@ export function zonedInstant(iso, h, m, tz) {
   return new Date(guess);
 }
 
+import { getLang } from '../i18n.js';
+
 const MONTHS = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
 const DAYS = ['dimanche', 'lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi'];
-export const DAYS_SHORT = ['D', 'L', 'M', 'M', 'J', 'V', 'S'];
+const MONTHS_EN = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+const DAYS_EN = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+/** Initiales des jours, dimanche en premier, dans la langue courante. */
+export function daysShort() { return getLang() === 'en' ? ['S', 'M', 'T', 'W', 'T', 'F', 'S'] : ['D', 'L', 'M', 'M', 'J', 'V', 'S']; }
 
+/** Date lisible dans la langue courante (« lundi 21 décembre » / « Monday, 21 December »). */
 export function frDate(iso, { weekday: wd = true, year = false } = {}) {
   const [y, m, d] = iso.split('-').map(Number);
+  if (getLang() === 'en') {
+    const s = `${d} ${MONTHS_EN[m - 1]}${year ? ' ' + y : ''}`;
+    return wd ? `${DAYS_EN[weekday(iso)]}, ${s}` : s;
+  }
   const s = `${d === 1 ? '1er' : d} ${MONTHS[m - 1]}${year ? ' ' + y : ''}`;
   return wd ? `${DAYS[weekday(iso)]} ${s}` : s;
 }
-export function frMonth(iso) { const [y, m] = iso.split('-').map(Number); return `${MONTHS[m - 1]} ${y}`; }
+export function frMonth(iso) {
+  const [y, m] = iso.split('-').map(Number);
+  return `${(getLang() === 'en' ? MONTHS_EN : MONTHS)[m - 1]} ${y}`;
+}

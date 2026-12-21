@@ -2,6 +2,7 @@
 // avec un calendrier embarqué en secours (data/jewish/<geonameid>.json) pour fonctionner hors ligne.
 
 import { weekday } from './dates.js';
+import { getLang } from '../i18n.js';
 
 export const CITIES = [
   { id: 2988507, name: 'Paris', country: 'France', tz: 'Europe/Paris' },
@@ -20,6 +21,18 @@ export const CITIES = [
   { id: 4164138, name: 'Miami', country: 'États-Unis', tz: 'America/New_York' },
   { id: 6077243, name: 'Montréal', country: 'Canada', tz: 'America/Toronto' },
 ];
+const CITY_EN = { Bruxelles: 'Brussels', 'Genève': 'Geneva', Londres: 'London', 'Jérusalem': 'Jerusalem', 'Montréal': 'Montreal' };
+const COUNTRY_EN = { France: 'France', Belgique: 'Belgium', Suisse: 'Switzerland', 'Royaume-Uni': 'United Kingdom', 'Israël': 'Israel', 'États-Unis': 'United States', Canada: 'Canada' };
+export const cityName = (c) => (getLang() === 'en' && CITY_EN[c.name]) || c.name;
+export const countryName = (c) => (getLang() === 'en' && COUNTRY_EN[c.country]) || c.country;
+
+// Noms des fêtes (Hebcal en français) → anglais.
+const HOLIDAY_EN = [[/Pessah/g, 'Pesach'], [/Chavou[’']ot/g, 'Shavuot'], [/Roch Hachanah?/g, 'Rosh Hashana'], [/Yom Kippour/g, 'Yom Kippur'],
+  [/Soukkot/g, 'Sukkot'], [/Chemini Atz[ée]ret/g, 'Shmini Atzeret'], [/Simhat Torah/g, 'Simchat Torah']];
+export function holidayName(label) {
+  if (getLang() !== 'en') return label;
+  return HOLIDAY_EN.reduce((s, [re, en]) => s.replace(re, en), String(label));
+}
 export const cityById = (id) => CITIES.find((c) => c.id === Number(id)) || CITIES[0];
 
 const clean = (s) => String(s).replace(/\u0332/g, '').replace(/’’/g, '"').trim();
@@ -53,8 +66,8 @@ export function mergeCal(...cals) {
 /** Statut d'une date : null si jour ordinaire, sinon { kind: 'shabbat'|'yomtov', label }. */
 export function restInfo(iso, cal) {
   const yt = cal?.yomtov?.[iso];
-  if (yt) return { kind: 'yomtov', label: yt };
-  if (weekday(iso) === 6) return { kind: 'shabbat', label: 'Chabbat' };
+  if (yt) return { kind: 'yomtov', label: holidayName(yt) };
+  if (weekday(iso) === 6) return { kind: 'shabbat', label: getLang() === 'en' ? 'Shabbat' : 'Chabbat' };
   return null;
 }
 

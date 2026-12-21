@@ -1,4 +1,5 @@
 // État de l'application, gardé sur l'appareil (localStorage). Aucun compte, aucun serveur.
+import { L } from '../i18n.js';
 // Plusieurs profils peuvent vivre sur le même appareil ; chacun a ses défis, sa progression, ses notes.
 
 import { deviceTimeZone } from './dates.js';
@@ -84,7 +85,7 @@ export function exportBackup(state) {
 export function parseBackup(text) {
   const data = typeof text === 'string' ? JSON.parse(text) : text;
   const st = data?.app === 'cinq-minutes' ? data.state : data;
-  if (!st || !Array.isArray(st.profiles)) throw new Error('Ce fichier n’est pas une sauvegarde Cinq Minutes.');
+  if (!st || !Array.isArray(st.profiles)) throw new Error(L('Ce fichier n’est pas une sauvegarde Cinq Minutes.', 'This file is not a Five Minutes backup.'));
   return normalize(st);
 }
 

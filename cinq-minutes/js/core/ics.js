@@ -5,6 +5,7 @@
 import { candleTime } from './jewish.js';
 import { addDays, RELEASE_HOUR } from './dates.js';
 import { reminderText } from './packs.js';
+import { L as tr } from '../i18n.js';
 
 const pad = (n) => String(n).padStart(2, '0');
 const esc = (s) => String(s).replace(/\\/g, '\\\\').replace(/;/g, '\\;').replace(/,/g, '\\,').replace(/\r?\n/g, '\\n');
@@ -43,7 +44,7 @@ export function buildIcs(entries, { pack, tz, slots, cal, appUrl, today, challen
   const now = new Date();
   const stamp = `${now.getUTCFullYear()}${pad(now.getUTCMonth() + 1)}${pad(now.getUTCDate())}T${pad(now.getUTCHours())}${pad(now.getUTCMinutes())}00Z`;
   const L = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Cinq Minutes//FR', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH',
-    `X-WR-CALNAME:${esc(`Cinq Minutes · ${pack.name}`)}`, `X-WR-TIMEZONE:${tz}`];
+    `X-WR-CALNAME:${esc(`${tr('Cinq Minutes', 'Five Minutes')} · ${pack.name}`)}`, `X-WR-TIMEZONE:${tz}`];
   const sorted = [...slots].sort();
   for (const e of entries) {
     if (e.rest || e.date < today || e.status === 'completed') continue;
@@ -57,7 +58,7 @@ export function buildIcs(entries, { pack, tz, slots, cal, appUrl, today, challen
     L.push(`DTSTAMP:${stamp}`);
     L.push(`DTSTART;TZID=${tz}:${d}T${pad(RELEASE_HOUR)}0000`);
     L.push(`DTEND;TZID=${tz}:${d}T${pad(RELEASE_HOUR)}0500`);
-    L.push(`SUMMARY:${esc(`Cinq Minutes · Jour ${e.day}/${pack.duration_days}${day?.title ? ` — ${day.title}` : ''}`)}`);
+    L.push(`SUMMARY:${esc(`${tr('Cinq Minutes', 'Five Minutes')} · ${tr('Jour', 'Day')} ${e.day}/${pack.duration_days}${day?.title ? ` — ${day.title}` : ''}`)}`);
     L.push(`DESCRIPTION:${esc(`${reminderText(pack, '08:00')}\n\n${link}`)}`);
     L.push(`URL:${link}`);
     L.push('TRANSP:TRANSPARENT');
