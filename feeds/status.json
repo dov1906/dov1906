@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T10:39:00.136806+00:00",
+ "generated": "2026-12-22T02:43:33.037964+00:00",
  "sources": {
   "goozali": {
    "count": null,
@@ -26,7 +26,7 @@
    "error": null
   },
   "greenhouse:riskified": {
-   "count": 20,
+   "count": 21,
    "error": null
   },
   "greenhouse:jfrog": {
@@ -46,15 +46,15 @@
    "error": null
   },
   "greenhouse:payoneer": {
-   "count": 22,
+   "count": 23,
    "error": null
   },
   "greenhouse:yotpo": {
-   "count": 5,
+   "count": 3,
    "error": null
   },
   "greenhouse:similarweb": {
-   "count": 15,
+   "count": 16,
    "error": null
   },
   "greenhouse:taboola": {
@@ -118,7 +118,7 @@
    "error": null
   },
   "greenhouse:mongodb": {
-   "count": 5,
+   "count": 6,
    "error": null
   },
   "greenhouse:tripactions": {
@@ -142,7 +142,7 @@
    "error": null
   },
   "greenhouse:connecteam": {
-   "count": 15,
+   "count": 16,
    "error": null
   },
   "greenhouse:monticelloam": {
@@ -154,7 +154,7 @@
    "error": null
   },
   "greenhouse:via": {
-   "count": 24,
+   "count": 25,
    "error": null
   },
   "greenhouse:phasev": {
@@ -174,7 +174,7 @@
    "error": null
   },
   "greenhouse:nice": {
-   "count": 18,
+   "count": 17,
    "error": null
   },
   "greenhouse:rubrik": {
@@ -198,7 +198,7 @@
    "error": null
   },
   "greenhouse:anthropic": {
-   "count": 10,
+   "count": 12,
    "error": null
   },
   "lever:walkme": {
@@ -206,7 +206,7 @@
    "error": null
   },
   "lever:mobileye": {
-   "count": 120,
+   "count": 112,
    "error": null
   },
   "ashby:lemonade": {
@@ -222,7 +222,7 @@
    "error": null
   },
   "ashby:monday.com": {
-   "count": 49,
+   "count": 48,
    "error": null
   },
   "ashby:Irregular": {
@@ -242,7 +242,7 @@
    "error": null
   },
   "ashby:snowflake": {
-   "count": 17,
+   "count": 16,
    "error": null
   },
   "smartrecruiters:Wix2": {
@@ -250,7 +250,7 @@
    "error": null
   },
   "smartrecruiters:CheckPointSoftwareTechnologies2": {
-   "count": 39,
+   "count": 41,
    "error": null
   },
   "smartrecruiters:kalturainc": {
@@ -274,11 +274,11 @@
    "error": null
   },
   "comeet:SolarEdge": {
-   "count": 32,
+   "count": 31,
    "error": null
   },
   "comeet:Cyera": {
-   "count": 24,
+   "count": 25,
    "error": null
   },
   "comeet:DriveNets": {
@@ -318,11 +318,11 @@
    "error": "429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
   },
   "pcsx:NVIDIA": {
-   "count": 334,
+   "count": 330,
    "error": null
   },
   "pcsx:Microsoft": {
-   "count": 24,
+   "count": 25,
    "error": null
   },
   "pcsx:Qualcomm": {
@@ -330,11 +330,11 @@
    "error": null
   },
   "pcsx:PayPal": {
-   "count": 2,
+   "count": 1,
    "error": null
   },
   "millennium": {
-   "count": 3,
+   "count": 2,
    "error": null
   },
   "amazon": {
@@ -342,7 +342,7 @@
    "error": null
   },
   "elbit": {
-   "count": 558,
+   "count": 563,
    "error": null
   }
  }
