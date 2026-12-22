@@ -151,20 +151,38 @@ GREENHOUSE = ["fireblocks", "orcasecurity", "axonius", "bigid", "appsflyer", "ri
               "transmitsecurity", "gongio", "sentinellabs", "saltsecurity", "apiiro", "augury",
               "duda", "optimove", "jamf", "elastic", "gitlab", "okta", "zscaler", "datadog",
               "mongodb", "tripactions", "eonio", "nanit", "scaleops", "nift", "connecteam",
-              "monticelloam", "beyondtrust", "via", "phasev",
+              "beyondtrust", "via", "phasev",
               # added 10 Dec. 2026 after probing each board
               "wizinc", "tipaltisolutions", "torq", "nice", "rubrik", "databricks", "stripe", "samsara",
-              "figma", "anthropic"]
+              "figma", "anthropic",
+              # added 23 Dec. 2026
+              "safebreach", "daylightsecurity", "unframe", "hemispheric", "guidde"]
 GREENHOUSE_EU = []
-LEVER = ["walkme"]
+LEVER = ["walkme", "Zadara"]
 LEVER_EU = ["mobileye"]
 # moonactive (board now empty) and ElevenLabs (no Israel office) removed on 10 Dec. 2026
-ASHBY = ["lemonade", "honeybook", "finout", "monday.com", "Irregular", "snyk", "sisense", "redis", "snowflake"]
+ASHBY = ["lemonade", "honeybook", "finout", "monday.com", "Irregular", "snyk", "sisense", "redis", "snowflake",
+         # added 23 Dec. 2026
+         "stigg", "nexxen", "wonderful", "pi-security", "Melio-payments"]
 SMARTR = ["Wix2", "CheckPointSoftwareTechnologies2", "kalturainc", "nexarinc", "Armis"]
 # Comeet career pages: (display name, slug/uid)
 COMEET = [("Fiverr", "fiverr/60.002"), ("Rapyd", "rapyd/73.00E"), ("SolarEdge", "SolarEdge/71.00A"),
           ("Cyera", "cyera/17.008"), ("DriveNets", "drivenets/72.006"), ("Samsung", "samsung/D4.005"),
-          ("Mentee Robotics", "mentee_robotics/6A.002"), ("Kaltura", "kaltura/E2.00D")]
+          ("Mentee Robotics", "mentee_robotics/6A.002"), ("Kaltura", "kaltura/E2.00D"),
+          # added 23 Dec. 2026
+          ("VAST Data", "vastdata/43.001"), ("Kela Technologies", "kelatechnologies/2A.007"),
+          ("ONE ZERO", "onezerobank/36.00A"), ("Ceva", "ceva/76.005"), ("Exodigo", "exodigo/89.005"),
+          ("Claroty", "Claroty/F2.004"), ("BioCatch", "biocatch/03.00E"), ("Zero Networks", "zeronetworks/39.00F"),
+          ("Riverside", "riverside/66.009"), ("Island", "island/09.00A"), ("Imagen AI", "imagen-ai/78.00F")]
+# Recruitee career sites: (display name, subdomain)
+RECRUITEE = [("Aikido Security", "aikidosecurity")]
+# Company pages without a public API: (display name, page, regular expression of a job link).
+# The title comes from the link itself and the city is unknown, so the evening scan always opens the page.
+PAGES = [("Upwind", "https://www.upwind.io/careers", r"/careers/(?P<slug>[a-z0-9-]+?)-(?P<id>[0-9a-f]{2}-[0-9a-f]{3})(?=[/?#]|$)"),
+         ("Linx Security", "https://www.linx.security/careers", r"/careers/(?P<slug>[a-z0-9-]+?)-(?P<id>[0-9a-f]{2}-[0-9a-f]{3})(?=[/?#]|$)"),
+         ("NoTraffic", "https://www.notraffic.com/careers", r"/careers/co/[^/]+/(?P<id>[0-9A-F]{2}\.[0-9A-F]{3})/(?P<slug>[^/?#]+)"),
+         ("Nym Health", "https://nym.health/careers/", r"/job/co/(?P<loc>[^/]+)/(?P<id>[0-9A-F]{2}\.[0-9A-F]{3})/(?P<slug>[^/?#]+)"),
+         ("AI21 Labs", "https://www.ai21.com/careers/", r"/careers/(?P<slug>[^/?#]+)/(?P<id>[0-9A-F]{2}\.[0-9A-F]{3})")]
 # Workday sites: (display name, tenant, data centre, site). Workday limits requests per address: slow pace on purpose.
 # Intel's site name is unverified (429 during the 10 Dec. test); Dell and Broadcom were tried and did not answer.
 WORKDAY = [("Palo Alto Networks", "paloaltonetworks", "wd5", "panwexternalcareers"),
@@ -185,6 +203,10 @@ def iso_date(s):
         except ValueError:
             pass
     return ""
+
+
+def ckey(s):
+    return re.sub(r"[^a-z0-9]+", "", s.lower())
 
 
 def j(url, **kw):
@@ -276,6 +298,58 @@ def ats():
             note(f"comeet:{name}", len(jobs) - n0)
         except Exception as e:
             note(f"comeet:{name}", error=str(e)[:120])
+    for name, sub in RECRUITEE:
+        try:
+            n0 = len(jobs)
+            for x in j(f"https://{sub}.recruitee.com/api/offers/").get("offers", []):
+                places = [", ".join(str(l.get(k) or "") for k in ("city", "country")) for l in x.get("locations") or []]
+                loc = " / ".join(places) or f"{x.get('city') or ''}, {x.get('country') or ''} {x.get('location') or ''}"
+                add("Recruitee", name, x.get("title"), loc, x.get("careers_url"),
+                    x.get("published_at") or x.get("created_at") or "", f"rt-{sub}-{x.get('id')}")
+            note(f"recruitee:{name}", len(jobs) - n0)
+        except Exception as e:
+            note(f"recruitee:{name}", error=str(e)[:120])
+    for name, page, pattern in PAGES:
+        try:
+            n0, done = len(jobs), set()
+            r = S.get(page, timeout=60)
+            r.raise_for_status()
+            for href in re.findall(r"""href=["']([^"'<> ]+)["']""", r.text):
+                m = re.search(pattern, href)
+                if not m or m.group("id") in done:
+                    continue
+                done.add(m.group("id"))
+                place = m.groupdict().get("loc")
+                if place and not ISRAEL.search(place):
+                    continue
+                add("Page", name, urllib.parse.unquote(m.group("slug")).replace("-", " ").title(),
+                    "Israel", urllib.parse.urljoin(page, href), "", f"pg-{ckey(name)}-{m.group('id')}")
+            if not done:
+                raise RuntimeError(f"no job link found ({len(r.text)} characters)")
+            note(f"page:{name}", len(jobs) - n0)
+        except Exception as e:
+            note(f"page:{name}", error=str(e)[:120])
+    # Palo Alto Networks: its Workday site refuses most calls (429), its own career site lists the same offers.
+    try:
+        n0, done = len(jobs), set()
+        for p in range(1, 13):
+            html = S.get(f"https://jobs.paloaltonetworks.com/en/location/israel-jobs/47263/294640/2?p={p}", timeout=60).text
+            found = [h for h in re.findall(r'href="(/en/job/[^"]+)"', html) if h not in done]
+            if not found:
+                break
+            for h in found:
+                if h in done:
+                    continue
+                done.add(h)
+                _, _, _, city, slug, *rest = h.split("/")
+                add("PaloAlto", "Palo Alto Networks", slug.replace("-", " ").title(), f"{city.replace('-', ' ')}, Israel",
+                    f"https://jobs.paloaltonetworks.com{h}", "", f"pan-{rest[-1]}")
+            time.sleep(2)
+        if not done:
+            raise RuntimeError("no job link found")
+        note("paloalto-site", len(jobs) - n0)
+    except Exception as e:
+        note("paloalto-site", error=str(e)[:120])
     for name, tenant, dc, site in WORKDAY:
         try:
             n0, off = len(jobs), 0

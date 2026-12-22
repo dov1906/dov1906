@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Filtre les flux selon les règles du Radar (version du 10 déc. 2026) et suit la date de première vue.
+"""Filtre les flux selon les règles du Radar (version du 21 déc. 2026) et suit la date de première vue.
 
 Usage : candidates.py <dossier des flux> <dossier de sortie>
 Le dossier des flux contient feeds_ats.json, goozali_jobs.json et jobradar.json (ce dernier peut manquer).
@@ -33,7 +33,7 @@ TIER2 = {"amazon", "aws", "amazonwebservices", "annapurnalabs", "monday", "monda
          "taboola", "similarweb", "riskified", "forter", "payoneer", "walkme", "samsung", "ibm", "oracle",
          "sap", "vmware", "redhat", "snowflake", "databricks", "stripe", "uber", "booking", "ebay",
          "playtika", "nice", "varonis", "sapiens", "amdocs", "applied materials", "marvell", "arm",
-         "motorolasolutions", "snap", "snapinc", "ceva", "hillcrestlabs", "figma", "rubrik", "samsara", "redis", "kaltura", "tipalti", "torq", "transmitsecurity", "bigid", "irregular", "upwind", "torq", "drivenets"}
+         "motorolasolutions", "snap", "snapinc", "ceva", "hillcrestlabs", "figma", "rubrik", "samsara", "redis", "kaltura", "tipalti", "torq", "transmitsecurity", "bigid", "irregular", "upwind", "torq", "drivenets", "aikido", "aikidosecurity"}
 # ESN, sociétés de placement, cabinets : jamais ajoutés
 BODYSHOP = re.compile(r"gotfriends|infinity labs|matrix|malam|\bness\b|\bsela\b|john bryce|experis|manpower|"
                       r"qualitest|taldor|bynet|ethosia|sqlink|\bepam\b|jobgether|deloitte|\bpwc\b|kpmg|accenture|"
@@ -111,20 +111,20 @@ def region_of(loc):
 
 
 # ---------------------------------------------------------------- intitulés (mêmes règles que offTarget dans la page)
-KEEP = re.compile(r"software|developer|programmer|back-?end|full.?stack|\bmobile\b|android|\bios\b|devops|devsecops|"
+KEEP = re.compile(r"front.?end|software|developer|programmer|back-?end|full.?stack|\bmobile\b|android|\bios\b|devops|devsecops|"
                   r"\bsre\b|site reliability|platform|infrastructure|\binfra\b|cloud engineer|firmware|embedded|c\+\+|"
                   r"\bpython\b|\bjava\b|golang|\brust\b|kotlin|node\.?js|machine learning|\bml\b|mlops|\bai\b|gen ?ai|"
                   r"\bllm|deep learning|computer vision|\bnlp\b|forward deployed|member of (the )?technical staff|"
                   r"real.?time|\bkernel\b|\blinux\b|compiler|low.?level|algorithm|research engineer|"
-                  r"r&d engineer|\bengineer(ing)? (i|ii|1|2)\b|new grad|graduate", re.I)
+                  r"r&d engineer|systems? engineer|\bengineer(ing)? (i|ii|1|2)\b|new grad|graduate", re.I)
 # Un intitulé gardé doit nommer un métier de développement, et aucun métier voisin (vente, juridique, contenu…)
 ROLE = re.compile(r"engineer|developer|programmer|devops|\bsre\b|\bsde\b|\bswe\b|member of (the )?technical staff|"
                   r"software|firmware|full.?stack|back-?end", re.I)
 NONDEV = re.compile(r"account (executive|manager)|counsel|legal|attorney|editor|creator|designer|marketing|"
                     r"business development|finance|accountant|writer|recruit|talent|partner|evangelist|advocate|"
                     r"trainer|instructor|operations manager|procurement|buyer|technician|operator", re.I)
-SOFT = {"research engineer hors tier 1-2", "algorithmes hors ML", "Haïfa ou nord hors tier 1",
-        "frontend seul", "solutions non IA"}
+SOFT = {"research engineer, boîte hors liste", "algorithmes hors ML", "Haïfa ou nord hors tier 1",
+        "solutions non IA"}
 
 
 def off_target(title, tier, region):
@@ -135,8 +135,14 @@ def off_target(title, tier, region):
         return "electronic warfare"
     if re.search(r"\bresearcher\b|\bscientist\b", t, re.I):
         return "researcher"
-    if re.search(r"research engineer", t, re.I) and tier not in ("1", "2"):
-        return "research engineer hors tier 1-2"
+    if re.search(r"research engineer", t, re.I) and tier == "?":
+        return "research engineer, boîte hors liste"
+    if re.search(r"devsecops|secops|security (research )?engineer", t, re.I):
+        return "sécurité"
+    if re.search(r"\bsre\b|site reliability", t, re.I) and not re.search(r"software|platform|devops|developer", t, re.I):
+        return "SRE pur"
+    if re.search(r"firmware", t, re.I) and not re.search(r"software|embedded|\bsw\b|c\+\+", t, re.I):
+        return "firmware pur"
     if re.search(r"\b(senior|sr|lead|leader|staff|principal|head|manager|director|vp|chief|architect|expert|"
                  r"distinguished|fellow|specialist)\b", t, re.I):
         return "intitulé senior, lead ou architecte"
@@ -172,8 +178,6 @@ def off_target(title, tier, region):
         return "poste non-dev"
     if not KEEP.search(t) or not ROLE.search(t) or NONDEV.search(t):
         return "pas un poste de développement"
-    if re.search(r"front-?end", t, re.I) and not re.search(r"full.?stack|back-?end|software engineer", t, re.I):
-        return "frontend seul"
     if region == "Autre":
         return "zone hors centre"
     if region == "Haïfa/Nord" and tier != "1":
@@ -210,6 +214,9 @@ def days(d):
 def load(name):
     try:
         d = json.loads((SRC / name).read_text())
+        gen = iso(d.get("generated")) if isinstance(d, dict) else ""
+        if name == "goozali_jobs.json" and gen and (days(gen) or 0) > 3:
+            raise ValueError(f"figé depuis le {gen}")   # la source est en panne : ses annonces ne prouvent plus rien
         return d if isinstance(d, list) else d.get("jobs", [])
     except Exception as e:
         print(f"source ignorée : {name} ({e})", file=sys.stderr)
@@ -326,7 +333,7 @@ def main():
     seen_path.write_text(json.dumps(seen, ensure_ascii=False, separators=(",", ":"), sort_keys=True))
     out = sorted(kept.values(), key=lambda c: (c["tier"].replace("?", "9"), not c["junior"], c["agg"], c["co"].lower(), c["t"]))
     limits.sort(key=lambda x: (x["tier"], x["co"], x["t"]))
-    res = {"generated": datetime.now(timezone.utc).isoformat(), "regles": "10 déc. 2026", "sources": per_src,
+    res = {"generated": datetime.now(timezone.utc).isoformat(), "regles": "21 déc. 2026", "sources": per_src,
            "rejets": dict(sorted(rejects.items(), key=lambda x: -x[1])), "limites": limits, "jobs": out}
     (OUT / "candidates.json").write_text(json.dumps(res, ensure_ascii=False, separators=(",", ":")))
     print(json.dumps({"conformes": len(out), "sources": per_src, "rejets": res["rejets"], "limites": len(limits),

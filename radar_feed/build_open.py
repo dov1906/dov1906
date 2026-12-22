@@ -5,6 +5,7 @@ Le dossier contient feeds_ats.json, feeds_status.json, goozali_jobs.json et jobr
 Le fichier produit est lu par la page du Radar (fichier open.json de l'artefact).
 """
 import json, re, sys
+from datetime import date, timedelta
 from urllib.parse import urlparse, parse_qs
 src, out = sys.argv[1], sys.argv[2]
 TOK = re.compile(r"[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}|\d{5,}")
@@ -26,7 +27,8 @@ def pos_key(u):
     u = re.sub(r"#.*$", "", (u or "").strip().lower())
     m = re.search(r"linkedin\.com/.*?(\d{8,})", u)
     return "li:" + m.group(1) if m else re.sub(r"/+$", "", u)
-ATS = {"Greenhouse": "gh", "Lever": "lever", "Ashby": "ashby", "SmartRecruiters": "sr", "Comeet": "comeet", "Workday": "wd"}
+ATS = {"Greenhouse": "gh", "Lever": "lever", "Ashby": "ashby", "SmartRecruiters": "sr", "Comeet": "comeet", "Workday": "wd",
+       "Recruitee": "recruitee", "Page": "page"}
 STAT = {"greenhouse": "gh", "lever": "lever", "ashby": "ashby", "smartrecruiters": "sr"}
 CO_ALIAS = {"tripactions": ["navan"], "sentinellabs": ["sentinelone"], "gongio": ["gong"], "eonio": ["eon"], "monticelloam": ["monticello"],
             "wix2": ["wix"], "checkpointsoftwaretechnologies2": ["checkpoint"], "kalturainc": ["kaltura"], "nexarinc": ["nexar"], "monday.com": ["monday"],
@@ -60,6 +62,8 @@ pos = set()
 for name in ("goozali_jobs.json", "jobradar.json"):
     try:
         d = json.load(open(src + "/" + name)); l = d if isinstance(d, list) else d.get("jobs", [])
+        if name == "goozali_jobs.json" and str(d.get("generated", ""))[:10] < (date.today() - timedelta(days=3)).isoformat():
+            raise ValueError("fichier figé, source en panne")
         for i in l:
             if i.get("url"): pos.add(pos_key(i["url"]))
     except Exception as e: print("source positive ignorée :", name, e, file=sys.stderr)
