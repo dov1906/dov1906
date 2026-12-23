@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T23:57:30.733392+00:00",
+ "generated": "2026-12-23T00:06:51.171744+00:00",
  "sources": {
   "goozali": {
    "count": null,
@@ -381,13 +381,17 @@
    "count": 2,
    "error": null
   },
+  "comeet:Upwind": {
+   "count": 21,
+   "error": null
+  },
+  "comeet:Nym Health": {
+   "count": 4,
+   "error": null
+  },
   "recruitee:Aikido Security": {
    "count": 2,
    "error": null
-  },
-  "page:Upwind": {
-   "count": null,
-   "error": "429 Client Error: Too Many Requests for url: https://www.upwind.io/careers"
   },
   "page:Linx Security": {
    "count": 16,
@@ -396,10 +400,6 @@
   "page:NoTraffic": {
    "count": 24,
    "error": null
-  },
-  "page:Nym Health": {
-   "count": null,
-   "error": "no job link found (12275 characters)"
   },
   "page:AI21 Labs": {
    "count": 3,
@@ -414,16 +414,16 @@
    "error": "429 Client Error: Too Many Requests for url: https://paloaltonetworks.wd5.myworkdayjobs.com/wday/cxs/paloaltonetworks/pa"
   },
   "workday:Cisco": {
-   "count": null,
-   "error": "429 Client Error: Too Many Requests for url: https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/jobs"
+   "count": 47,
+   "error": null
   },
   "workday:Salesforce": {
    "count": 7,
    "error": null
   },
   "workday:Motorola Solutions": {
-   "count": null,
-   "error": "429 Client Error: Too Many Requests for url: https://motorolasolutions.wd5.myworkdayjobs.com/wday/cxs/motorolasolutions/"
+   "count": 12,
+   "error": null
   },
   "workday:Intel": {
    "count": null,
