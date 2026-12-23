@@ -173,15 +173,14 @@ COMEET = [("Fiverr", "fiverr/60.002"), ("Rapyd", "rapyd/73.00E"), ("SolarEdge", 
           ("VAST Data", "vastdata/43.001"), ("Kela Technologies", "kelatechnologies/2A.007"),
           ("ONE ZERO", "onezerobank/36.00A"), ("Ceva", "ceva/76.005"), ("Exodigo", "exodigo/89.005"),
           ("Claroty", "Claroty/F2.004"), ("BioCatch", "biocatch/03.00E"), ("Zero Networks", "zeronetworks/39.00F"),
-          ("Riverside", "riverside/66.009"), ("Island", "island/09.00A"), ("Imagen AI", "imagen-ai/78.00F")]
+          ("Riverside", "riverside/66.009"), ("Island", "island/09.00A"), ("Imagen AI", "imagen-ai/78.00F"),
+          ("Upwind", "upwind/49.004"), ("Nym Health", "nymhealth/46.005")]
 # Recruitee career sites: (display name, subdomain)
 RECRUITEE = [("Aikido Security", "aikidosecurity")]
 # Company pages without a public API: (display name, page, regular expression of a job link).
 # The title comes from the link itself and the city is unknown, so the evening scan always opens the page.
-PAGES = [("Upwind", "https://www.upwind.io/careers", r"/careers/(?P<slug>[a-z0-9-]+?)-(?P<id>[0-9a-f]{2}-[0-9a-f]{3})(?=[/?#]|$)"),
-         ("Linx Security", "https://www.linx.security/careers", r"/careers/(?P<slug>[a-z0-9-]+?)-(?P<id>[0-9a-f]{2}-[0-9a-f]{3})(?=[/?#]|$)"),
+PAGES = [("Linx Security", "https://www.linx.security/careers", r"/careers/(?P<slug>[a-z0-9-]+?)-(?P<id>[0-9a-f]{2}-[0-9a-f]{3})(?=[/?#]|$)"),
          ("NoTraffic", "https://www.notraffic.com/careers", r"/careers/co/[^/]+/(?P<id>[0-9A-F]{2}\.[0-9A-F]{3})/(?P<slug>[^/?#]+)"),
-         ("Nym Health", "https://nym.health/careers/", r"/job/co/(?P<loc>[^/]+)/(?P<id>[0-9A-F]{2}\.[0-9A-F]{3})/(?P<slug>[^/?#]+)"),
          ("AI21 Labs", "https://www.ai21.com/careers/", r"/careers/(?P<slug>[^/?#]+)/(?P<id>[0-9A-F]{2}\.[0-9A-F]{3})")]
 # Workday sites: (display name, tenant, data centre, site). Workday limits requests per address: slow pace on purpose.
 # Intel's site name is unverified (429 during the 10 Dec. test); Dell and Broadcom were tried and did not answer.
