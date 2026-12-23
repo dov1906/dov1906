@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T10:17:11.216100+00:00",
+ "generated": "2026-12-22T23:57:30.733392+00:00",
  "sources": {
   "goozali": {
    "count": null,
@@ -46,7 +46,7 @@
    "error": null
   },
   "greenhouse:payoneer": {
-   "count": 23,
+   "count": 22,
    "error": null
   },
   "greenhouse:yotpo": {
@@ -98,11 +98,11 @@
    "error": null
   },
   "greenhouse:elastic": {
-   "count": 5,
+   "count": 4,
    "error": null
   },
   "greenhouse:gitlab": {
-   "count": 5,
+   "count": 7,
    "error": null
   },
   "greenhouse:okta": {
@@ -122,7 +122,7 @@
    "error": null
   },
   "greenhouse:tripactions": {
-   "count": 10,
+   "count": 11,
    "error": null
   },
   "greenhouse:eonio": {
@@ -142,12 +142,8 @@
    "error": null
   },
   "greenhouse:connecteam": {
-   "count": 16,
+   "count": 15,
    "error": null
-  },
-  "greenhouse:monticelloam": {
-   "count": null,
-   "error": "404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/monticelloam/jobs"
   },
   "greenhouse:beyondtrust": {
    "count": 0,
@@ -186,7 +182,7 @@
    "error": null
   },
   "greenhouse:stripe": {
-   "count": 20,
+   "count": 21,
    "error": null
   },
   "greenhouse:samsara": {
@@ -198,15 +194,39 @@
    "error": null
   },
   "greenhouse:anthropic": {
-   "count": 12,
+   "count": 16,
+   "error": null
+  },
+  "greenhouse:safebreach": {
+   "count": 7,
+   "error": null
+  },
+  "greenhouse:daylightsecurity": {
+   "count": 10,
+   "error": null
+  },
+  "greenhouse:unframe": {
+   "count": 5,
+   "error": null
+  },
+  "greenhouse:hemispheric": {
+   "count": 10,
+   "error": null
+  },
+  "greenhouse:guidde": {
+   "count": 3,
    "error": null
   },
   "lever:walkme": {
-   "count": 8,
+   "count": 9,
+   "error": null
+  },
+  "lever:Zadara": {
+   "count": 5,
    "error": null
   },
   "lever:mobileye": {
-   "count": 112,
+   "count": 96,
    "error": null
   },
   "ashby:lemonade": {
@@ -222,7 +242,7 @@
    "error": null
   },
   "ashby:monday.com": {
-   "count": 48,
+   "count": 50,
    "error": null
   },
   "ashby:Irregular": {
@@ -242,11 +262,31 @@
    "error": null
   },
   "ashby:snowflake": {
-   "count": 16,
+   "count": 17,
+   "error": null
+  },
+  "ashby:stigg": {
+   "count": 1,
+   "error": null
+  },
+  "ashby:nexxen": {
+   "count": 10,
+   "error": null
+  },
+  "ashby:wonderful": {
+   "count": 21,
+   "error": null
+  },
+  "ashby:pi-security": {
+   "count": 2,
+   "error": null
+  },
+  "ashby:Melio-payments": {
+   "count": 8,
    "error": null
   },
   "smartrecruiters:Wix2": {
-   "count": 36,
+   "count": 37,
    "error": null
   },
   "smartrecruiters:CheckPointSoftwareTechnologies2": {
@@ -274,7 +314,7 @@
    "error": null
   },
   "comeet:SolarEdge": {
-   "count": 30,
+   "count": 32,
    "error": null
   },
   "comeet:Cyera": {
@@ -282,19 +322,91 @@
    "error": null
   },
   "comeet:DriveNets": {
-   "count": 51,
+   "count": 47,
    "error": null
   },
   "comeet:Samsung": {
-   "count": 10,
+   "count": 9,
    "error": null
   },
   "comeet:Mentee Robotics": {
-   "count": 13,
+   "count": 14,
    "error": null
   },
   "comeet:Kaltura": {
+   "count": 11,
+   "error": null
+  },
+  "comeet:VAST Data": {
+   "count": 40,
+   "error": null
+  },
+  "comeet:Kela Technologies": {
+   "count": 30,
+   "error": null
+  },
+  "comeet:ONE ZERO": {
+   "count": 17,
+   "error": null
+  },
+  "comeet:Ceva": {
+   "count": 14,
+   "error": null
+  },
+  "comeet:Exodigo": {
+   "count": 6,
+   "error": null
+  },
+  "comeet:Claroty": {
    "count": 12,
+   "error": null
+  },
+  "comeet:BioCatch": {
+   "count": 13,
+   "error": null
+  },
+  "comeet:Zero Networks": {
+   "count": 11,
+   "error": null
+  },
+  "comeet:Riverside": {
+   "count": 9,
+   "error": null
+  },
+  "comeet:Island": {
+   "count": 12,
+   "error": null
+  },
+  "comeet:Imagen AI": {
+   "count": 2,
+   "error": null
+  },
+  "recruitee:Aikido Security": {
+   "count": 2,
+   "error": null
+  },
+  "page:Upwind": {
+   "count": null,
+   "error": "429 Client Error: Too Many Requests for url: https://www.upwind.io/careers"
+  },
+  "page:Linx Security": {
+   "count": 16,
+   "error": null
+  },
+  "page:NoTraffic": {
+   "count": 24,
+   "error": null
+  },
+  "page:Nym Health": {
+   "count": null,
+   "error": "no job link found (12275 characters)"
+  },
+  "page:AI21 Labs": {
+   "count": 3,
+   "error": null
+  },
+  "paloalto-site": {
+   "count": 15,
    "error": null
   },
   "workday:Palo Alto Networks": {
@@ -306,7 +418,7 @@
    "error": "429 Client Error: Too Many Requests for url: https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/jobs"
   },
   "workday:Salesforce": {
-   "count": 6,
+   "count": 7,
    "error": null
   },
   "workday:Motorola Solutions": {
@@ -318,11 +430,11 @@
    "error": "429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
   },
   "pcsx:NVIDIA": {
-   "count": 327,
+   "count": 332,
    "error": null
   },
   "pcsx:Microsoft": {
-   "count": 24,
+   "count": 25,
    "error": null
   },
   "pcsx:Qualcomm": {
@@ -338,11 +450,11 @@
    "error": null
   },
   "amazon": {
-   "count": 143,
+   "count": 142,
    "error": null
   },
   "elbit": {
-   "count": 559,
+   "count": 560,
    "error": null
   }
  }
