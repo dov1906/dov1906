@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-23T01:27:47.914778+00:00",
+ "generated": "2026-12-23T10:05:20.240338+00:00",
  "sources": {
   "goozali": {
    "count": null,
    "error": "HTTPError: 404 Client Error: Not Found for url: https://airtable.com/embed/appwewqLk7iUY4azc/shrQBuWjXd0YgPqV6"
   },
   "greenhouse:fireblocks": {
-   "count": 5,
+   "count": 6,
    "error": null
   },
   "greenhouse:orcasecurity": {
@@ -26,11 +26,11 @@
    "error": null
   },
   "greenhouse:riskified": {
-   "count": 21,
+   "count": 19,
    "error": null
   },
   "greenhouse:jfrog": {
-   "count": 21,
+   "count": 20,
    "error": null
   },
   "greenhouse:island": {
@@ -62,11 +62,11 @@
    "error": null
   },
   "greenhouse:transmitsecurity": {
-   "count": 7,
+   "count": 6,
    "error": null
   },
   "greenhouse:gongio": {
-   "count": 5,
+   "count": 6,
    "error": null
   },
   "greenhouse:sentinellabs": {
@@ -114,7 +114,7 @@
    "error": null
   },
   "greenhouse:datadog": {
-   "count": 4,
+   "count": 3,
    "error": null
   },
   "greenhouse:mongodb": {
@@ -182,7 +182,7 @@
    "error": null
   },
   "greenhouse:stripe": {
-   "count": 21,
+   "count": 22,
    "error": null
   },
   "greenhouse:samsara": {
@@ -226,7 +226,7 @@
    "error": null
   },
   "lever:mobileye": {
-   "count": 96,
+   "count": 90,
    "error": null
   },
   "ashby:lemonade": {
@@ -242,7 +242,7 @@
    "error": null
   },
   "ashby:monday.com": {
-   "count": 50,
+   "count": 52,
    "error": null
   },
   "ashby:Irregular": {
@@ -282,7 +282,7 @@
    "error": null
   },
   "ashby:Melio-payments": {
-   "count": 8,
+   "count": 7,
    "error": null
   },
   "smartrecruiters:Wix2": {
@@ -290,7 +290,7 @@
    "error": null
   },
   "smartrecruiters:CheckPointSoftwareTechnologies2": {
-   "count": 41,
+   "count": 40,
    "error": null
   },
   "smartrecruiters:kalturainc": {
@@ -314,11 +314,11 @@
    "error": null
   },
   "comeet:SolarEdge": {
-   "count": 32,
+   "count": 33,
    "error": null
   },
   "comeet:Cyera": {
-   "count": 26,
+   "count": 28,
    "error": null
   },
   "comeet:DriveNets": {
@@ -366,7 +366,7 @@
    "error": null
   },
   "comeet:Zero Networks": {
-   "count": 11,
+   "count": 10,
    "error": null
   },
   "comeet:Riverside": {
@@ -430,7 +430,7 @@
    "error": "429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
   },
   "pcsx:NVIDIA": {
-   "count": 330,
+   "count": 332,
    "error": null
   },
   "pcsx:Microsoft": {
