@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T10:05:20.240338+00:00",
+ "generated": "2026-12-24T01:32:15.835263+00:00",
  "sources": {
   "goozali": {
    "count": null,
@@ -22,15 +22,15 @@
    "error": null
   },
   "greenhouse:appsflyer": {
-   "count": 20,
-   "error": null
-  },
-  "greenhouse:riskified": {
    "count": 19,
    "error": null
   },
-  "greenhouse:jfrog": {
+  "greenhouse:riskified": {
    "count": 20,
+   "error": null
+  },
+  "greenhouse:jfrog": {
+   "count": 21,
    "error": null
   },
   "greenhouse:island": {
@@ -38,7 +38,7 @@
    "error": null
   },
   "greenhouse:catonetworks": {
-   "count": 45,
+   "count": 44,
    "error": null
   },
   "greenhouse:forter": {
@@ -114,7 +114,7 @@
    "error": null
   },
   "greenhouse:datadog": {
-   "count": 3,
+   "count": 2,
    "error": null
   },
   "greenhouse:mongodb": {
@@ -122,7 +122,7 @@
    "error": null
   },
   "greenhouse:tripactions": {
-   "count": 11,
+   "count": 10,
    "error": null
   },
   "greenhouse:eonio": {
@@ -150,7 +150,7 @@
    "error": null
   },
   "greenhouse:via": {
-   "count": 25,
+   "count": 24,
    "error": null
   },
   "greenhouse:phasev": {
@@ -162,7 +162,7 @@
    "error": null
   },
   "greenhouse:tipaltisolutions": {
-   "count": 6,
+   "count": 5,
    "error": null
   },
   "greenhouse:torq": {
@@ -182,7 +182,7 @@
    "error": null
   },
   "greenhouse:stripe": {
-   "count": 22,
+   "count": 23,
    "error": null
   },
   "greenhouse:samsara": {
@@ -198,7 +198,7 @@
    "error": null
   },
   "greenhouse:safebreach": {
-   "count": 7,
+   "count": 8,
    "error": null
   },
   "greenhouse:daylightsecurity": {
@@ -218,7 +218,7 @@
    "error": null
   },
   "lever:walkme": {
-   "count": 9,
+   "count": 10,
    "error": null
   },
   "lever:Zadara": {
@@ -226,7 +226,7 @@
    "error": null
   },
   "lever:mobileye": {
-   "count": 90,
+   "count": 83,
    "error": null
   },
   "ashby:lemonade": {
@@ -286,11 +286,11 @@
    "error": null
   },
   "smartrecruiters:Wix2": {
-   "count": 37,
+   "count": 39,
    "error": null
   },
   "smartrecruiters:CheckPointSoftwareTechnologies2": {
-   "count": 40,
+   "count": 39,
    "error": null
   },
   "smartrecruiters:kalturainc": {
@@ -314,7 +314,7 @@
    "error": null
   },
   "comeet:SolarEdge": {
-   "count": 33,
+   "count": 34,
    "error": null
   },
   "comeet:Cyera": {
@@ -322,7 +322,7 @@
    "error": null
   },
   "comeet:DriveNets": {
-   "count": 47,
+   "count": 46,
    "error": null
   },
   "comeet:Samsung": {
@@ -354,11 +354,11 @@
    "error": null
   },
   "comeet:Exodigo": {
-   "count": 6,
+   "count": 7,
    "error": null
   },
   "comeet:Claroty": {
-   "count": 12,
+   "count": 13,
    "error": null
   },
   "comeet:BioCatch": {
@@ -370,7 +370,7 @@
    "error": null
   },
   "comeet:Riverside": {
-   "count": 9,
+   "count": 10,
    "error": null
   },
   "comeet:Island": {
@@ -394,7 +394,7 @@
    "error": null
   },
   "page:Linx Security": {
-   "count": 16,
+   "count": 18,
    "error": null
   },
   "page:NoTraffic": {
@@ -410,8 +410,8 @@
    "error": null
   },
   "workday:Palo Alto Networks": {
-   "count": null,
-   "error": "429 Client Error: Too Many Requests for url: https://paloaltonetworks.wd5.myworkdayjobs.com/wday/cxs/paloaltonetworks/pa"
+   "count": 113,
+   "error": null
   },
   "workday:Cisco": {
    "count": null,
@@ -422,19 +422,19 @@
    "error": null
   },
   "workday:Motorola Solutions": {
-   "count": 12,
-   "error": null
+   "count": null,
+   "error": "429 Client Error: Too Many Requests for url: https://motorolasolutions.wd5.myworkdayjobs.com/wday/cxs/motorolasolutions/"
   },
   "workday:Intel": {
    "count": null,
    "error": "429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
   },
   "pcsx:NVIDIA": {
-   "count": 332,
+   "count": 330,
    "error": null
   },
   "pcsx:Microsoft": {
-   "count": 25,
+   "count": 23,
    "error": null
   },
   "pcsx:Qualcomm": {
@@ -442,7 +442,7 @@
    "error": null
   },
   "pcsx:PayPal": {
-   "count": 1,
+   "count": 2,
    "error": null
   },
   "millennium": {
@@ -450,11 +450,11 @@
    "error": null
   },
   "amazon": {
-   "count": 142,
+   "count": 139,
    "error": null
   },
   "elbit": {
-   "count": 560,
+   "count": 562,
    "error": null
   }
  }
