@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T10:26:16.422713+00:00",
+ "generated": "2026-12-25T01:25:27.579431+00:00",
  "sources": {
   "goozali": {
    "count": null,
@@ -22,7 +22,7 @@
    "error": null
   },
   "greenhouse:appsflyer": {
-   "count": 19,
+   "count": 18,
    "error": null
   },
   "greenhouse:riskified": {
@@ -38,15 +38,15 @@
    "error": null
   },
   "greenhouse:catonetworks": {
-   "count": 44,
+   "count": 45,
    "error": null
   },
   "greenhouse:forter": {
-   "count": 5,
+   "count": 4,
    "error": null
   },
   "greenhouse:payoneer": {
-   "count": 20,
+   "count": 24,
    "error": null
   },
   "greenhouse:yotpo": {
@@ -126,7 +126,7 @@
    "error": null
   },
   "greenhouse:eonio": {
-   "count": 4,
+   "count": 3,
    "error": null
   },
   "greenhouse:nanit": {
@@ -150,7 +150,7 @@
    "error": null
   },
   "greenhouse:via": {
-   "count": 24,
+   "count": 25,
    "error": null
   },
   "greenhouse:phasev": {
@@ -226,11 +226,11 @@
    "error": null
   },
   "lever:mobileye": {
-   "count": 70,
+   "count": 38,
    "error": null
   },
   "ashby:lemonade": {
-   "count": 22,
+   "count": 21,
    "error": null
   },
   "ashby:honeybook": {
@@ -242,7 +242,7 @@
    "error": null
   },
   "ashby:monday.com": {
-   "count": 52,
+   "count": 54,
    "error": null
   },
   "ashby:Irregular": {
@@ -286,11 +286,11 @@
    "error": null
   },
   "smartrecruiters:Wix2": {
-   "count": 38,
+   "count": 39,
    "error": null
   },
   "smartrecruiters:CheckPointSoftwareTechnologies2": {
-   "count": 40,
+   "count": 42,
    "error": null
   },
   "smartrecruiters:kalturainc": {
@@ -314,7 +314,7 @@
    "error": null
   },
   "comeet:SolarEdge": {
-   "count": 33,
+   "count": 34,
    "error": null
   },
   "comeet:Cyera": {
@@ -322,7 +322,7 @@
    "error": null
   },
   "comeet:DriveNets": {
-   "count": 46,
+   "count": 45,
    "error": null
   },
   "comeet:Samsung": {
@@ -342,11 +342,11 @@
    "error": null
   },
   "comeet:Kela Technologies": {
-   "count": 30,
+   "count": 29,
    "error": null
   },
   "comeet:ONE ZERO": {
-   "count": 17,
+   "count": 19,
    "error": null
   },
   "comeet:Ceva": {
@@ -366,7 +366,7 @@
    "error": null
   },
   "comeet:Zero Networks": {
-   "count": 10,
+   "count": 11,
    "error": null
   },
   "comeet:Riverside": {
@@ -374,7 +374,7 @@
    "error": null
   },
   "comeet:Island": {
-   "count": 13,
+   "count": 14,
    "error": null
   },
   "comeet:Imagen AI": {
@@ -382,7 +382,7 @@
    "error": null
   },
   "comeet:Upwind": {
-   "count": 20,
+   "count": 21,
    "error": null
   },
   "comeet:Nym Health": {
@@ -394,11 +394,11 @@
    "error": null
   },
   "page:Linx Security": {
-   "count": 18,
+   "count": 17,
    "error": null
   },
   "page:NoTraffic": {
-   "count": 24,
+   "count": 25,
    "error": null
   },
   "page:AI21 Labs": {
@@ -410,15 +410,15 @@
    "error": null
   },
   "workday:Palo Alto Networks": {
-   "count": 113,
-   "error": null
+   "count": null,
+   "error": "429 Client Error: Too Many Requests for url: https://paloaltonetworks.wd5.myworkdayjobs.com/wday/cxs/paloaltonetworks/pa"
   },
   "workday:Cisco": {
    "count": null,
    "error": "429 Client Error: Too Many Requests for url: https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/jobs"
   },
   "workday:Salesforce": {
-   "count": 7,
+   "count": 8,
    "error": null
   },
   "workday:Motorola Solutions": {
@@ -426,11 +426,11 @@
    "error": "429 Client Error: Too Many Requests for url: https://motorolasolutions.wd5.myworkdayjobs.com/wday/cxs/motorolasolutions/"
   },
   "workday:Intel": {
-   "count": 22,
-   "error": null
+   "count": null,
+   "error": "429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
   },
   "pcsx:NVIDIA": {
-   "count": 329,
+   "count": 328,
    "error": null
   },
   "pcsx:Microsoft": {
@@ -450,11 +450,11 @@
    "error": null
   },
   "amazon": {
-   "count": 140,
+   "count": 141,
    "error": null
   },
   "elbit": {
-   "count": 569,
+   "count": 572,
    "error": null
   }
  }
