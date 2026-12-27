@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T00:54:43.025995+00:00",
+ "generated": "2026-12-27T10:20:20.292750+00:00",
  "sources": {
   "goozali": {
    "count": null,
@@ -22,11 +22,11 @@
    "error": null
   },
   "greenhouse:appsflyer": {
-   "count": 18,
+   "count": 17,
    "error": null
   },
   "greenhouse:riskified": {
-   "count": 20,
+   "count": 22,
    "error": null
   },
   "greenhouse:jfrog": {
@@ -38,7 +38,7 @@
    "error": null
   },
   "greenhouse:catonetworks": {
-   "count": 45,
+   "count": 44,
    "error": null
   },
   "greenhouse:forter": {
@@ -62,7 +62,7 @@
    "error": null
   },
   "greenhouse:transmitsecurity": {
-   "count": 5,
+   "count": 4,
    "error": null
   },
   "greenhouse:gongio": {
@@ -134,7 +134,7 @@
    "error": null
   },
   "greenhouse:scaleops": {
-   "count": 36,
+   "count": 39,
    "error": null
   },
   "greenhouse:nift": {
@@ -242,7 +242,7 @@
    "error": null
   },
   "ashby:monday.com": {
-   "count": 54,
+   "count": 53,
    "error": null
   },
   "ashby:Irregular": {
@@ -274,7 +274,7 @@
    "error": null
   },
   "ashby:wonderful": {
-   "count": 21,
+   "count": 20,
    "error": null
   },
   "ashby:pi-security": {
@@ -286,11 +286,11 @@
    "error": null
   },
   "smartrecruiters:Wix2": {
-   "count": 39,
+   "count": 40,
    "error": null
   },
   "smartrecruiters:CheckPointSoftwareTechnologies2": {
-   "count": 42,
+   "count": 40,
    "error": null
   },
   "smartrecruiters:kalturainc": {
@@ -314,7 +314,7 @@
    "error": null
   },
   "comeet:SolarEdge": {
-   "count": 34,
+   "count": 35,
    "error": null
   },
   "comeet:Cyera": {
@@ -322,7 +322,7 @@
    "error": null
   },
   "comeet:DriveNets": {
-   "count": 44,
+   "count": 42,
    "error": null
   },
   "comeet:Samsung": {
@@ -346,7 +346,7 @@
    "error": null
   },
   "comeet:ONE ZERO": {
-   "count": 19,
+   "count": 17,
    "error": null
   },
   "comeet:Ceva": {
@@ -382,11 +382,11 @@
    "error": null
   },
   "comeet:Upwind": {
-   "count": 21,
+   "count": 23,
    "error": null
   },
   "comeet:Nym Health": {
-   "count": 4,
+   "count": 3,
    "error": null
   },
   "recruitee:Aikido Security": {
@@ -422,8 +422,8 @@
    "error": null
   },
   "workday:Motorola Solutions": {
-   "count": 12,
-   "error": null
+   "count": null,
+   "error": "429 Client Error: Too Many Requests for url: https://motorolasolutions.wd5.myworkdayjobs.com/wday/cxs/motorolasolutions/"
   },
   "workday:Intel": {
    "count": null,
@@ -450,11 +450,11 @@
    "error": null
   },
   "amazon": {
-   "count": 141,
+   "count": 137,
    "error": null
   },
   "elbit": {
-   "count": 572,
+   "count": 577,
    "error": null
   }
  }
