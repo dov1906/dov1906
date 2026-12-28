@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-28T01:18:43.946084+00:00",
+ "generated": "2026-12-28T11:35:00.016483+00:00",
  "sources": {
   "goozali": {
    "count": null,
    "error": "HTTPError: 404 Client Error: Not Found for url: https://airtable.com/embed/appwewqLk7iUY4azc/shrQBuWjXd0YgPqV6"
   },
   "greenhouse:fireblocks": {
-   "count": 6,
+   "count": 5,
    "error": null
   },
   "greenhouse:orcasecurity": {
@@ -26,11 +26,11 @@
    "error": null
   },
   "greenhouse:riskified": {
-   "count": 22,
+   "count": 21,
    "error": null
   },
   "greenhouse:jfrog": {
-   "count": 20,
+   "count": 21,
    "error": null
   },
   "greenhouse:island": {
@@ -38,15 +38,15 @@
    "error": null
   },
   "greenhouse:catonetworks": {
-   "count": 45,
+   "count": 43,
    "error": null
   },
   "greenhouse:forter": {
-   "count": 4,
+   "count": 3,
    "error": null
   },
   "greenhouse:payoneer": {
-   "count": 25,
+   "count": 23,
    "error": null
   },
   "greenhouse:yotpo": {
@@ -58,11 +58,11 @@
    "error": null
   },
   "greenhouse:taboola": {
-   "count": 5,
+   "count": 6,
    "error": null
   },
   "greenhouse:transmitsecurity": {
-   "count": 4,
+   "count": 3,
    "error": null
   },
   "greenhouse:gongio": {
@@ -70,11 +70,11 @@
    "error": null
   },
   "greenhouse:sentinellabs": {
-   "count": 16,
+   "count": 15,
    "error": null
   },
   "greenhouse:saltsecurity": {
-   "count": 3,
+   "count": 2,
    "error": null
   },
   "greenhouse:apiiro": {
@@ -134,7 +134,7 @@
    "error": null
   },
   "greenhouse:scaleops": {
-   "count": 40,
+   "count": 41,
    "error": null
   },
   "greenhouse:nift": {
@@ -158,7 +158,7 @@
    "error": null
   },
   "greenhouse:wizinc": {
-   "count": 27,
+   "count": 26,
    "error": null
   },
   "greenhouse:tipaltisolutions": {
@@ -170,7 +170,7 @@
    "error": null
   },
   "greenhouse:nice": {
-   "count": 17,
+   "count": 16,
    "error": null
   },
   "greenhouse:rubrik": {
@@ -198,7 +198,7 @@
    "error": null
   },
   "greenhouse:safebreach": {
-   "count": 7,
+   "count": 8,
    "error": null
   },
   "greenhouse:daylightsecurity": {
@@ -218,7 +218,7 @@
    "error": null
   },
   "lever:walkme": {
-   "count": 9,
+   "count": 10,
    "error": null
   },
   "lever:Zadara": {
@@ -226,7 +226,7 @@
    "error": null
   },
   "lever:mobileye": {
-   "count": 38,
+   "count": 34,
    "error": null
   },
   "ashby:lemonade": {
@@ -242,7 +242,7 @@
    "error": null
   },
   "ashby:monday.com": {
-   "count": 53,
+   "count": 52,
    "error": null
   },
   "ashby:Irregular": {
@@ -286,11 +286,11 @@
    "error": null
   },
   "smartrecruiters:Wix2": {
-   "count": 40,
+   "count": 39,
    "error": null
   },
   "smartrecruiters:CheckPointSoftwareTechnologies2": {
-   "count": 40,
+   "count": 39,
    "error": null
   },
   "smartrecruiters:kalturainc": {
@@ -314,7 +314,7 @@
    "error": null
   },
   "comeet:SolarEdge": {
-   "count": 33,
+   "count": 34,
    "error": null
   },
   "comeet:Cyera": {
@@ -350,11 +350,11 @@
    "error": null
   },
   "comeet:Ceva": {
-   "count": 14,
+   "count": 16,
    "error": null
   },
   "comeet:Exodigo": {
-   "count": 7,
+   "count": 5,
    "error": null
   },
   "comeet:Claroty": {
@@ -410,31 +410,31 @@
    "error": null
   },
   "workday:Palo Alto Networks": {
-   "count": null,
-   "error": "429 Client Error: Too Many Requests for url: https://paloaltonetworks.wd5.myworkdayjobs.com/wday/cxs/paloaltonetworks/pa"
+   "count": 106,
+   "error": null
   },
   "workday:Cisco": {
-   "count": null,
-   "error": "429 Client Error: Too Many Requests for url: https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/jobs"
+   "count": 46,
+   "error": null
   },
   "workday:Salesforce": {
    "count": 8,
    "error": null
   },
   "workday:Motorola Solutions": {
-   "count": null,
-   "error": "429 Client Error: Too Many Requests for url: https://motorolasolutions.wd5.myworkdayjobs.com/wday/cxs/motorolasolutions/"
+   "count": 10,
+   "error": null
   },
   "workday:Intel": {
-   "count": null,
-   "error": "429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
+   "count": 20,
+   "error": null
   },
   "pcsx:NVIDIA": {
-   "count": 327,
+   "count": 323,
    "error": null
   },
   "pcsx:Microsoft": {
-   "count": 21,
+   "count": 17,
    "error": null
   },
   "pcsx:Qualcomm": {
@@ -450,11 +450,11 @@
    "error": null
   },
   "amazon": {
-   "count": 136,
+   "count": 134,
    "error": null
   },
   "elbit": {
-   "count": 580,
+   "count": 576,
    "error": null
   }
  }
