@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T10:20:20.292750+00:00",
+ "generated": "2026-12-28T01:18:43.946084+00:00",
  "sources": {
   "goozali": {
    "count": null,
@@ -30,7 +30,7 @@
    "error": null
   },
   "greenhouse:jfrog": {
-   "count": 21,
+   "count": 20,
    "error": null
   },
   "greenhouse:island": {
@@ -38,7 +38,7 @@
    "error": null
   },
   "greenhouse:catonetworks": {
-   "count": 44,
+   "count": 45,
    "error": null
   },
   "greenhouse:forter": {
@@ -46,7 +46,7 @@
    "error": null
   },
   "greenhouse:payoneer": {
-   "count": 24,
+   "count": 25,
    "error": null
   },
   "greenhouse:yotpo": {
@@ -134,7 +134,7 @@
    "error": null
   },
   "greenhouse:scaleops": {
-   "count": 39,
+   "count": 40,
    "error": null
   },
   "greenhouse:nift": {
@@ -154,11 +154,11 @@
    "error": null
   },
   "greenhouse:phasev": {
-   "count": 6,
+   "count": 5,
    "error": null
   },
   "greenhouse:wizinc": {
-   "count": 28,
+   "count": 27,
    "error": null
   },
   "greenhouse:tipaltisolutions": {
@@ -198,7 +198,7 @@
    "error": null
   },
   "greenhouse:safebreach": {
-   "count": 8,
+   "count": 7,
    "error": null
   },
   "greenhouse:daylightsecurity": {
@@ -214,11 +214,11 @@
    "error": null
   },
   "greenhouse:guidde": {
-   "count": 3,
+   "count": 2,
    "error": null
   },
   "lever:walkme": {
-   "count": 10,
+   "count": 9,
    "error": null
   },
   "lever:Zadara": {
@@ -234,7 +234,7 @@
    "error": null
   },
   "ashby:honeybook": {
-   "count": 8,
+   "count": 9,
    "error": null
   },
   "ashby:finout": {
@@ -282,7 +282,7 @@
    "error": null
   },
   "ashby:Melio-payments": {
-   "count": 7,
+   "count": 8,
    "error": null
   },
   "smartrecruiters:Wix2": {
@@ -314,7 +314,7 @@
    "error": null
   },
   "comeet:SolarEdge": {
-   "count": 35,
+   "count": 33,
    "error": null
   },
   "comeet:Cyera": {
@@ -322,7 +322,7 @@
    "error": null
   },
   "comeet:DriveNets": {
-   "count": 42,
+   "count": 40,
    "error": null
   },
   "comeet:Samsung": {
@@ -382,7 +382,7 @@
    "error": null
   },
   "comeet:Upwind": {
-   "count": 23,
+   "count": 24,
    "error": null
   },
   "comeet:Nym Health": {
@@ -398,7 +398,7 @@
    "error": null
   },
   "page:NoTraffic": {
-   "count": 25,
+   "count": 26,
    "error": null
   },
   "page:AI21 Labs": {
@@ -434,7 +434,7 @@
    "error": null
   },
   "pcsx:Microsoft": {
-   "count": 23,
+   "count": 21,
    "error": null
   },
   "pcsx:Qualcomm": {
@@ -442,7 +442,7 @@
    "error": null
   },
   "pcsx:PayPal": {
-   "count": 2,
+   "count": 1,
    "error": null
   },
   "millennium": {
@@ -450,11 +450,11 @@
    "error": null
   },
   "amazon": {
-   "count": 137,
+   "count": 136,
    "error": null
   },
   "elbit": {
-   "count": 577,
+   "count": 580,
    "error": null
   }
  }
