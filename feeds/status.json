@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T11:35:00.016483+00:00",
+ "generated": "2026-12-29T03:45:03.947918+00:00",
  "sources": {
   "goozali": {
    "count": null,
@@ -22,7 +22,7 @@
    "error": null
   },
   "greenhouse:appsflyer": {
-   "count": 17,
+   "count": 16,
    "error": null
   },
   "greenhouse:riskified": {
@@ -38,7 +38,7 @@
    "error": null
   },
   "greenhouse:catonetworks": {
-   "count": 43,
+   "count": 44,
    "error": null
   },
   "greenhouse:forter": {
@@ -170,7 +170,7 @@
    "error": null
   },
   "greenhouse:nice": {
-   "count": 16,
+   "count": 17,
    "error": null
   },
   "greenhouse:rubrik": {
@@ -198,7 +198,7 @@
    "error": null
   },
   "greenhouse:safebreach": {
-   "count": 8,
+   "count": 6,
    "error": null
   },
   "greenhouse:daylightsecurity": {
@@ -206,7 +206,7 @@
    "error": null
   },
   "greenhouse:unframe": {
-   "count": 5,
+   "count": 6,
    "error": null
   },
   "greenhouse:hemispheric": {
@@ -238,11 +238,11 @@
    "error": null
   },
   "ashby:finout": {
-   "count": 2,
+   "count": 3,
    "error": null
   },
   "ashby:monday.com": {
-   "count": 52,
+   "count": 49,
    "error": null
   },
   "ashby:Irregular": {
@@ -250,7 +250,7 @@
    "error": null
   },
   "ashby:snyk": {
-   "count": 1,
+   "count": 0,
    "error": null
   },
   "ashby:sisense": {
@@ -266,11 +266,11 @@
    "error": null
   },
   "ashby:stigg": {
-   "count": 1,
+   "count": 0,
    "error": null
   },
   "ashby:nexxen": {
-   "count": 10,
+   "count": 11,
    "error": null
   },
   "ashby:wonderful": {
@@ -286,11 +286,11 @@
    "error": null
   },
   "smartrecruiters:Wix2": {
-   "count": 39,
+   "count": 38,
    "error": null
   },
   "smartrecruiters:CheckPointSoftwareTechnologies2": {
-   "count": 39,
+   "count": 40,
    "error": null
   },
   "smartrecruiters:kalturainc": {
@@ -310,19 +310,19 @@
    "error": null
   },
   "comeet:Rapyd": {
-   "count": 7,
+   "count": 8,
    "error": null
   },
   "comeet:SolarEdge": {
-   "count": 34,
+   "count": 35,
    "error": null
   },
   "comeet:Cyera": {
-   "count": 28,
+   "count": 27,
    "error": null
   },
   "comeet:DriveNets": {
-   "count": 40,
+   "count": 41,
    "error": null
   },
   "comeet:Samsung": {
@@ -334,7 +334,7 @@
    "error": null
   },
   "comeet:Kaltura": {
-   "count": 12,
+   "count": 13,
    "error": null
   },
   "comeet:VAST Data": {
@@ -342,11 +342,11 @@
    "error": null
   },
   "comeet:Kela Technologies": {
-   "count": 30,
+   "count": 29,
    "error": null
   },
   "comeet:ONE ZERO": {
-   "count": 17,
+   "count": 18,
    "error": null
   },
   "comeet:Ceva": {
@@ -354,11 +354,11 @@
    "error": null
   },
   "comeet:Exodigo": {
-   "count": 5,
+   "count": 4,
    "error": null
   },
   "comeet:Claroty": {
-   "count": 13,
+   "count": 12,
    "error": null
   },
   "comeet:BioCatch": {
@@ -366,7 +366,7 @@
    "error": null
   },
   "comeet:Zero Networks": {
-   "count": 11,
+   "count": 10,
    "error": null
   },
   "comeet:Riverside": {
@@ -398,7 +398,7 @@
    "error": null
   },
   "page:NoTraffic": {
-   "count": 26,
+   "count": 27,
    "error": null
   },
   "page:AI21 Labs": {
@@ -410,27 +410,27 @@
    "error": null
   },
   "workday:Palo Alto Networks": {
-   "count": 106,
-   "error": null
+   "count": null,
+   "error": "429 Client Error: Too Many Requests for url: https://paloaltonetworks.wd5.myworkdayjobs.com/wday/cxs/paloaltonetworks/pa"
   },
   "workday:Cisco": {
-   "count": 46,
-   "error": null
+   "count": null,
+   "error": "429 Client Error: Too Many Requests for url: https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/jobs"
   },
   "workday:Salesforce": {
-   "count": 8,
+   "count": 7,
    "error": null
   },
   "workday:Motorola Solutions": {
-   "count": 10,
-   "error": null
+   "count": null,
+   "error": "429 Client Error: Too Many Requests for url: https://motorolasolutions.wd5.myworkdayjobs.com/wday/cxs/motorolasolutions/"
   },
   "workday:Intel": {
-   "count": 20,
-   "error": null
+   "count": null,
+   "error": "429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
   },
   "pcsx:NVIDIA": {
-   "count": 323,
+   "count": 318,
    "error": null
   },
   "pcsx:Microsoft": {
@@ -446,15 +446,15 @@
    "error": null
   },
   "millennium": {
-   "count": 3,
+   "count": 5,
    "error": null
   },
   "amazon": {
-   "count": 134,
+   "count": 132,
    "error": null
   },
   "elbit": {
-   "count": 576,
+   "count": 578,
    "error": null
   }
  }
