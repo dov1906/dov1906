@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T03:45:03.947918+00:00",
- "count": 2297,
+ "generated": "2026-12-29T11:01:23.974072+00:00",
+ "count": 2339,
  "jobs": [
   {
    "source": "Greenhouse",
@@ -82,15 +82,6 @@
    "url": "https://www.axonius.com/company/careers/open-jobs?gh_jid=7886132003",
    "posted": "2026-12-07",
    "id": "gh-7886132003"
-  },
-  {
-   "source": "Greenhouse",
-   "company": "axonius",
-   "title": "Senior AI Product Manager",
-   "location": "Tel Aviv, Israel",
-   "url": "https://www.axonius.com/company/careers/open-jobs?gh_jid=8044523003",
-   "posted": "2026-11-04",
-   "id": "gh-8044523003"
   },
   {
    "source": "Greenhouse",
@@ -268,18 +259,18 @@
    "company": "appsflyer",
    "title": "Senior Product Manager",
    "location": "Herzliya",
-   "url": "https://careers.appsflyer.com/jobs/position/8985231002?gh_jid=8985231002",
-   "posted": "2026-12-14",
-   "id": "gh-8985231002"
+   "url": "https://careers.appsflyer.com/jobs/position/8938973002?gh_jid=8938973002",
+   "posted": "2026-11-12",
+   "id": "gh-8938973002"
   },
   {
    "source": "Greenhouse",
    "company": "appsflyer",
    "title": "Senior Product Manager",
    "location": "Herzliya",
-   "url": "https://careers.appsflyer.com/jobs/position/8938973002?gh_jid=8938973002",
-   "posted": "2026-11-12",
-   "id": "gh-8938973002"
+   "url": "https://careers.appsflyer.com/jobs/position/8985231002?gh_jid=8985231002",
+   "posted": "2026-12-14",
+   "id": "gh-8985231002"
   },
   {
    "source": "Greenhouse",
@@ -581,6 +572,15 @@
   {
    "source": "Greenhouse",
    "company": "jfrog",
+   "title": "Enterprise Account Executive - Defense Sector",
+   "location": "Tel Aviv/ Netanya, Israel",
+   "url": "https://join.jfrog.com/job/?job=8516933&gh_jid=8516933",
+   "posted": "2026-12-29",
+   "id": "gh-8516933"
+  },
+  {
+   "source": "Greenhouse",
+   "company": "jfrog",
    "title": "Revenue Enablement Manager",
    "location": "Tel Aviv/ Netanya, Israel",
    "url": "https://join.jfrog.com/job/?job=8175114&gh_jid=8175114",
@@ -665,7 +665,7 @@
    "title": "Talent Acquisition Coordinator",
    "location": "Israel",
    "url": "https://join.jfrog.com/job/?job=8401886&gh_jid=8401886",
-   "posted": "2026-12-28",
+   "posted": "2026-12-29",
    "id": "gh-8401886"
   },
   {
@@ -997,9 +997,9 @@
    "company": "catonetworks",
    "title": "Software Engineer",
    "location": "Tel Aviv District, Israel",
-   "url": "https://www.catonetworks.com/careers/careers-post/5030360101?gh_jid=5030360101",
+   "url": "https://www.catonetworks.com/careers/careers-post/5036503101?gh_jid=5036503101",
    "posted": "2026-11-24",
-   "id": "gh-5030360101"
+   "id": "gh-5036503101"
   },
   {
    "source": "Greenhouse",
@@ -1015,18 +1015,18 @@
    "company": "catonetworks",
    "title": "Software Engineer",
    "location": "Tel Aviv District, Israel",
-   "url": "https://www.catonetworks.com/careers/careers-post/5036503101?gh_jid=5036503101",
+   "url": "https://www.catonetworks.com/careers/careers-post/5030362101?gh_jid=5030362101",
    "posted": "2026-11-24",
-   "id": "gh-5036503101"
+   "id": "gh-5030362101"
   },
   {
    "source": "Greenhouse",
    "company": "catonetworks",
    "title": "Software Engineer",
    "location": "Tel Aviv District, Israel",
-   "url": "https://www.catonetworks.com/careers/careers-post/5030362101?gh_jid=5030362101",
+   "url": "https://www.catonetworks.com/careers/careers-post/5030360101?gh_jid=5030360101",
    "posted": "2026-11-24",
-   "id": "gh-5030362101"
+   "id": "gh-5030360101"
   },
   {
    "source": "Greenhouse",
@@ -1069,15 +1069,6 @@
    "company": "catonetworks",
    "title": "SW Engineer",
    "location": "Tel Aviv District, Israel",
-   "url": "https://www.catonetworks.com/careers/careers-post/5058079101?gh_jid=5058079101",
-   "posted": "2026-12-13",
-   "id": "gh-5058079101"
-  },
-  {
-   "source": "Greenhouse",
-   "company": "catonetworks",
-   "title": "SW Engineer",
-   "location": "Tel Aviv District, Israel",
    "url": "https://www.catonetworks.com/careers/careers-post/5058066101?gh_jid=5058066101",
    "posted": "2026-12-13",
    "id": "gh-5058066101"
@@ -1085,10 +1076,19 @@
   {
    "source": "Greenhouse",
    "company": "catonetworks",
+   "title": "SW Engineer",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.catonetworks.com/careers/careers-post/5058079101?gh_jid=5058079101",
+   "posted": "2026-12-13",
+   "id": "gh-5058079101"
+  },
+  {
+   "source": "Greenhouse",
+   "company": "catonetworks",
    "title": "Talent Acquisition Partner - Temporary",
    "location": "Tel Aviv District, Israel",
    "url": "https://www.catonetworks.com/careers/careers-post/4650566101?gh_jid=4650566101",
-   "posted": "2026-12-28",
+   "posted": "2026-12-29",
    "id": "gh-4650566101"
   },
   {
@@ -1153,6 +1153,15 @@
    "url": "https://www.payoneer.com/careers/position/8416431/?gh_jid=8416431",
    "posted": "2026-12-01",
    "id": "gh-8416431"
+  },
+  {
+   "source": "Greenhouse",
+   "company": "payoneer",
+   "title": "Cyber Engineer",
+   "location": "Herzliya, Tel Aviv District, Israel",
+   "url": "https://www.payoneer.com/careers/position/8508789/?gh_jid=8508789",
+   "posted": "2026-12-29",
+   "id": "gh-8508789"
   },
   {
    "source": "Greenhouse",
@@ -1528,18 +1537,18 @@
    "company": "taboola",
    "title": "Senior Product Manager",
    "location": "Tel Aviv, Israel",
-   "url": "https://www.taboola.com/careers/job/8278521?gh_jid=8278521",
-   "posted": "2026-12-06",
-   "id": "gh-8278521"
+   "url": "https://www.taboola.com/careers/job/8273430?gh_jid=8273430",
+   "posted": "2026-10-26",
+   "id": "gh-8273430"
   },
   {
    "source": "Greenhouse",
    "company": "taboola",
    "title": "Senior Product Manager",
    "location": "Tel Aviv, Israel",
-   "url": "https://www.taboola.com/careers/job/8273430?gh_jid=8273430",
-   "posted": "2026-10-26",
-   "id": "gh-8273430"
+   "url": "https://www.taboola.com/careers/job/8278521?gh_jid=8278521",
+   "posted": "2026-12-06",
+   "id": "gh-8278521"
   },
   {
    "source": "Greenhouse",
@@ -1571,11 +1580,11 @@
   {
    "source": "Greenhouse",
    "company": "transmitsecurity",
-   "title": "Senior Backend Engineer- Data Platform",
+   "title": "Senior Full Stack Engineer",
    "location": "Tel Aviv-Yafo, Gush Dan, Israel",
-   "url": "https://www.transmitsecurity.com/about/careers/job?gh_jid=8533933002",
-   "posted": "2026-12-27",
-   "id": "gh-8533933002"
+   "url": "https://www.transmitsecurity.com/about/careers/job?gh_jid=8957962002",
+   "posted": "2026-12-29",
+   "id": "gh-8957962002"
   },
   {
    "source": "Greenhouse",
@@ -1717,18 +1726,18 @@
    "company": "sentinellabs",
    "title": "Staff Data Scientist",
    "location": "Israel",
-   "url": "https://www.sentinelone.com/jobs/?gh_jid=8206876003",
-   "posted": "2026-12-10",
-   "id": "gh-8206876003"
+   "url": "https://www.sentinelone.com/jobs/?gh_jid=8038775003",
+   "posted": "2026-12-21",
+   "id": "gh-8038775003"
   },
   {
    "source": "Greenhouse",
    "company": "sentinellabs",
    "title": "Staff Data Scientist",
    "location": "Israel",
-   "url": "https://www.sentinelone.com/jobs/?gh_jid=8038775003",
-   "posted": "2026-12-21",
-   "id": "gh-8038775003"
+   "url": "https://www.sentinelone.com/jobs/?gh_jid=8206876003",
+   "posted": "2026-12-10",
+   "id": "gh-8206876003"
   },
   {
    "source": "Greenhouse",
@@ -1745,7 +1754,7 @@
    "title": "Staff Product Manager – EDR",
    "location": "Israel",
    "url": "https://www.sentinelone.com/jobs/?gh_jid=7959696003",
-   "posted": "2026-12-10",
+   "posted": "2026-12-29",
    "id": "gh-7959696003"
   },
   {
@@ -2186,7 +2195,7 @@
    "title": "Backend Platform Team Leader",
    "location": "Ramat Gan (Hybrid)",
    "url": "https://www.nanit.com/pages/careers?gh_jid=6217971004",
-   "posted": "2026-10-06",
+   "posted": "2026-12-29",
    "id": "gh-6217971004"
   },
   {
@@ -2647,15 +2656,6 @@
    "url": "https://connecteam.com/careers/6304125004?gh_jid=6304125004",
    "posted": "2026-12-24",
    "id": "gh-6304125004"
-  },
-  {
-   "source": "Greenhouse",
-   "company": "connecteam",
-   "title": "Full Stack Engineer",
-   "location": "Tel Aviv District, Israel",
-   "url": "https://connecteam.com/careers/6227866004?gh_jid=6227866004",
-   "posted": "2026-12-15",
-   "id": "gh-6227866004"
   },
   {
    "source": "Greenhouse",
@@ -3652,18 +3652,18 @@
    "company": "stripe",
    "title": "Large User Sales Managers, Platform Partnerships",
    "location": "New York, NY; Chicago, IL or San Francisco, CA",
-   "url": "https://stripe.com/jobs/search?gh_jid=8209647",
+   "url": "https://stripe.com/jobs/search?gh_jid=8368638",
    "posted": "2026-12-15",
-   "id": "gh-8209647"
+   "id": "gh-8368638"
   },
   {
    "source": "Greenhouse",
    "company": "stripe",
    "title": "Large User Sales Managers, Platform Partnerships",
    "location": "New York, NY; Chicago, IL or San Francisco, CA",
-   "url": "https://stripe.com/jobs/search?gh_jid=8368638",
+   "url": "https://stripe.com/jobs/search?gh_jid=8209647",
    "posted": "2026-12-15",
-   "id": "gh-8368638"
+   "id": "gh-8209647"
   },
   {
    "source": "Greenhouse",
@@ -3760,18 +3760,18 @@
    "company": "samsara",
    "title": "Manager, Mid Market (Central)",
    "location": "Remote - IL; Remote - TX",
-   "url": "https://www.samsara.com/company/careers/roles/8132379?gh_jid=8132379",
+   "url": "https://www.samsara.com/company/careers/roles/8325448?gh_jid=8325448",
    "posted": "2026-12-07",
-   "id": "gh-8132379"
+   "id": "gh-8325448"
   },
   {
    "source": "Greenhouse",
    "company": "samsara",
    "title": "Manager, Mid Market (Central)",
    "location": "Remote - IL; Remote - TX",
-   "url": "https://www.samsara.com/company/careers/roles/8325448?gh_jid=8325448",
+   "url": "https://www.samsara.com/company/careers/roles/8132379?gh_jid=8132379",
    "posted": "2026-12-07",
-   "id": "gh-8325448"
+   "id": "gh-8132379"
   },
   {
    "source": "Greenhouse",
@@ -4478,6 +4478,15 @@
   {
    "source": "Lever",
    "company": "mobileye",
+   "title": "Deep Learning Algorithm Developer - SUN",
+   "location": "Ramat Gan, Israel",
+   "url": "https://jobs.eu.lever.co/mobileye/48bc6d00-8668-41e4-803d-22fe7c74fcf8",
+   "posted": "2026-10-28",
+   "id": "lv-mobileye-48bc6d00-8668-41e4-803d-22fe7c74fcf8"
+  },
+  {
+   "source": "Lever",
+   "company": "mobileye",
    "title": "Deep Learning Algorithm Engineer – Sensing Group (Temporary Position)",
    "location": "Jerusalem, Israel",
    "url": "https://jobs.eu.lever.co/mobileye/a5f9e2a7-0642-4bfd-8d00-25730788a521",
@@ -4550,6 +4559,33 @@
   {
    "source": "Lever",
    "company": "mobileye",
+   "title": "IT Procurement and Budget Coordinator",
+   "location": "Jerusalem, Israel",
+   "url": "https://jobs.eu.lever.co/mobileye/a72f52ff-0e16-48dc-893b-a45e62c4a443",
+   "posted": "2026-12-02",
+   "id": "lv-mobileye-a72f52ff-0e16-48dc-893b-a45e62c4a443"
+  },
+  {
+   "source": "Lever",
+   "company": "mobileye",
+   "title": "IT Procurement and Budget Coordinator",
+   "location": "Petah Tikva, Israel",
+   "url": "https://jobs.eu.lever.co/mobileye/dcc325d9-39cb-4c8d-bd60-7accbd60e891",
+   "posted": "2026-12-09",
+   "id": "lv-mobileye-dcc325d9-39cb-4c8d-bd60-7accbd60e891"
+  },
+  {
+   "source": "Lever",
+   "company": "mobileye",
+   "title": "IT Procurement and Budget Coordinator",
+   "location": "Tel-Aviv, Israel",
+   "url": "https://jobs.eu.lever.co/mobileye/ead24f46-ca30-46ff-bd04-2f19489cd7fd",
+   "posted": "2026-12-02",
+   "id": "lv-mobileye-ead24f46-ca30-46ff-bd04-2f19489cd7fd"
+  },
+  {
+   "source": "Lever",
+   "company": "mobileye",
    "title": "Junior DFT Engineer",
    "location": "Haifa, Israel",
    "url": "https://jobs.eu.lever.co/mobileye/618a3df6-c072-4688-b518-bd9bef588a88",
@@ -4591,6 +4627,15 @@
    "url": "https://jobs.eu.lever.co/mobileye/83eaec09-649e-4ea6-b6c8-ace482eb2f59",
    "posted": "2026-07-30",
    "id": "lv-mobileye-83eaec09-649e-4ea6-b6c8-ace482eb2f59"
+  },
+  {
+   "source": "Lever",
+   "company": "mobileye",
+   "title": "Production Worker",
+   "location": "Jerusalem, Israel",
+   "url": "https://jobs.eu.lever.co/mobileye/9d4bd6c6-0545-46d9-ae8e-9cac047c5063",
+   "posted": "2026-11-23",
+   "id": "lv-mobileye-9d4bd6c6-0545-46d9-ae8e-9cac047c5063"
   },
   {
    "source": "Lever",
@@ -4811,7 +4856,7 @@
   {
    "source": "Ashby",
    "company": "lemonade",
-   "title": "IT Manager, AI Ops",
+   "title": "Senior Manager, IT & AI Ops",
    "location": "TLV",
    "url": "https://jobs.ashbyhq.com/Lemonade/e65d37ac-b4be-4709-b631-d6be8516984d",
    "posted": "2026-08-18",
@@ -5005,6 +5050,15 @@
    "url": "https://jobs.ashbyhq.com/finout/56c911c4-8e50-408e-8754-0643a27f9a8f",
    "posted": "2026-12-28",
    "id": "ab-finout-56c911c4-8e50-408e-8754-0643a27f9a8f"
+  },
+  {
+   "source": "Ashby",
+   "company": "monday.com",
+   "title": "Talent Acquisition Partner",
+   "location": "Tel Aviv",
+   "url": "https://jobs.ashbyhq.com/monday.com/7f83500a-9ee1-4247-bc11-d4a8908e409e",
+   "posted": "2026-12-29",
+   "id": "ab-monday.com-7f83500a-9ee1-4247-bc11-d4a8908e409e"
   },
   {
    "source": "Ashby",
@@ -6386,11 +6440,20 @@
   {
    "source": "SmartRecruiters",
    "company": "CheckPointSoftwareTechnologies2",
-   "title": "Software Developer - Cloud Network Security",
+   "title": "Technical Customer Success Manager, Digital Touch",
    "location": "Tel Aviv-Yafo, il israel",
-   "url": "https://jobs.smartrecruiters.com/CheckPointSoftwareTechnologies2/744000169135487",
-   "posted": "2026-12-28",
-   "id": "sr-CheckPointSoftwareTechnologies2-744000169135487"
+   "url": "https://jobs.smartrecruiters.com/CheckPointSoftwareTechnologies2/744000169195889",
+   "posted": "2026-12-29",
+   "id": "sr-CheckPointSoftwareTechnologies2-744000169195889"
+  },
+  {
+   "source": "SmartRecruiters",
+   "company": "CheckPointSoftwareTechnologies2",
+   "title": "Full Stack Tech Lead",
+   "location": "Tel Aviv-Yafo, il israel",
+   "url": "https://jobs.smartrecruiters.com/CheckPointSoftwareTechnologies2/744000169195219",
+   "posted": "2026-12-29",
+   "id": "sr-CheckPointSoftwareTechnologies2-744000169195219"
   },
   {
    "source": "SmartRecruiters",
@@ -6463,15 +6526,6 @@
    "url": "https://jobs.smartrecruiters.com/CheckPointSoftwareTechnologies2/744000168253720",
    "posted": "2026-12-21",
    "id": "sr-CheckPointSoftwareTechnologies2-744000168253720"
-  },
-  {
-   "source": "SmartRecruiters",
-   "company": "CheckPointSoftwareTechnologies2",
-   "title": "Customer Success Manager, Digital Touch",
-   "location": "Tel Aviv-Yafo, il israel",
-   "url": "https://jobs.smartrecruiters.com/CheckPointSoftwareTechnologies2/744000168042669",
-   "posted": "2026-12-20",
-   "id": "sr-CheckPointSoftwareTechnologies2-744000168042669"
   },
   {
    "source": "SmartRecruiters",
@@ -6611,15 +6665,6 @@
   {
    "source": "SmartRecruiters",
    "company": "CheckPointSoftwareTechnologies2",
-   "title": "DevOps Team Leader – CI & Developer Experience",
-   "location": "Tel Aviv-Yafo, il israel",
-   "url": "https://jobs.smartrecruiters.com/CheckPointSoftwareTechnologies2/744000162287619",
-   "posted": "2026-11-18",
-   "id": "sr-CheckPointSoftwareTechnologies2-744000162287619"
-  },
-  {
-   "source": "SmartRecruiters",
-   "company": "CheckPointSoftwareTechnologies2",
    "title": "ThreatCloud AI web security group manager",
    "location": "Tel Aviv-Yafo, il israel",
    "url": "https://jobs.smartrecruiters.com/CheckPointSoftwareTechnologies2/744000162285619",
@@ -6652,15 +6697,6 @@
    "url": "https://jobs.smartrecruiters.com/CheckPointSoftwareTechnologies2/744000159978464",
    "posted": "2026-11-05",
    "id": "sr-CheckPointSoftwareTechnologies2-744000159978464"
-  },
-  {
-   "source": "SmartRecruiters",
-   "company": "CheckPointSoftwareTechnologies2",
-   "title": "Full Stack Tech Lead",
-   "location": "Tel Aviv-Yafo, il israel",
-   "url": "https://jobs.smartrecruiters.com/CheckPointSoftwareTechnologies2/744000158968369",
-   "posted": "2026-11-01",
-   "id": "sr-CheckPointSoftwareTechnologies2-744000158968369"
   },
   {
    "source": "SmartRecruiters",
@@ -6830,7 +6866,7 @@
    "title": "FP&A Analyst",
    "location": "Tel Aviv, Tel Aviv-Yafo Israel",
    "url": "https://www.comeet.com/jobs/fiverr/60.002/fpa-analyst/EC.26F",
-   "posted": "2026-12-28",
+   "posted": "2026-12-29",
    "id": "cm-EC.26F"
   },
   {
@@ -6848,7 +6884,7 @@
    "title": "Knowledge and Training Specialist",
    "location": "Tel Aviv, Tel Aviv-Yafo Israel",
    "url": "https://www.comeet.com/jobs/fiverr/60.002/knowledge-and-training-specialist/7E.275",
-   "posted": "2026-12-28",
+   "posted": "2026-12-29",
    "id": "cm-7E.275"
   },
   {
@@ -6893,7 +6929,7 @@
    "title": "Director of Revenue Assurance",
    "location": "Tel Aviv, Israel, Tel Aviv Israel",
    "url": "https://www.comeet.com/jobs/rapyd/73.00E/director-of-revenue-assurance/22.77B",
-   "posted": "2026-12-28",
+   "posted": "2026-12-29",
    "id": "cm-22.77B"
   },
   {
@@ -6929,7 +6965,7 @@
    "title": "SecOps Specialist",
    "location": "Tel Aviv, Israel, Tel Aviv Israel",
    "url": "https://www.comeet.com/jobs/rapyd/73.00E/secops-specialist/C8.67B",
-   "posted": "2026-12-28",
+   "posted": "2026-12-29",
    "id": "cm-C8.67B"
   },
   {
@@ -6947,7 +6983,7 @@
    "title": "Analog Chip Designer",
    "location": "Maskit I - Herzliya, Herzliya Israel",
    "url": "https://www.comeet.com/jobs/SolarEdge/71.00A/analog-chip-designer/22.A6A",
-   "posted": "2026-12-28",
+   "posted": "2026-12-29",
    "id": "cm-22.A6A"
   },
   {
@@ -6956,7 +6992,7 @@
    "title": "Analog Chip Designer - Student Position",
    "location": "Maskit I - Herzliya, Herzliya Israel",
    "url": "https://www.comeet.com/jobs/SolarEdge/71.00A/analog-chip-designer---student-position/F1.770",
-   "posted": "2026-12-28",
+   "posted": "2026-12-29",
    "id": "cm-F1.770"
   },
   {
@@ -6976,6 +7012,15 @@
    "url": "https://www.comeet.com/jobs/SolarEdge/71.00A/ate-hw-engineer/3A.674",
    "posted": "2026-12-28",
    "id": "cm-3A.674"
+  },
+  {
+   "source": "Comeet",
+   "company": "SolarEdge",
+   "title": "ATE Mechanical Engineer",
+   "location": "Maskit B - Herzliya, Herzliya Israel",
+   "url": "https://www.comeet.com/jobs/SolarEdge/71.00A/ate-mechanical-engineer/52.77F",
+   "posted": "2026-12-29",
+   "id": "cm-52.77F"
   },
   {
    "source": "Comeet",
@@ -7052,6 +7097,15 @@
   {
    "source": "Comeet",
    "company": "SolarEdge",
+   "title": "Finance Business Partner, FP&A",
+   "location": "Maskit E - Herzliya, Herzliya Israel",
+   "url": "https://www.comeet.com/jobs/SolarEdge/71.00A/finance-business-partner-fpa/C8.77F",
+   "posted": "2026-12-29",
+   "id": "cm-C8.77F"
+  },
+  {
+   "source": "Comeet",
+   "company": "SolarEdge",
    "title": "Hardware Engineer",
    "location": "Hamada 1, Herzliya, Herzliya Israel",
    "url": "https://www.comeet.com/jobs/SolarEdge/71.00A/hardware-engineer/A1.361",
@@ -7082,7 +7136,7 @@
    "title": "Integration Engineer",
    "location": "Modi'in, Modi'in Israel",
    "url": "https://www.comeet.com/jobs/SolarEdge/71.00A/integration-engineer/11.770",
-   "posted": "2026-12-27",
+   "posted": "2026-12-29",
    "id": "cm-11.770"
   },
   {
@@ -7100,7 +7154,7 @@
    "title": "Junior C# Software Developer",
    "location": "Maskit B - Herzliya, Herzliya Israel",
    "url": "https://www.comeet.com/jobs/SolarEdge/71.00A/junior-c-software-developer/25.272",
-   "posted": "2026-12-27",
+   "posted": "2026-12-29",
    "id": "cm-25.272"
   },
   {
@@ -7109,7 +7163,7 @@
    "title": "Junior Hardware Engineer",
    "location": "Modi'in, Modi'in Israel",
    "url": "https://www.comeet.com/jobs/SolarEdge/71.00A/junior-hardware-engineer/30.672",
-   "posted": "2026-12-27",
+   "posted": "2026-12-29",
    "id": "cm-30.672"
   },
   {
@@ -7228,15 +7282,6 @@
    "url": "https://www.comeet.com/jobs/SolarEdge/71.00A/technical-service-engineer---tier-3/7A.671",
    "posted": "2026-12-28",
    "id": "cm-7A.671"
-  },
-  {
-   "source": "Comeet",
-   "company": "SolarEdge",
-   "title": "Technical Service Specialist - Tier 1",
-   "location": "Maskit A - Herzliya, Herzliya Israel",
-   "url": "https://www.comeet.com/jobs/SolarEdge/71.00A/technical-service-specialist---tier-1/7B.761",
-   "posted": "2026-12-20",
-   "id": "cm-7B.761"
   },
   {
    "source": "Comeet",
@@ -7442,7 +7487,7 @@
    "title": "Senior Product Manager",
    "location": "Tel Aviv, Tel Aviv-Yafo Israel",
    "url": "https://www.comeet.com/jobs/cyera/17.008/senior-product-manager/A5.865",
-   "posted": "2026-12-28",
+   "posted": "2026-12-29",
    "id": "cm-A5.865"
   },
   {
@@ -7523,7 +7568,7 @@
    "title": "Business Applications Project Manager",
    "location": "Raanana, Israel, Raanana Israel",
    "url": "https://www.comeet.com/jobs/drivenets/72.006/business-applications-project-manager/34.57B",
-   "posted": "2026-12-28",
+   "posted": "2026-12-29",
    "id": "cm-34.57B"
   },
   {
@@ -7696,6 +7741,15 @@
    "url": "https://www.comeet.com/jobs/drivenets/72.006/senior-ai-platform-software-engineer/3F.57D",
    "posted": "2026-12-28",
    "id": "cm-3F.57D"
+  },
+  {
+   "source": "Comeet",
+   "company": "DriveNets",
+   "title": "Senior AIOps Engineer",
+   "location": "Tel Aviv- Tozeret Haaretz, Tel Aviv Israel",
+   "url": "https://www.comeet.com/jobs/drivenets/72.006/senior-aiops-engineer/B3.67C",
+   "posted": "2026-12-29",
+   "id": "cm-B3.67C"
   },
   {
    "source": "Comeet",
@@ -8081,7 +8135,7 @@
    "title": "AI Professional Services Engineer",
    "location": "Israel, Bnei Brak Israel",
    "url": "https://www.comeet.com/jobs/kaltura/E2.00D/ai-professional-services-engineer/96.37A",
-   "posted": "2026-12-28",
+   "posted": "2026-12-29",
    "id": "cm-96.37A"
   },
   {
@@ -8126,7 +8180,7 @@
    "title": "IL Education Sector Lead & Enterprise Account Manager",
    "location": "Israel, Bnei Brak Israel",
    "url": "https://www.comeet.com/jobs/kaltura/E2.00D/il-education-sector-lead--enterprise-account-manager/25.571",
-   "posted": "2026-12-28",
+   "posted": "2026-12-29",
    "id": "cm-25.571"
   },
   {
@@ -8180,7 +8234,7 @@
    "title": "Technical Trainer",
    "location": "Israel, Bnei Brak Israel",
    "url": "https://www.comeet.com/jobs/kaltura/E2.00D/technical-trainer/4F.478",
-   "posted": "2026-12-28",
+   "posted": "2026-12-29",
    "id": "cm-4F.478"
   },
   {
@@ -8258,6 +8312,15 @@
   {
    "source": "Comeet",
    "company": "VAST Data",
+   "title": "General Application – Top Talent",
+   "location": "Israel - Tel Aviv, Tel Aviv-Yafo Israel",
+   "url": "https://www.comeet.com/jobs/vastdata/43.001/general-application--top-talent/48.779",
+   "posted": "2026-12-29",
+   "id": "cm-48.779"
+  },
+  {
+   "source": "Comeet",
+   "company": "VAST Data",
    "title": "Graduate QA Automation Engineer",
    "location": "Israel - Haifa, Haifa Israel",
    "url": "https://www.comeet.com/jobs/vastdata/43.001/graduate-qa-automation-engineer/8F.946",
@@ -8303,10 +8366,10 @@
   {
    "source": "Comeet",
    "company": "VAST Data",
-   "title": "Office & Welfare Admin (Student / Temp)",
+   "title": "Office Operations & Administrative Support (Student / Temp)",
    "location": "Israel - Tel Aviv, Tel Aviv-Yafo Israel",
-   "url": "https://www.comeet.com/jobs/vastdata/43.001/office--welfare-admin-student--temp/DB.47F",
-   "posted": "2026-11-23",
+   "url": "https://www.comeet.com/jobs/vastdata/43.001/office-operations--administrative-support-student--temp/DB.47F",
+   "posted": "2026-12-29",
    "id": "cm-DB.47F"
   },
   {
@@ -8801,7 +8864,7 @@
    "title": "Technical Instructor",
    "location": "Tel aviv, Tel Aviv-Yafo Israel",
    "url": "https://www.comeet.com/jobs/kelatechnologies/2A.007/technical-instructor/38.57B",
-   "posted": "2026-12-27",
+   "posted": "2026-12-29",
    "id": "cm-38.57B"
   },
   {
@@ -8828,7 +8891,7 @@
    "title": "Backend Team Lead - Securities Trading",
    "location": "Tel-Aviv, Tel Aviv-Yafo Israel",
    "url": "https://www.comeet.com/jobs/onezerobank/36.00A/backend-team-lead---securities-trading/F5.77C",
-   "posted": "2026-12-28",
+   "posted": "2026-12-29",
    "id": "cm-F5.77C"
   },
   {
@@ -8837,7 +8900,7 @@
    "title": "CISO",
    "location": "Tel-Aviv, Tel Aviv-Yafo Israel",
    "url": "https://www.comeet.com/jobs/onezerobank/36.00A/ciso/69.677",
-   "posted": "2026-12-28",
+   "posted": "2026-12-29",
    "id": "cm-69.677"
   },
   {
@@ -8846,7 +8909,7 @@
    "title": "Core Backend Engineering Team Leader",
    "location": "Tel-Aviv, Tel Aviv-Yafo Israel",
    "url": "https://www.comeet.com/jobs/onezerobank/36.00A/core-backend-engineering-team-leader/D8.572",
-   "posted": "2026-12-28",
+   "posted": "2026-12-29",
    "id": "cm-D8.572"
   },
   {
@@ -8855,7 +8918,7 @@
    "title": "Cyber Architecture Manager",
    "location": "Tel-Aviv, Tel Aviv-Yafo Israel",
    "url": "https://www.comeet.com/jobs/onezerobank/36.00A/cyber-architecture-manager/F8.670",
-   "posted": "2026-12-28",
+   "posted": "2026-12-29",
    "id": "cm-F8.670"
   },
   {
@@ -8870,19 +8933,10 @@
   {
    "source": "Comeet",
    "company": "ONE ZERO",
-   "title": "Marketing Automation & GTM Specialist",
-   "location": "Tel-Aviv, Tel Aviv-Yafo Israel",
-   "url": "https://www.comeet.com/jobs/onezerobank/36.00A/marketing-automation--gtm-specialist/2B.47D",
-   "posted": "2026-12-28",
-   "id": "cm-2B.47D"
-  },
-  {
-   "source": "Comeet",
-   "company": "ONE ZERO",
    "title": "Pension Consultant",
    "location": "Tel-Aviv, Tel Aviv-Yafo Israel",
    "url": "https://www.comeet.com/jobs/onezerobank/36.00A/pension-consultant/99.951",
-   "posted": "2026-12-28",
+   "posted": "2026-12-29",
    "id": "cm-99.951"
   },
   {
@@ -8900,7 +8954,7 @@
    "title": "Principal AI Engineer",
    "location": "Tel-Aviv, Tel Aviv-Yafo Israel",
    "url": "https://www.comeet.com/jobs/onezerobank/36.00A/principal-ai-engineer/6F.571",
-   "posted": "2026-12-28",
+   "posted": "2026-12-29",
    "id": "cm-6F.571"
   },
   {
@@ -8909,7 +8963,7 @@
    "title": "Securities Front Office",
    "location": "Tel-Aviv, Tel Aviv-Yafo Israel",
    "url": "https://www.comeet.com/jobs/onezerobank/36.00A/securities-front-office/E9.E44",
-   "posted": "2026-12-28",
+   "posted": "2026-12-29",
    "id": "cm-E9.E44"
   },
   {
@@ -8927,7 +8981,7 @@
    "title": "Strategic Partnerships Specialist",
    "location": "Tel-Aviv, Tel Aviv-Yafo Israel",
    "url": "https://www.comeet.com/jobs/onezerobank/36.00A/strategic-partnerships-specialist/8D.679",
-   "posted": "2026-12-28",
+   "posted": "2026-12-29",
    "id": "cm-8D.679"
   },
   {
@@ -8936,7 +8990,7 @@
    "title": "TechOps Team Leader",
    "location": "Tel-Aviv, Tel Aviv-Yafo Israel",
    "url": "https://www.comeet.com/jobs/onezerobank/36.00A/techops-team-leader/11.77D",
-   "posted": "2026-12-28",
+   "posted": "2026-12-29",
    "id": "cm-11.77D"
   },
   {
@@ -8945,7 +8999,7 @@
    "title": "בנקאי/ת פרטי/ת",
    "location": "Tel-Aviv, Tel Aviv-Yafo Israel",
    "url": "https://www.comeet.com/jobs/onezerobank/36.00A/None/72.150",
-   "posted": "2026-12-27",
+   "posted": "2026-12-29",
    "id": "cm-72.150"
   },
   {
@@ -8954,7 +9008,7 @@
    "title": "נציג/ת אקטיבציה",
    "location": "Tel-Aviv, Tel Aviv-Yafo Israel",
    "url": "https://www.comeet.com/jobs/onezerobank/36.00A/None/38.770",
-   "posted": "2026-12-28",
+   "posted": "2026-12-29",
    "id": "cm-38.770"
   },
   {
@@ -8972,7 +9026,7 @@
    "title": "סוחר.ת ניירות ערך",
    "location": "Tel-Aviv, Tel Aviv-Yafo Israel",
    "url": "https://www.comeet.com/jobs/onezerobank/36.00A/_--/57.051",
-   "posted": "2026-12-28",
+   "posted": "2026-12-29",
    "id": "cm-57.051"
   },
   {
@@ -8990,7 +9044,7 @@
    "title": "C++ Software Engineer - AI & DSP Processor Simulators",
    "location": "Ra'anana, Israel (IL), Ra'anana Israel",
    "url": "https://www.comeet.com/jobs/ceva/76.005/c-software-engineer---ai--dsp-processor-simulators/3D.17E",
-   "posted": "2026-12-28",
+   "posted": "2026-12-29",
    "id": "cm-3D.17E"
   },
   {
@@ -9017,7 +9071,7 @@
    "title": "Communication System Team Leader",
    "location": "Ra'anana, Israel (IL), Ra'anana Israel",
    "url": "https://www.comeet.com/jobs/ceva/76.005/communication-system-team-leader/0A.E66",
-   "posted": "2026-12-23",
+   "posted": "2026-12-29",
    "id": "cm-0A.E66"
   },
   {
@@ -9053,7 +9107,7 @@
    "title": "Emulation & CAD Team Leader",
    "location": "Ra'anana, Israel (IL), Ra'anana Israel",
    "url": "https://www.comeet.com/jobs/ceva/76.005/emulation--cad-team-leader/EF.47F",
-   "posted": "2026-12-24",
+   "posted": "2026-12-29",
    "id": "cm-EF.47F"
   },
   {
@@ -9080,17 +9134,8 @@
    "title": "Senior VLSI Design Engineer",
    "location": "Ra'anana, Israel (IL), Ra'anana Israel",
    "url": "https://www.comeet.com/jobs/ceva/76.005/senior-vlsi-design-engineer/05.47C",
-   "posted": "2026-12-28",
+   "posted": "2026-12-29",
    "id": "cm-05.47C"
-  },
-  {
-   "source": "Comeet",
-   "company": "Ceva",
-   "title": "Simulator Team Leader",
-   "location": "Ra'anana, Israel (IL), Ra'anana Israel",
-   "url": "https://www.comeet.com/jobs/ceva/76.005/simulator-team-leader/A4.471",
-   "posted": "2026-12-28",
-   "id": "cm-A4.471"
   },
   {
    "source": "Comeet",
@@ -9152,7 +9197,7 @@
    "title": "Senior Full Stack Engineer",
    "location": "Tel Aviv, Israel, Tel Aviv-Yafo Israel",
    "url": "https://www.comeet.com/jobs/exodigo/89.005/senior-full-stack-engineer/94.573",
-   "posted": "2026-12-07",
+   "posted": "2026-12-29",
    "id": "cm-94.573"
   },
   {
@@ -9215,7 +9260,7 @@
    "title": "Security Data Analyst",
    "location": "Israel, Tel Aviv Israel",
    "url": "https://www.comeet.com/jobs/Claroty/F2.004/security-data-analyst/EA.471",
-   "posted": "2026-12-28",
+   "posted": "2026-12-29",
    "id": "cm-EA.471"
   },
   {
@@ -9224,7 +9269,7 @@
    "title": "Senior Product Manager",
    "location": "Israel, Tel Aviv Israel",
    "url": "https://www.comeet.com/jobs/Claroty/F2.004/senior-product-manager/0A.57D",
-   "posted": "2026-12-27",
+   "posted": "2026-12-29",
    "id": "cm-0A.57D"
   },
   {
@@ -9287,7 +9332,7 @@
    "title": "IT Team Lead",
    "location": "Israel - TLV, Tel Aviv-Yafo Israel",
    "url": "https://www.comeet.com/jobs/biocatch/03.00E/it-team-lead/F6.B6E",
-   "posted": "2026-12-28",
+   "posted": "2026-12-29",
    "id": "cm-F6.B6E"
   },
   {
@@ -9305,7 +9350,7 @@
    "title": "Senior AI & Software Infra Engineer",
    "location": "Israel - TLV, Tel Aviv-Yafo Israel",
    "url": "https://www.comeet.com/jobs/biocatch/03.00E/senior-ai--software-infra-engineer/32.F6C",
-   "posted": "2026-12-26",
+   "posted": "2026-12-29",
    "id": "cm-32.F6C"
   },
   {
@@ -9440,7 +9485,7 @@
    "title": "Security Data  Analyst",
    "location": "Ramat Gan, Israel, Ramat Gan Israel",
    "url": "https://www.comeet.com/jobs/zeronetworks/39.00F/security-data--analyst/49.F42",
-   "posted": "2026-12-28",
+   "posted": "2026-12-29",
    "id": "cm-49.F42"
   },
   {
@@ -9449,7 +9494,7 @@
    "title": "Senior Data Analyst",
    "location": "Ramat Gan, Israel, Ramat Gan Israel",
    "url": "https://www.comeet.com/jobs/zeronetworks/39.00F/senior-data-analyst/67.F5E",
-   "posted": "2026-12-28",
+   "posted": "2026-12-29",
    "id": "cm-67.F5E"
   },
   {
@@ -9476,7 +9521,7 @@
    "title": "Backend Platform Engineer",
    "location": "Israel, Tel Aviv-Yafo Israel",
    "url": "https://www.comeet.com/jobs/riverside/66.009/backend-platform-engineer/3E.576",
-   "posted": "2026-12-28",
+   "posted": "2026-12-29",
    "id": "cm-3E.576"
   },
   {
@@ -9494,7 +9539,7 @@
    "title": "Chief Information Security Officer (CISO)",
    "location": "Israel, Tel Aviv-Yafo Israel",
    "url": "https://www.comeet.com/jobs/riverside/66.009/chief-information-security-officer-ciso/00.67D",
-   "posted": "2026-12-28",
+   "posted": "2026-12-29",
    "id": "cm-00.67D"
   },
   {
@@ -9521,7 +9566,7 @@
    "title": "GTM Engineer",
    "location": "Israel, Tel Aviv-Yafo Israel",
    "url": "https://www.comeet.com/jobs/riverside/66.009/gtm-engineer/06.77A",
-   "posted": "2026-12-28",
+   "posted": "2026-12-29",
    "id": "cm-06.77A"
   },
   {
@@ -9593,7 +9638,7 @@
    "title": "SecOps IR Engineer",
    "location": "Tel Aviv, Tel Aviv-Yafo Israel",
    "url": "https://www.comeet.com/jobs/island/09.00A/secops-ir-engineer/A9.86B",
-   "posted": "2026-12-28",
+   "posted": "2026-12-29",
    "id": "cm-A9.86B"
   },
   {
@@ -9692,7 +9737,7 @@
    "title": "Product Marketing Manager",
    "location": "careers, Giv'atayim Israel",
    "url": "https://www.comeet.com/jobs/imagen-ai/78.00F/product-marketing-manager/B6.47E",
-   "posted": "2026-12-28",
+   "posted": "2026-12-29",
    "id": "cm-B6.47E"
   },
   {
@@ -9710,7 +9755,7 @@
    "title": "AI & Threats Engineering",
    "location": "Tel Aviv, Ramat Gan Israel",
    "url": "https://www.comeet.com/jobs/upwind/49.004/ai--threats-engineering/D8.674",
-   "posted": "2026-12-27",
+   "posted": "2026-12-29",
    "id": "cm-D8.674"
   },
   {
@@ -9728,7 +9773,7 @@
    "title": "Applied Scientist",
    "location": "Tel Aviv, Ramat Gan Israel",
    "url": "https://www.comeet.com/jobs/upwind/49.004/applied-scientist/19.57C",
-   "posted": "2026-12-28",
+   "posted": "2026-12-29",
    "id": "cm-19.57C"
   },
   {
@@ -9773,7 +9818,7 @@
    "title": "Customer Success Manager",
    "location": "Tel Aviv, Ramat Gan Israel",
    "url": "https://www.comeet.com/jobs/upwind/49.004/customer-success-manager/CA.266",
-   "posted": "2026-12-24",
+   "posted": "2026-12-29",
    "id": "cm-CA.266"
   },
   {
@@ -9788,19 +9833,10 @@
   {
    "source": "Comeet",
    "company": "Upwind",
-   "title": "Full Stack Engineer",
-   "location": "Tel Aviv, Ramat Gan Israel",
-   "url": "https://www.comeet.com/jobs/upwind/49.004/full-stack-engineer/8F.570",
-   "posted": "2026-12-28",
-   "id": "cm-8F.570"
-  },
-  {
-   "source": "Comeet",
-   "company": "Upwind",
    "title": "Junior Software Engineer, Platforms",
    "location": "Tel Aviv, Ramat Gan Israel",
    "url": "https://www.comeet.com/jobs/upwind/49.004/junior-software-engineer-platforms/1F.574",
-   "posted": "2026-12-28",
+   "posted": "2026-12-29",
    "id": "cm-1F.574"
   },
   {
@@ -9845,7 +9881,7 @@
    "title": "Security Engineer",
    "location": "Tel Aviv, Ramat Gan Israel",
    "url": "https://www.comeet.com/jobs/upwind/49.004/security-engineer/37.77D",
-   "posted": "2026-12-27",
+   "posted": "2026-12-29",
    "id": "cm-37.77D"
   },
   {
@@ -9890,7 +9926,7 @@
    "title": "Technical Support Engineer",
    "location": "Tel Aviv, Ramat Gan Israel",
    "url": "https://www.comeet.com/jobs/upwind/49.004/technical-support-engineer/68.47E",
-   "posted": "2026-12-28",
+   "posted": "2026-12-29",
    "id": "cm-68.47E"
   },
   {
@@ -9899,7 +9935,7 @@
    "title": "Technical Writer",
    "location": "Tel Aviv, Ramat Gan Israel",
    "url": "https://www.comeet.com/jobs/upwind/49.004/technical-writer/BF.477",
-   "posted": "2026-12-28",
+   "posted": "2026-12-29",
    "id": "cm-BF.477"
   },
   {
@@ -10391,6 +10427,15 @@
   {
    "source": "PaloAlto",
    "company": "Palo Alto Networks",
+   "title": "Senior Principal Principal Senior Engineer Cortex Cloud",
+   "location": "tel aviv, Israel",
+   "url": "https://jobs.paloaltonetworks.com/en/job/tel-aviv/senior-principal-principal-senior-engineer-cortex-cloud/47263/105197678640",
+   "posted": "",
+   "id": "pan-105197678640"
+  },
+  {
+   "source": "PaloAlto",
+   "company": "Palo Alto Networks",
    "title": "Principal Senior Security Researcher Cortex Agentix",
    "location": "tel aviv, Israel",
    "url": "https://jobs.paloaltonetworks.com/en/job/tel-aviv/principal-senior-security-researcher-cortex-agentix/47263/100258979184",
@@ -10515,373 +10560,310 @@
    "id": "pan-101311779744"
   },
   {
-   "source": "PaloAlto",
-   "company": "Palo Alto Networks",
-   "title": "Staff Engineer Software Discovery And Context",
-   "location": "petah tikva, Israel",
-   "url": "https://jobs.paloaltonetworks.com/en/job/petah-tikva/staff-engineer-software-discovery-and-context/47263/104927365520",
-   "posted": "",
-   "id": "pan-104927365520"
-  },
-  {
    "source": "Workday",
-   "company": "Palo Alto Networks",
-   "title": "Principal/Senior Security Researcher (Cortex - AgentiX)",
-   "location": "Office   Israel   Tel Aviv Office   Israel   Tel Aviv",
-   "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---Israel---Tel-Aviv/Principal-Security-Researcher--Cortex---AgentiX-_JR-021307",
-   "posted": "2026-12-29",
-   "id": "wd-paloaltonetworks-JR-021307"
-  },
-  {
-   "source": "Workday",
-   "company": "Palo Alto Networks",
-   "title": "Senior/Principal Engineer, Cross Platform Agent (Cortex)",
-   "location": "Office   Israel   Tel Aviv Office   Israel   Tel Aviv",
-   "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---Israel---Tel-Aviv/Senior-Principal-Engineer--Cross-Platform-Agent--Cortex-_JR-025732",
-   "posted": "2026-12-29",
-   "id": "wd-paloaltonetworks-JR-025732"
-  },
-  {
-   "source": "Workday",
-   "company": "Palo Alto Networks",
-   "title": "Security Operations Specialist",
-   "location": "Office   Israel   Petach Tikva Office   Israel   Petach Tikva",
-   "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---Israel---Petach-Tikva/Security-Operations-Specialist_JR-025726",
-   "posted": "2026-12-29",
-   "id": "wd-paloaltonetworks-JR-025726"
-  },
-  {
-   "source": "Workday",
-   "company": "Palo Alto Networks",
-   "title": "Senior Full-Stack Engineer (Prisma Browser)",
-   "location": "Office   Israel   Tel Aviv Office   Israel   Tel Aviv",
-   "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---Israel---Tel-Aviv/Senior-Full-Stack-Engineer--Prisma-Browser-_JR-025522",
-   "posted": "2026-12-29",
-   "id": "wd-paloaltonetworks-JR-025522"
-  },
-  {
-   "source": "Workday",
-   "company": "Palo Alto Networks",
-   "title": "AI Transformation Enablement Lead",
-   "location": "Office   Israel   Tel Aviv Office   Israel   Tel Aviv",
-   "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---Israel---Tel-Aviv/AI-Transformation-Enablement-Lead_JR-024866-1",
-   "posted": "2026-12-29",
-   "id": "wd-paloaltonetworks-JR-024866"
-  },
-  {
-   "source": "Workday",
-   "company": "Palo Alto Networks",
-   "title": "Director Software Engineering - Secure Cloud Access (Idira- Be'er Sheva)",
-   "location": "Office   Israel   Be'er Sheva Office   Israel   Beer Sheva",
-   "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---Israel---Beer-Sheva/Director-Software-Engineering---Secure-Cloud-Access--Idira--B7--_JR-023899",
-   "posted": "2026-12-29",
-   "id": "wd-paloaltonetworks-JR-023899"
-  },
-  {
-   "source": "Workday",
-   "company": "Palo Alto Networks",
-   "title": "Senior/Principal Cloud Posture Security Researcher - Identity, Data & AI (Cortex Cloud)",
-   "location": "2 Locations Office   Israel   Tel Aviv",
-   "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---Israel---Tel-Aviv/Senior-Principal-Cloud-Posture-Security-Researcher---Identity--Data---AI--Cortex-Cloud-_JR-025979-1",
+   "company": "Cisco",
+   "title": "Senior Mechanical Engineer",
+   "location": "Caesarea, Israel Caesarea Israel",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Caesarea-Israel/Senior-Mechanical-Engineer_2032365-1",
    "posted": "2026-12-28",
-   "id": "wd-paloaltonetworks-JR-025979"
+   "id": "wd-cisco-2032365"
   },
   {
    "source": "Workday",
-   "company": "Palo Alto Networks",
-   "title": "Distinguished Security Researcher (Cortex)",
-   "location": "Office   Israel   Tel Aviv Office   Israel   Tel Aviv",
-   "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---Israel---Tel-Aviv/Distinguished-Security-Researcher--Cortex-_JR-025521",
-   "posted": "2026-12-25",
-   "id": "wd-paloaltonetworks-JR-025521"
+   "company": "Cisco",
+   "title": "Customer Experience Manager",
+   "location": "5 Locations Tel Aviv Yafo Israel",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Tel-Aviv-Yafo-Israel/Customer-Experience-Manager_2033711",
+   "posted": "2026-12-26",
+   "id": "wd-cisco-2033711"
   },
   {
    "source": "Workday",
-   "company": "Palo Alto Networks",
-   "title": "Sr Staff Backend Software Engineer (Cortex Cloud)",
-   "location": "Office   Israel   Tel Aviv Office   Israel   Tel Aviv",
-   "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---Israel---Tel-Aviv/Sr-Staff-Backend-Software-Engineer--Cortex-Cloud-_JR-023476",
-   "posted": "2026-12-25",
-   "id": "wd-paloaltonetworks-JR-023476"
-  },
-  {
-   "source": "Workday",
-   "company": "Palo Alto Networks",
-   "title": "Principal Software Engineer (CORTEX - AI SOC Agents)",
-   "location": "Office   Israel   Tel Aviv Office   Israel   Tel Aviv",
-   "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---Israel---Tel-Aviv/Principal-Software-Engineer--CORTEX---AI-SOC-Agents-_JR-025611",
-   "posted": "2026-12-25",
-   "id": "wd-paloaltonetworks-JR-025611"
-  },
-  {
-   "source": "Workday",
-   "company": "Palo Alto Networks",
-   "title": "Senior / Principal Angular Frontend Engineer (Cortex Platform - AgentiX)",
-   "location": "Office   Israel   Tel Aviv Office   Israel   Tel Aviv",
-   "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---Israel---Tel-Aviv/Senior---Principal-Angular-Frontend-Engineer--Cortex-Platform---AgentiX-_JR-025907-1",
-   "posted": "2026-12-24",
-   "id": "wd-paloaltonetworks-JR-025907"
-  },
-  {
-   "source": "Workday",
-   "company": "Palo Alto Networks",
-   "title": "Senior Staff Software Engineer (Session Monitoring - Idira)",
-   "location": "Office   Israel   Petach Tikva Office   Israel   Petach Tikva",
-   "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---Israel---Petach-Tikva/Senior-Staff-Software-Engineer--Session-Monitoring---Idira-_JR-025833",
-   "posted": "2026-12-24",
-   "id": "wd-paloaltonetworks-JR-025833"
-  },
-  {
-   "source": "Workday",
-   "company": "Palo Alto Networks",
-   "title": "Frontend  Engineering Manager - Cortex Platform(Core)",
-   "location": "Office   Israel   Tel Aviv Office   Israel   Tel Aviv",
-   "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---Israel---Tel-Aviv/Frontend--Engineering-Manager---Cortex-Platform-Core-_JR-025125",
-   "posted": "2026-12-24",
-   "id": "wd-paloaltonetworks-JR-025125"
-  },
-  {
-   "source": "Workday",
-   "company": "Palo Alto Networks",
-   "title": "Senior Software Engineer - Data Pipelines (Cortex)",
-   "location": "Office   Israel   Tel Aviv Office   Israel   Tel Aviv",
-   "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---Israel---Tel-Aviv/Senior-Software-Engineer---Data-Pipelines--Cortex-_JR-022570",
-   "posted": "2026-12-23",
-   "id": "wd-paloaltonetworks-JR-022570"
-  },
-  {
-   "source": "Workday",
-   "company": "Palo Alto Networks",
-   "title": "Principal Software Engineer - Human & Agentic Database Access (Idira)",
-   "location": "Office   Israel   Petach Tikva Office   Israel   Petach Tikva",
-   "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---Israel---Petach-Tikva/Principal-Software-Engineer-for-SaaS--SIA-for-Databases---Idira_JR-022741",
-   "posted": "2026-12-23",
-   "id": "wd-paloaltonetworks-JR-022741"
-  },
-  {
-   "source": "Workday",
-   "company": "Palo Alto Networks",
-   "title": "Senior Software Engineer- Threat Hunting Platform (Unit 42)",
-   "location": "Office   Israel   Tel Aviv Office   Israel   Tel Aviv",
-   "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---Israel---Tel-Aviv/Senior-Software-Engineer--Threat-Hunting-Platform--Unit-42-_JR-025377",
-   "posted": "2026-12-23",
-   "id": "wd-paloaltonetworks-JR-025377"
-  },
-  {
-   "source": "Workday",
-   "company": "Palo Alto Networks",
-   "title": "Senior Statutory Compliance & Payables Specialist",
-   "location": "Office   Israel   Tel Aviv Office   Israel   Tel Aviv",
-   "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---Israel---Tel-Aviv/Senior-Statutory-Compliance---Payables-Specialist_JR-025565",
+   "company": "Cisco",
+   "title": "Engineering Program Manager",
+   "location": "Caesarea, Israel Caesarea Israel",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Caesarea-Israel/Engineering-Program-Manager_2034550",
    "posted": "2026-12-22",
-   "id": "wd-paloaltonetworks-JR-025565"
+   "id": "wd-cisco-2034550"
   },
   {
    "source": "Workday",
-   "company": "Palo Alto Networks",
-   "title": "Senior Product Manager – AI SOC",
-   "location": "Office   Israel   Tel Aviv Office   Israel   Tel Aviv",
-   "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---Israel---Tel-Aviv/Senior-Product-Manager---AI-SOC_JR-025413",
+   "company": "Cisco",
+   "title": "HW ASIC Post-Silicon Technical Lead",
+   "location": "Caesarea, Israel Caesarea Israel",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Caesarea-Israel/Electrical-Post-Silicon-Characterization---Validation-Engineer_2029416",
    "posted": "2026-12-22",
-   "id": "wd-paloaltonetworks-JR-025413"
+   "id": "wd-cisco-2029416"
   },
   {
    "source": "Workday",
-   "company": "Palo Alto Networks",
-   "title": "Senior Staff Data Scientist",
-   "location": "2 Locations Office   Israel   Petach Tikva",
-   "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---Israel---Petach-Tikva/Senior-Staff-Data-Scientist_JR-025719",
+   "company": "Cisco",
+   "title": "Customer Experience - Splunk Customer Success Technical Lead - Security",
+   "location": "Tel Aviv Yafo, Israel Tel Aviv Yafo Israel",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Tel-Aviv-Yafo-Israel/Customer-Experience-Customer-Success-Technical-Leader_2028703",
    "posted": "2026-12-22",
-   "id": "wd-paloaltonetworks-JR-025719"
+   "id": "wd-cisco-2028703"
   },
   {
    "source": "Workday",
-   "company": "Palo Alto Networks",
-   "title": "Principal Product Manager- Agentic Browser (PB)",
-   "location": "Office   Israel   Tel Aviv Office   Israel   Tel Aviv",
-   "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---Israel---Tel-Aviv/Principal-Product-Manager--Agentic-Browser--PB-_JR-023339",
-   "posted": "2026-12-21",
-   "id": "wd-paloaltonetworks-JR-023339"
-  },
-  {
-   "source": "Workday",
-   "company": "Palo Alto Networks",
-   "title": "Senior Product Manager - Detection & Response (Cortex XDR)",
-   "location": "Office   Israel   Tel Aviv Office   Israel   Tel Aviv",
-   "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---Israel---Tel-Aviv/Senior-Product-Manager---Detection---Response--Cortex-XDR-_JR-025404",
-   "posted": "2026-12-21",
-   "id": "wd-paloaltonetworks-JR-025404"
-  },
-  {
-   "source": "Workday",
-   "company": "Palo Alto Networks",
-   "title": "Senior Staff Software Engineer (Secrets Manager SAAS)",
-   "location": "Office   Israel   Petach Tikva Office   Israel   Petach Tikva",
-   "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---Israel---Petach-Tikva/Sr-Staff-Engineer-Software_JR-021196",
-   "posted": "2026-12-18",
-   "id": "wd-paloaltonetworks-JR-021196"
-  },
-  {
-   "source": "Workday",
-   "company": "Palo Alto Networks",
-   "title": "Senior Staff Security Researcher (Dark Phoenix-Idira Labs)",
-   "location": "Office   Israel   Petach Tikva Office   Israel   Petach Tikva",
-   "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---Israel---Petach-Tikva/Senior-Staff-Security-Researcher--Dark-Phoenix-Idira-Labs-_JR-025017",
-   "posted": "2026-12-17",
-   "id": "wd-paloaltonetworks-JR-025017"
-  },
-  {
-   "source": "Workday",
-   "company": "Palo Alto Networks",
-   "title": "Manager, SW Engineering (PACE - Idira)",
-   "location": "Office   Israel   Petach Tikva Office   Israel   Petach Tikva",
-   "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---Israel---Petach-Tikva/Manager--SW-Engineering--PACE---Idira-_JR-025543",
-   "posted": "2026-12-16",
-   "id": "wd-paloaltonetworks-JR-025543"
-  },
-  {
-   "source": "Workday",
-   "company": "Palo Alto Networks",
-   "title": "Senior Principal DevOps Engineer (Cortex)",
-   "location": "Office   Israel   Tel Aviv Office   Israel   Tel Aviv",
-   "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---Israel---Tel-Aviv/Senior-DevOps-Engineer--Cortex-Cloud-_JR-020201",
-   "posted": "2026-12-16",
-   "id": "wd-paloaltonetworks-JR-020201"
-  },
-  {
-   "source": "Workday",
-   "company": "Palo Alto Networks",
-   "title": "Sr. Technical Product Engineer (Cortex Agentic Endpoint Security)",
-   "location": "Office   Israel   Tel Aviv Office   Israel   Tel Aviv",
-   "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---Israel---Tel-Aviv/Sr-Technical-Product-Engineer--Cortex-Agentic-Endpoint-Security-_JR-024875-1",
+   "company": "Cisco",
+   "title": "ASIC Engineer- ETR- Israel",
+   "location": "Tel Aviv Yafo, Israel Tel Aviv Yafo Israel",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Tel-Aviv-Yafo-Israel/ASIC-Engineer--ETR--Israel_2034525",
    "posted": "2026-12-14",
-   "id": "wd-paloaltonetworks-JR-024875"
+   "id": "wd-cisco-2034525"
   },
   {
    "source": "Workday",
-   "company": "Palo Alto Networks",
-   "title": "Principal QA Architect (Secrets Hub)",
-   "location": "Office   Israel   Petach Tikva Office   Israel   Petach Tikva",
-   "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---Israel---Petach-Tikva/Principal-QA-Architect--Secrets-Hub-_JR-025144-1",
-   "posted": "2026-12-13",
-   "id": "wd-paloaltonetworks-JR-025144"
+   "company": "Cisco",
+   "title": "DFT Design Verification Team Lead",
+   "location": "2 Locations Tel Aviv Yafo Israel",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Tel-Aviv-Yafo-Israel/DV-DFT-Engineer_2014936",
+   "posted": "2026-12-06",
+   "id": "wd-cisco-2014936"
   },
   {
    "source": "Workday",
-   "company": "Palo Alto Networks",
-   "title": "Principal Software Engineer (Secure Agentic AI)",
-   "location": "Office   Israel   Petach Tikva Office   Israel   Petach Tikva",
-   "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---Israel---Petach-Tikva/Principal-Software-Engineer--Secure-Agentic-AI-_JR-024873",
-   "posted": "2026-12-13",
-   "id": "wd-paloaltonetworks-JR-024873"
+   "company": "Cisco",
+   "title": "Senior C++ Software Engineer",
+   "location": "Caesarea, Israel Caesarea Israel",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Caesarea-Israel/Senior-C---Software-Engineer_2023689",
+   "posted": "2026-11-28",
+   "id": "wd-cisco-2023689"
   },
   {
    "source": "Workday",
-   "company": "Palo Alto Networks",
-   "title": "Senior Staff AI Software Engineer (CORA AI- Agentic Platform)",
-   "location": "Office   Israel   Petach Tikva Office   Israel   Petach Tikva",
-   "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---Israel---Petach-Tikva/Senior-Staff-AI-Software-Engineer--CORA-AI--Agentic-Platform-_JR-022169",
-   "posted": "2026-12-11",
-   "id": "wd-paloaltonetworks-JR-022169"
+   "company": "Cisco",
+   "title": "Splunk Solutions Engineer - Israel",
+   "location": "South Netanya, Israel South Netanya Israel",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/South-Netanya-Israel/Splunk-Solutions-Engineer---Israel_2030848",
+   "posted": "2026-11-28",
+   "id": "wd-cisco-2030848"
   },
   {
    "source": "Workday",
-   "company": "Palo Alto Networks",
-   "title": "Staff DevOps Engineer (Secrets Manager)",
-   "location": "Office   Israel   Petach Tikva Office   Israel   Petach Tikva",
-   "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---Israel---Petach-Tikva/Staff-DevOps-Engineer--Secrets-Manager-_JR-025240",
-   "posted": "2026-12-11",
-   "id": "wd-paloaltonetworks-JR-025240"
+   "company": "Cisco",
+   "title": "PCB Power Engineer- Cisco Silicon One",
+   "location": "Caesarea, Israel Caesarea Israel",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Caesarea-Israel/Power-Engineer--Cisco-Silicon-One_2029942",
+   "posted": "2026-11-28",
+   "id": "wd-cisco-2029942"
   },
   {
    "source": "Workday",
-   "company": "Palo Alto Networks",
-   "title": "Senior Staff Software Engineer (Secrets Manager SAAS)",
-   "location": "Office   Israel   Petach Tikva Office   Israel   Petach Tikva",
-   "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---Israel---Petach-Tikva/Senior-Staff-Software-Engineer--Secrets-Manager-SAAS-_JR-025535",
-   "posted": "2026-12-11",
-   "id": "wd-paloaltonetworks-JR-025535"
+   "company": "Cisco",
+   "title": "Senior PCB Power  Engineer",
+   "location": "Caesarea, Israel Caesarea Israel",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Caesarea-Israel/Senior-Power-Engineer--Cisco-Silicon-One_2029941",
+   "posted": "2026-11-28",
+   "id": "wd-cisco-2029941"
   },
   {
    "source": "Workday",
-   "company": "Palo Alto Networks",
-   "title": "Principal/Senior Windows Engineer (Prisma Access)",
-   "location": "Office   Israel   Tel Aviv Office   Israel   Tel Aviv",
-   "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---Israel---Tel-Aviv/Principal-Senior-Windows-Engineer--Prisma-Access-_JR-025068",
-   "posted": "2026-12-10",
-   "id": "wd-paloaltonetworks-JR-025068"
+   "company": "Cisco",
+   "title": "Software Engineer – System QA",
+   "location": "Caesarea, Israel Caesarea Israel",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Caesarea-Israel/Software-Engineer---System-QA_2031507",
+   "posted": "2026-11-28",
+   "id": "wd-cisco-2031507"
   },
   {
    "source": "Workday",
-   "company": "Palo Alto Networks",
-   "title": "Regional Sales Manager - High Tech.",
-   "location": "Office   Israel   Tel Aviv Office   Israel   Tel Aviv",
-   "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---Israel---Tel-Aviv/Regional-Sales-Manager---High-Tech_JR-025207",
-   "posted": "2026-12-10",
-   "id": "wd-paloaltonetworks-JR-025207"
+   "company": "Cisco",
+   "title": "Software Team Lead – System QA",
+   "location": "Caesarea, Israel Caesarea Israel",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Caesarea-Israel/Software-Team-Lead---System-QA_2032233",
+   "posted": "2026-11-28",
+   "id": "wd-cisco-2032233"
   },
   {
    "source": "Workday",
-   "company": "Palo Alto Networks",
-   "title": "Senior Staff Cloud Security Engineer (InfoSec Cloud Security)",
-   "location": "Office   Israel   Tel Aviv Office   Israel   Tel Aviv",
-   "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---Israel---Tel-Aviv/Senior-Staff-Cloud-Security-Engineer--InfoSec-Cloud-Security-_JR-024828-1",
-   "posted": "2026-12-10",
-   "id": "wd-paloaltonetworks-JR-024828"
+   "company": "Cisco",
+   "title": "Junior Software Engineer - ETR- Israel",
+   "location": "2 Locations Caesarea Israel",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Caesarea-Israel/Junior-Software-Engineer---ETR--Israel_2031073",
+   "posted": "2026-11-28",
+   "id": "wd-cisco-2031073"
   },
   {
    "source": "Workday",
-   "company": "Palo Alto Networks",
-   "title": "Principal/ Senior Backend Engineer - Data Classification",
-   "location": "Office   Israel   Tel Aviv Office   Israel   Tel Aviv",
-   "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---Israel---Tel-Aviv/Senior-Backend-Engineer---Data-Classification_JR-019543",
-   "posted": "2026-12-09",
-   "id": "wd-paloaltonetworks-JR-019543"
+   "company": "Cisco",
+   "title": "Junior System QA Engineer- ETR- Israel",
+   "location": "Caesarea, Israel Caesarea Israel",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Caesarea-Israel/Junior-System-QA-Engineer--ETR--Israel_2032722",
+   "posted": "2026-11-28",
+   "id": "wd-cisco-2032722"
   },
   {
    "source": "Workday",
-   "company": "Palo Alto Networks",
-   "title": "Senior Staff Full Stack Engineer (CORA AI - Agentic Platform)",
-   "location": "Office   Israel   Petach Tikva Office   Israel   Petach Tikva",
-   "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---Israel---Petach-Tikva/Senior-Staff-Full-Stack-Engineer--CORA-AI---Agentic-Platform-_JR-025248",
-   "posted": "2026-12-09",
-   "id": "wd-paloaltonetworks-JR-025248"
+   "company": "Cisco",
+   "title": "Hardware Engineer- Cisco Silicon One",
+   "location": "Caesarea, Israel Caesarea Israel",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Caesarea-Israel/Hardware-Engineer--Cisco-Silicon-One_2029926",
+   "posted": "2026-11-28",
+   "id": "wd-cisco-2029926"
   },
   {
    "source": "Workday",
-   "company": "Palo Alto Networks",
-   "title": "Senior Staff Software Automation Engineer (SDET)  – Identity Authentication",
-   "location": "Office   Israel   Petach Tikva Office   Israel   Petach Tikva",
-   "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---Israel---Petach-Tikva/Staff-Software-Automation-Engineer--SDET-----Identity-Authentication_JR-020079",
-   "posted": "2026-12-09",
-   "id": "wd-paloaltonetworks-JR-020079"
+   "company": "Cisco",
+   "title": "ASIC Design Engineer",
+   "location": "Caesarea, Israel Caesarea Israel",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Caesarea-Israel/ASIC-Design-Engineer_2029218",
+   "posted": "2026-11-28",
+   "id": "wd-cisco-2029218"
   },
   {
    "source": "Workday",
-   "company": "Palo Alto Networks",
-   "title": "Senior/Principal Security Researcher - Windows EDR (Cortex - XDR)",
-   "location": "Office   Israel   Tel Aviv Office   Israel   Tel Aviv",
-   "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---Israel---Tel-Aviv/Senior-Principal-Security-Researcher---Windows-EDR--Cortex---XDR-_JR-025519",
-   "posted": "2026-12-09",
-   "id": "wd-paloaltonetworks-JR-025519"
+   "company": "Cisco",
+   "title": "ASIC Verification Engineer",
+   "location": "Caesarea, Israel Caesarea Israel",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Caesarea-Israel/ASIC-Verification-Engineer_2029219",
+   "posted": "2026-11-28",
+   "id": "wd-cisco-2029219"
   },
   {
    "source": "Workday",
-   "company": "Palo Alto Networks",
-   "title": "Principal/Senior Principal Software Engineer- Cortex Detection team",
-   "location": "Office   Israel   Tel Aviv Office   Israel   Tel Aviv",
-   "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---Israel---Tel-Aviv/Principal-Senior-Principal-Software-Engineer--Cortex-Detection-team_JR-023897-1",
-   "posted": "2026-12-09",
-   "id": "wd-paloaltonetworks-JR-023897"
+   "company": "Cisco",
+   "title": "Software Engineering Technical Leader",
+   "location": "Tel Aviv Yafo, Israel Tel Aviv Yafo Israel",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Tel-Aviv-Yafo-Israel/Software-Engineering-Technical-Leader_2030297",
+   "posted": "2026-11-28",
+   "id": "wd-cisco-2030297"
   },
   {
    "source": "Workday",
-   "company": "Palo Alto Networks",
-   "title": "Quantitative & Behavioral UX Researcher",
-   "location": "Office   Israel   Petach Tikva Office   Israel   Petach Tikva",
-   "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---Israel---Petach-Tikva/Quantitative---Behavioral-UX-Researcher_JR-024355",
-   "posted": "2026-12-08",
-   "id": "wd-paloaltonetworks-JR-024355"
+   "company": "Cisco",
+   "title": "Software Embedded Engineer",
+   "location": "2 Locations Caesarea Israel",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Caesarea-Israel/Software-Embedded-Engineer_2029925",
+   "posted": "2026-11-28",
+   "id": "wd-cisco-2029925"
+  },
+  {
+   "source": "Workday",
+   "company": "Cisco",
+   "title": "Hardware NPI & Product Engineer- Cisco Silicon One",
+   "location": "Caesarea, Israel Caesarea Israel",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Caesarea-Israel/Hardware-NPI---Product-Engineer--Cisco-Silicon-One_2029945",
+   "posted": "2026-11-28",
+   "id": "wd-cisco-2029945"
+  },
+  {
+   "source": "Workday",
+   "company": "Cisco",
+   "title": "Senior ASIC Board Design- Cisco Silicon One",
+   "location": "Caesarea, Israel Caesarea Israel",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Caesarea-Israel/ASIC-Board-Design--Cisco-Silicon-One_2029939",
+   "posted": "2026-11-28",
+   "id": "wd-cisco-2029939"
+  },
+  {
+   "source": "Workday",
+   "company": "Cisco",
+   "title": "ASIC Board Design Engineer — Cisco Silicon One",
+   "location": "Caesarea, Israel Caesarea Israel",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Caesarea-Israel/ASIC-Board-Design-Engineer---Cisco-Silicon-One_2029940",
+   "posted": "2026-11-28",
+   "id": "wd-cisco-2029940"
+  },
+  {
+   "source": "Workday",
+   "company": "Cisco",
+   "title": "PCB  Layout Engineer- Cisco Silicon One",
+   "location": "Caesarea, Israel Caesarea Israel",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Caesarea-Israel/PCB--Layout-Engineer--Cisco-Silicon-One_2029953",
+   "posted": "2026-11-28",
+   "id": "wd-cisco-2029953"
+  },
+  {
+   "source": "Workday",
+   "company": "Cisco",
+   "title": "Junior DFT Engineer- ETR- Israel",
+   "location": "Tel Aviv Yafo, Israel Tel Aviv Yafo Israel",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Tel-Aviv-Yafo-Israel/Junior-DFT-Engineer--ETR--Israel_2025235",
+   "posted": "2026-11-28",
+   "id": "wd-cisco-2025235"
+  },
+  {
+   "source": "Workday",
+   "company": "Cisco",
+   "title": "Senior DFT Engineer - Cisco Silicon One",
+   "location": "2 Locations Tel Aviv Yafo Israel",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Tel-Aviv-Yafo-Israel/ASIC-Engineer_2030200",
+   "posted": "2026-11-28",
+   "id": "wd-cisco-2030200"
+  },
+  {
+   "source": "Workday",
+   "company": "Cisco",
+   "title": "Junior Physical Design Engineer - Israel - ETR",
+   "location": "Caesarea, Israel Caesarea Israel",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Caesarea-Israel/Junior-ASIC-Engineer---Israel---ETR_2005727",
+   "posted": "2026-11-28",
+   "id": "wd-cisco-2005727"
+  },
+  {
+   "source": "Workday",
+   "company": "Cisco",
+   "title": "DFT Engineer- Cisco Silicon One",
+   "location": "2 Locations Tel Aviv Yafo Israel",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Tel-Aviv-Yafo-Israel/DFT-Engineer--Cisco-Silicon-One_2028425",
+   "posted": "2026-11-28",
+   "id": "wd-cisco-2028425"
+  },
+  {
+   "source": "Workday",
+   "company": "Cisco",
+   "title": "Board Design Engineer",
+   "location": "Caesarea, Israel Caesarea Israel",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Caesarea-Israel/Board-Design-Engineer_2030168",
+   "posted": "2026-11-28",
+   "id": "wd-cisco-2030168"
+  },
+  {
+   "source": "Workday",
+   "company": "Cisco",
+   "title": "Lab Admin",
+   "location": "South Netanya, Israel South Netanya Israel",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/South-Netanya-Israel/Lab-Admin_2029949",
+   "posted": "2026-11-28",
+   "id": "wd-cisco-2029949"
+  },
+  {
+   "source": "Workday",
+   "company": "Cisco",
+   "title": "Senior Physical Design CAD",
+   "location": "2 Locations Caesarea Israel",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Caesarea-Israel/Senior-Physical-Design-CAD_2029411",
+   "posted": "2026-11-28",
+   "id": "wd-cisco-2029411"
+  },
+  {
+   "source": "Workday",
+   "company": "Cisco",
+   "title": "Software System Reliability Engineer",
+   "location": "Caesarea, Israel Caesarea Israel",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Caesarea-Israel/Software-System-Reliability-Engineer_2028216",
+   "posted": "2026-11-28",
+   "id": "wd-cisco-2028216"
+  },
+  {
+   "source": "Workday",
+   "company": "Cisco",
+   "title": "ASIC Engineer",
+   "location": "2 Locations Caesarea Israel",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Caesarea-Israel/ASIC-Engineer_2027418",
+   "posted": "2026-11-28",
+   "id": "wd-cisco-2027418"
+  },
+  {
+   "source": "Workday",
+   "company": "Cisco",
+   "title": "DevOps Infrastructure Engineer",
+   "location": "Caesarea, Israel Caesarea Israel",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Caesarea-Israel/DevOps-Infrastructure-Engineer_2027194",
+   "posted": "2026-11-28",
+   "id": "wd-cisco-2027194"
   },
   {
    "source": "Workday",
@@ -10889,7 +10871,7 @@
    "title": "Lead / Senior AI Automation Offensive Security",
    "location": "Israel   Tel Aviv Israel   Tel Aviv",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Israel---Tel-Aviv/Lead-AI-Automation-Developer_JR353563",
-   "posted": "2026-12-25",
+   "posted": "2026-12-24",
    "id": "wd-salesforce-JR353563"
   },
   {
@@ -10898,7 +10880,7 @@
    "title": "Senior Offensive Security Researcher",
    "location": "Israel   Tel Aviv Israel   Tel Aviv",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Israel---Tel-Aviv/Senior-Offensive-Security-Researcher_JR373408",
-   "posted": "2026-12-24",
+   "posted": "2026-12-23",
    "id": "wd-salesforce-JR373408"
   },
   {
@@ -10907,7 +10889,7 @@
    "title": "Senior Software Engineer - Recover Team, Platform Security",
    "location": "Israel   Tel Aviv Israel   Tel Aviv",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Israel---Tel-Aviv/Senior-Software-Engineer---Recover-Team--Platform-Security_JR372898",
-   "posted": "2026-12-23",
+   "posted": "2026-12-22",
    "id": "wd-salesforce-JR372898"
   },
   {
@@ -10916,7 +10898,7 @@
    "title": "Software Engineering Architect",
    "location": "Israel   Tel Aviv Israel   Tel Aviv",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Israel---Tel-Aviv/Software-Engineering-Architect_JR370610",
-   "posted": "2026-12-09",
+   "posted": "2026-12-08",
    "id": "wd-salesforce-JR370610"
   },
   {
@@ -10925,7 +10907,7 @@
    "title": "Senior Software Engineer - Backup & Recover",
    "location": "Israel   Tel Aviv Israel   Tel Aviv",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Israel---Tel-Aviv/Senior-Software-Engineer---Backup---Recover_JR367689",
-   "posted": "2026-12-04",
+   "posted": "2026-12-03",
    "id": "wd-salesforce-JR367689"
   },
   {
@@ -10945,6 +10927,438 @@
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Israel---Tel-Aviv/Principal-Security-Researcher_JR360843",
    "posted": "2026-11-28",
    "id": "wd-salesforce-JR360843"
+  },
+  {
+   "source": "Workday",
+   "company": "Motorola Solutions",
+   "title": "Security Manager - Israel",
+   "location": "Tel Aviv, Israel (ZIL87) Tel Aviv Israel ZIL87",
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Tel-Aviv-Israel-ZIL87/Security-Manager---Israel_R71723",
+   "posted": "2026-12-18",
+   "id": "wd-motorolasolutions-Tel Aviv, Israel (ZIL87)"
+  },
+  {
+   "source": "Workday",
+   "company": "Motorola Solutions",
+   "title": "NPI Test Engineer",
+   "location": "Ra'anana, Israel (ZIL90) Raanana Israel ZIL90",
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Raanana-Israel-ZIL90/NPI-Test-Engineer_R68512",
+   "posted": "2026-11-28",
+   "id": "wd-motorolasolutions-Ra'anana, Israel (ZIL90)"
+  },
+  {
+   "source": "Workday",
+   "company": "Motorola Solutions",
+   "title": "IT Manager ERP & Supply Chain Systems - Israel",
+   "location": "Ra'anana, Israel (ZIL90) Raanana Israel ZIL90",
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Raanana-Israel-ZIL90/IT-Manager-ERP---Supply-Chain-Systems---Israel_R69674",
+   "posted": "2026-12-14",
+   "id": "wd-motorolasolutions-Ra'anana, Israel (ZIL90)"
+  },
+  {
+   "source": "Workday",
+   "company": "Motorola Solutions",
+   "title": "Software Engineer – Android & Embedded Linux (C / Kotlin / Java)",
+   "location": "Tel Aviv, Israel (ZIL87) Tel Aviv Israel ZIL87",
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Tel-Aviv-Israel-ZIL87/Android-App-Developer_R66324",
+   "posted": "2026-12-15",
+   "id": "wd-motorolasolutions-Tel Aviv, Israel (ZIL87)"
+  },
+  {
+   "source": "Workday",
+   "company": "Motorola Solutions",
+   "title": "Senior DevOps Engineer",
+   "location": "Tel Aviv, Israel (ZIL87) Tel Aviv Israel ZIL87",
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Tel-Aviv-Israel-ZIL87/Senior-Software--Engineer_R65462",
+   "posted": "2026-12-07",
+   "id": "wd-motorolasolutions-Tel Aviv, Israel (ZIL87)"
+  },
+  {
+   "source": "Workday",
+   "company": "Motorola Solutions",
+   "title": "RF Engineer",
+   "location": "Tel Aviv, Israel (ZIL87) Tel Aviv Israel ZIL87",
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Tel-Aviv-Israel-ZIL87/Hardware-Engineer_R66591",
+   "posted": "2026-11-28",
+   "id": "wd-motorolasolutions-Tel Aviv, Israel (ZIL87)"
+  },
+  {
+   "source": "Workday",
+   "company": "Motorola Solutions",
+   "title": "Talent Acquisition Specialist",
+   "location": "Tel Aviv, Israel (ZIL87) Tel Aviv Israel ZIL87",
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Tel-Aviv-Israel-ZIL87/Talent-Acquisition-Specialist_R69056",
+   "posted": "2026-11-28",
+   "id": "wd-motorolasolutions-Tel Aviv, Israel (ZIL87)"
+  },
+  {
+   "source": "Workday",
+   "company": "Motorola Solutions",
+   "title": "QA Automation Test Engineer",
+   "location": "Tel Aviv, Israel (ZIL87) Tel Aviv Israel ZIL87",
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Tel-Aviv-Israel-ZIL87/QA-Engineer_R62424",
+   "posted": "2026-11-28",
+   "id": "wd-motorolasolutions-Tel Aviv, Israel (ZIL87)"
+  },
+  {
+   "source": "Workday",
+   "company": "Motorola Solutions",
+   "title": "C++ Software Engineer",
+   "location": "Tel Aviv, Israel (ZIL87) Tel Aviv Israel ZIL87",
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Tel-Aviv-Israel-ZIL87/Mobile-App-Developer_R70832",
+   "posted": "2026-12-18",
+   "id": "wd-motorolasolutions-Tel Aviv, Israel (ZIL87)"
+  },
+  {
+   "source": "Workday",
+   "company": "Motorola Solutions",
+   "title": "ML Audio Engineer",
+   "location": "Tel Aviv, Israel (ZIL87) Tel Aviv Israel ZIL87",
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Tel-Aviv-Israel-ZIL87/ML-Audio-Engineer_R71047",
+   "posted": "2026-12-10",
+   "id": "wd-motorolasolutions-Tel Aviv, Israel (ZIL87)"
+  },
+  {
+   "source": "Workday",
+   "company": "Intel",
+   "title": "Silicon Validation Engineering Manager",
+   "location": "2 Locations Israel Jerusalem",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Jerusalem/Silicon-Validation-Engineering-Manager_JR0289545",
+   "posted": "2026-12-09",
+   "id": "wd-intel-JR0289545"
+  },
+  {
+   "source": "Workday",
+   "company": "Intel",
+   "title": "Formal Verification Engineer",
+   "location": "3 Locations Israel Haifa",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Haifa/Formal-Verification-Engineer_JR0287702",
+   "posted": "2026-11-28",
+   "id": "wd-intel-JR0287702"
+  },
+  {
+   "source": "Workday",
+   "company": "Intel",
+   "title": "Electrical Validation Engineer",
+   "location": "Israel, Haifa Israel Haifa",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Haifa/Electrical-Validation-Engineer_JR0290333",
+   "posted": "2026-12-23",
+   "id": "wd-intel-JR0290333"
+  },
+  {
+   "source": "Workday",
+   "company": "Intel",
+   "title": "Practical Engineering Student -  Kiryat Gat",
+   "location": "Israel, Kiryat Gat Israel Kiryat Gat",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Practical-Engineering-Student----Kiryat-Gat_JR0281401",
+   "posted": "2026-11-28",
+   "id": "wd-intel-JR0281401"
+  },
+  {
+   "source": "Workday",
+   "company": "Intel",
+   "title": "Facilities Experienced Electrical Engineer - Kiryat Gat",
+   "location": "Israel, Kiryat Gat Israel Kiryat Gat",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Facilities-Experienced-Electrical-Engineer---Kiryat-Gat_JR0287568",
+   "posted": "2026-11-28",
+   "id": "wd-intel-JR0287568"
+  },
+  {
+   "source": "Workday",
+   "company": "Intel",
+   "title": "Senior Hardware Design Engineer",
+   "location": "Israel, Petah Tikva Israel Petah Tikva",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Petah-Tikva/Senior-Hardware-Design-Engineer_JR0287498",
+   "posted": "2026-11-28",
+   "id": "wd-intel-JR0287498"
+  },
+  {
+   "source": "Workday",
+   "company": "Intel",
+   "title": "Senior Signal Integrity Engineer (Hands-on)",
+   "location": "Israel, Petah Tikva Israel Petah Tikva",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Petah-Tikva/Senior-Signal-Integrity-Engineer--Hands-on-_JR0287497",
+   "posted": "2026-11-28",
+   "id": "wd-intel-JR0287497"
+  },
+  {
+   "source": "Workday",
+   "company": "Intel",
+   "title": "Manufacturing Technician for Intel Kiryat Gat",
+   "location": "Israel, Kiryat Gat Israel Kiryat Gat",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Manufacturing-Technician-for-Intel-Kiryat-Gat_JR0288605",
+   "posted": "2026-12-08",
+   "id": "wd-intel-JR0288605"
+  },
+  {
+   "source": "Workday",
+   "company": "Intel",
+   "title": "Manufacturing Training Engineer",
+   "location": "Israel, Kiryat Gat Israel Kiryat Gat",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Manufacturing-Training-Engineer_JR0289229-1",
+   "posted": "2026-11-28",
+   "id": "wd-intel-JR0289229"
+  },
+  {
+   "source": "Workday",
+   "company": "Intel",
+   "title": "Manufacturing Training Technician",
+   "location": "Israel, Kiryat Gat Israel Kiryat Gat",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Manufacturing-Training-Technician_JR0289237",
+   "posted": "2026-11-28",
+   "id": "wd-intel-JR0289237"
+  },
+  {
+   "source": "Workday",
+   "company": "Intel",
+   "title": "Industrial Waste Systems Practical Engineering Student Working in Shifts - Kiryat Gat",
+   "location": "Israel, Kiryat Gat Israel Kiryat Gat",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Industrial-Waste-Systems-Practical-Engineering-Student-Working-in-Shifts---Kiryat-Gat_JR0289427",
+   "posted": "2026-12-23",
+   "id": "wd-intel-JR0289427"
+  },
+  {
+   "source": "Workday",
+   "company": "Intel",
+   "title": "Practical Engineering Student Working in Shifts - Kiryat Gat",
+   "location": "Israel, Kiryat Gat Israel Kiryat Gat",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Practical-Engineering-Student-Working-in-Shifts---Kiryat-Gat_JR0289426",
+   "posted": "2026-11-28",
+   "id": "wd-intel-JR0289426"
+  },
+  {
+   "source": "Workday",
+   "company": "Intel",
+   "title": "Practical Engineering Student for Intel Kiryat Gat",
+   "location": "Israel, Kiryat Gat Israel Kiryat Gat",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Practical-Engineering-Student-for-Intel-Kiryat-Gat_JR0289554",
+   "posted": "2026-11-29",
+   "id": "wd-intel-JR0289554"
+  },
+  {
+   "source": "Workday",
+   "company": "Intel",
+   "title": "People and Training Programs Support Student - Kiryat Gat",
+   "location": "Israel, Kiryat Gat Israel Kiryat Gat",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/People-and-Training-Programs-Support-Student---Kiryat-Gat_JR0290071",
+   "posted": "2026-12-16",
+   "id": "wd-intel-JR0290071"
+  },
+  {
+   "source": "Workday",
+   "company": "Intel",
+   "title": "Liquid Industrial Waste Systems Technician - Kiryat Gat",
+   "location": "Israel, Kiryat Gat Israel Kiryat Gat",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Liquid-Industrial-Waste-Systems-Technician---Kiryat-Gat_JR0290069",
+   "posted": "2026-12-16",
+   "id": "wd-intel-JR0290069"
+  },
+  {
+   "source": "Workday",
+   "company": "Intel",
+   "title": "Experienced Electrical Engineer",
+   "location": "Israel, Kiryat Gat Israel Kiryat Gat",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Experienced-Electrical-Engineer_JR0290157",
+   "posted": "2026-12-20",
+   "id": "wd-intel-JR0290157"
+  },
+  {
+   "source": "Workday",
+   "company": "Intel",
+   "title": "Practical Engineering Student for Mechanical Team – Kiryat Gat",
+   "location": "Israel, Kiryat Gat Israel Kiryat Gat",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Practical-Engineering-Student-for-Mechanical-Team---Kiryat-Gat_JR0290256",
+   "posted": "2026-12-20",
+   "id": "wd-intel-JR0290256"
+  },
+  {
+   "source": "Workday",
+   "company": "Intel",
+   "title": "Materials Program Manager",
+   "location": "Israel, Kiryat Gat Israel Kiryat Gat",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Materials-Program-Manager_JR0290200",
+   "posted": "2026-12-22",
+   "id": "wd-intel-JR0290200"
+  },
+  {
+   "source": "Workday",
+   "company": "Intel",
+   "title": "Yield Data Analysis Engineer",
+   "location": "Israel, Kiryat Gat Israel Kiryat Gat",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Yield-Data-Analysis-Engineer_JR0290319-1",
+   "posted": "2026-12-28",
+   "id": "wd-intel-JR0290319"
+  },
+  {
+   "source": "Workday",
+   "company": "Intel",
+   "title": "Silicon Validation Engineering Manager",
+   "location": "2 Locations Israel Jerusalem",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Jerusalem/Silicon-Validation-Engineering-Manager_JR0289545",
+   "posted": "2026-12-09",
+   "id": "wd-intel-JR0289545"
+  },
+  {
+   "source": "Workday",
+   "company": "Intel",
+   "title": "Formal Verification Engineer",
+   "location": "3 Locations Israel Haifa",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Haifa/Formal-Verification-Engineer_JR0287702",
+   "posted": "2026-11-28",
+   "id": "wd-intel-JR0287702"
+  },
+  {
+   "source": "Workday",
+   "company": "Intel",
+   "title": "Electrical Validation Engineer",
+   "location": "Israel, Haifa Israel Haifa",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Haifa/Electrical-Validation-Engineer_JR0290333",
+   "posted": "2026-12-23",
+   "id": "wd-intel-JR0290333"
+  },
+  {
+   "source": "Workday",
+   "company": "Intel",
+   "title": "Practical Engineering Student -  Kiryat Gat",
+   "location": "Israel, Kiryat Gat Israel Kiryat Gat",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Practical-Engineering-Student----Kiryat-Gat_JR0281401",
+   "posted": "2026-11-28",
+   "id": "wd-intel-JR0281401"
+  },
+  {
+   "source": "Workday",
+   "company": "Intel",
+   "title": "Facilities Experienced Electrical Engineer - Kiryat Gat",
+   "location": "Israel, Kiryat Gat Israel Kiryat Gat",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Facilities-Experienced-Electrical-Engineer---Kiryat-Gat_JR0287568",
+   "posted": "2026-11-28",
+   "id": "wd-intel-JR0287568"
+  },
+  {
+   "source": "Workday",
+   "company": "Intel",
+   "title": "Senior Hardware Design Engineer",
+   "location": "Israel, Petah Tikva Israel Petah Tikva",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Petah-Tikva/Senior-Hardware-Design-Engineer_JR0287498",
+   "posted": "2026-11-28",
+   "id": "wd-intel-JR0287498"
+  },
+  {
+   "source": "Workday",
+   "company": "Intel",
+   "title": "Senior Signal Integrity Engineer (Hands-on)",
+   "location": "Israel, Petah Tikva Israel Petah Tikva",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Petah-Tikva/Senior-Signal-Integrity-Engineer--Hands-on-_JR0287497",
+   "posted": "2026-11-28",
+   "id": "wd-intel-JR0287497"
+  },
+  {
+   "source": "Workday",
+   "company": "Intel",
+   "title": "Manufacturing Technician for Intel Kiryat Gat",
+   "location": "Israel, Kiryat Gat Israel Kiryat Gat",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Manufacturing-Technician-for-Intel-Kiryat-Gat_JR0288605",
+   "posted": "2026-12-08",
+   "id": "wd-intel-JR0288605"
+  },
+  {
+   "source": "Workday",
+   "company": "Intel",
+   "title": "Manufacturing Training Engineer",
+   "location": "Israel, Kiryat Gat Israel Kiryat Gat",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Manufacturing-Training-Engineer_JR0289229-1",
+   "posted": "2026-11-28",
+   "id": "wd-intel-JR0289229"
+  },
+  {
+   "source": "Workday",
+   "company": "Intel",
+   "title": "Manufacturing Training Technician",
+   "location": "Israel, Kiryat Gat Israel Kiryat Gat",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Manufacturing-Training-Technician_JR0289237",
+   "posted": "2026-11-28",
+   "id": "wd-intel-JR0289237"
+  },
+  {
+   "source": "Workday",
+   "company": "Intel",
+   "title": "Industrial Waste Systems Practical Engineering Student Working in Shifts - Kiryat Gat",
+   "location": "Israel, Kiryat Gat Israel Kiryat Gat",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Industrial-Waste-Systems-Practical-Engineering-Student-Working-in-Shifts---Kiryat-Gat_JR0289427",
+   "posted": "2026-12-23",
+   "id": "wd-intel-JR0289427"
+  },
+  {
+   "source": "Workday",
+   "company": "Intel",
+   "title": "Practical Engineering Student Working in Shifts - Kiryat Gat",
+   "location": "Israel, Kiryat Gat Israel Kiryat Gat",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Practical-Engineering-Student-Working-in-Shifts---Kiryat-Gat_JR0289426",
+   "posted": "2026-11-28",
+   "id": "wd-intel-JR0289426"
+  },
+  {
+   "source": "Workday",
+   "company": "Intel",
+   "title": "Practical Engineering Student for Intel Kiryat Gat",
+   "location": "Israel, Kiryat Gat Israel Kiryat Gat",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Practical-Engineering-Student-for-Intel-Kiryat-Gat_JR0289554",
+   "posted": "2026-11-29",
+   "id": "wd-intel-JR0289554"
+  },
+  {
+   "source": "Workday",
+   "company": "Intel",
+   "title": "People and Training Programs Support Student - Kiryat Gat",
+   "location": "Israel, Kiryat Gat Israel Kiryat Gat",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/People-and-Training-Programs-Support-Student---Kiryat-Gat_JR0290071",
+   "posted": "2026-12-16",
+   "id": "wd-intel-JR0290071"
+  },
+  {
+   "source": "Workday",
+   "company": "Intel",
+   "title": "Liquid Industrial Waste Systems Technician - Kiryat Gat",
+   "location": "Israel, Kiryat Gat Israel Kiryat Gat",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Liquid-Industrial-Waste-Systems-Technician---Kiryat-Gat_JR0290069",
+   "posted": "2026-12-16",
+   "id": "wd-intel-JR0290069"
+  },
+  {
+   "source": "Workday",
+   "company": "Intel",
+   "title": "Experienced Electrical Engineer",
+   "location": "Israel, Kiryat Gat Israel Kiryat Gat",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Experienced-Electrical-Engineer_JR0290157",
+   "posted": "2026-12-20",
+   "id": "wd-intel-JR0290157"
+  },
+  {
+   "source": "Workday",
+   "company": "Intel",
+   "title": "Practical Engineering Student for Mechanical Team – Kiryat Gat",
+   "location": "Israel, Kiryat Gat Israel Kiryat Gat",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Practical-Engineering-Student-for-Mechanical-Team---Kiryat-Gat_JR0290256",
+   "posted": "2026-12-20",
+   "id": "wd-intel-JR0290256"
+  },
+  {
+   "source": "Workday",
+   "company": "Intel",
+   "title": "Materials Program Manager",
+   "location": "Israel, Kiryat Gat Israel Kiryat Gat",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Materials-Program-Manager_JR0290200",
+   "posted": "2026-12-22",
+   "id": "wd-intel-JR0290200"
+  },
+  {
+   "source": "Workday",
+   "company": "Intel",
+   "title": "Yield Data Analysis Engineer",
+   "location": "Israel, Kiryat Gat Israel Kiryat Gat",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Yield-Data-Analysis-Engineer_JR0290319-1",
+   "posted": "2026-12-28",
+   "id": "wd-intel-JR0290319"
   },
   {
    "source": "NVIDIA",
@@ -10999,6 +11413,15 @@
    "url": "https://jobs.nvidia.com/careers/job/893394336481",
    "posted": "2026-09-29",
    "id": "nvidia-893394336481"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "title": "Physical Design Engineer",
+   "location": "Israel, Tel Aviv / Israel, Beer Sheva",
+   "url": "https://jobs.nvidia.com/careers/job/893398503841",
+   "posted": "2026-11-02",
+   "id": "nvidia-893398503841"
   },
   {
    "source": "NVIDIA",
@@ -11102,15 +11525,6 @@
   {
    "source": "NVIDIA",
    "company": "NVIDIA",
-   "title": "Physical Design Engineer",
-   "location": "Israel, Tel Aviv / Israel, Beer Sheva",
-   "url": "https://jobs.nvidia.com/careers/job/893398503841",
-   "posted": "2026-11-02",
-   "id": "nvidia-893398503841"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
    "title": "Senior DFT ATPG Engineer",
    "location": "Israel, Yokneam / Israel, Tel Aviv",
    "url": "https://jobs.nvidia.com/careers/job/893393561562",
@@ -11210,15 +11624,6 @@
   {
    "source": "NVIDIA",
    "company": "NVIDIA",
-   "title": "Senior Software Architect, Cyber Security",
-   "location": "Israel, Raanana / Israel, Tel Aviv / Israel, Yokneam",
-   "url": "https://jobs.nvidia.com/careers/job/893383489996",
-   "posted": "2025-12-14",
-   "id": "nvidia-893383489996"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
    "title": "Senior Advanced Development Engineer, GPU Networking",
    "location": "Israel, Tel Aviv / Israel, Raanana / Israel, Yokneam",
    "url": "https://jobs.nvidia.com/careers/job/893383731678",
@@ -11278,6 +11683,87 @@
    "url": "https://jobs.nvidia.com/careers/job/893393336796",
    "posted": "2026-12-14",
    "id": "nvidia-893393336796"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "title": "Machine Learning Researcher, Chip Design",
+   "location": "Israel, Tel Aviv",
+   "url": "https://jobs.nvidia.com/careers/job/893399617995",
+   "posted": "2026-12-29",
+   "id": "nvidia-893399617995"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "title": "Senior Software Technical Program Manager",
+   "location": "Israel, Yokneam / Israel, Raanana / Israel, Tel Aviv",
+   "url": "https://jobs.nvidia.com/careers/job/893399598618",
+   "posted": "2026-12-28",
+   "id": "nvidia-893399598618"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "title": "Director, Firmware Design",
+   "location": "Israel, Raanana / Israel, Tel Aviv",
+   "url": "https://jobs.nvidia.com/careers/job/893399469518",
+   "posted": "2026-12-21",
+   "id": "nvidia-893399469518"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "title": "Firmware Manager",
+   "location": "Israel, Yokneam / Israel, Tel Aviv",
+   "url": "https://jobs.nvidia.com/careers/job/893398244569",
+   "posted": "2026-10-22",
+   "id": "nvidia-893398244569"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "title": "Senior Physical Design Engineer",
+   "location": "Israel, Tel Aviv",
+   "url": "https://jobs.nvidia.com/careers/job/893398286090",
+   "posted": "2026-11-09",
+   "id": "nvidia-893398286090"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "title": "Senior System Platform Architect",
+   "location": "Israel, Raanana / Israel, Tel Aviv / Israel, Yokneam",
+   "url": "https://jobs.nvidia.com/careers/job/893399329356",
+   "posted": "2026-12-16",
+   "id": "nvidia-893399329356"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "title": "Senior Software Developer - Networking",
+   "location": "Israel, Yokneam / Israel, Tel Aviv",
+   "url": "https://jobs.nvidia.com/careers/job/893399060509",
+   "posted": "2026-12-02",
+   "id": "nvidia-893399060509"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "title": "Senior AI Networking Software Engineer",
+   "location": "Israel, Tel Aviv / Israel, Raanana",
+   "url": "https://jobs.nvidia.com/careers/job/893399544145",
+   "posted": "2026-12-23",
+   "id": "nvidia-893399544145"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "title": "Senior Software Solutions Architect, NVIS",
+   "location": "Israel, Tel Aviv / Israel, Raanana / Israel, Yokneam",
+   "url": "https://jobs.nvidia.com/careers/job/893399128212",
+   "posted": "2026-12-07",
+   "id": "nvidia-893399128212"
   },
   {
    "source": "NVIDIA",
@@ -11530,15 +12016,6 @@
    "url": "https://jobs.nvidia.com/careers/job/893398414640",
    "posted": "2026-12-21",
    "id": "nvidia-893398414640"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
-   "title": "Senior Software Engineer, DOCA HBN",
-   "location": "Israel, Tel Aviv",
-   "url": "https://jobs.nvidia.com/careers/job/893398420076",
-   "posted": "2026-11-27",
-   "id": "nvidia-893398420076"
   },
   {
    "source": "NVIDIA",
@@ -11867,15 +12344,6 @@
   {
    "source": "NVIDIA",
    "company": "NVIDIA",
-   "title": "Advanced Software Development Engineer",
-   "location": "Israel, Yokneam / Israel, Tel Aviv",
-   "url": "https://jobs.nvidia.com/careers/job/893398051337",
-   "posted": "2026-12-20",
-   "id": "nvidia-893398051337"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
    "title": "Physical Design Backend Engineer",
    "location": "Israel, Tel Aviv / Israel, Yokneam",
    "url": "https://jobs.nvidia.com/careers/job/893398795649",
@@ -12038,15 +12506,6 @@
   {
    "source": "NVIDIA",
    "company": "NVIDIA",
-   "title": "Firmware Engineer – Ethernet Switching",
-   "location": "Israel, Tel Aviv / Israel, Raanana",
-   "url": "https://jobs.nvidia.com/careers/job/893393805253",
-   "posted": "2026-05-26",
-   "id": "nvidia-893393805253"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
    "title": "Senior Software Engineer - Ethernet Switch",
    "location": "Israel, Tel Aviv / Israel, Raanana",
    "url": "https://jobs.nvidia.com/careers/job/893393805345",
@@ -12178,15 +12637,6 @@
    "url": "https://jobs.nvidia.com/careers/job/893396382073",
    "posted": "2026-07-16",
    "id": "nvidia-893396382073"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
-   "title": "Senior Software Infra Architect",
-   "location": "Israel, Tel Aviv",
-   "url": "https://jobs.nvidia.com/careers/job/893396459213",
-   "posted": "2026-07-20",
-   "id": "nvidia-893396459213"
   },
   {
    "source": "NVIDIA",
@@ -12434,15 +12884,6 @@
   {
    "source": "NVIDIA",
    "company": "NVIDIA",
-   "title": "Senior Business Solution Architect - PLM",
-   "location": "Israel, Tel Aviv",
-   "url": "https://jobs.nvidia.com/careers/job/893399525509",
-   "posted": "2026-12-23",
-   "id": "nvidia-893399525509"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
    "title": "Senior Full Chip Layout Engineer",
    "location": "Israel, Yokneam / Israel, Tel Aviv",
    "url": "https://jobs.nvidia.com/careers/job/893397758828",
@@ -12452,20 +12893,11 @@
   {
    "source": "NVIDIA",
    "company": "NVIDIA",
-   "title": "Firmware Manager",
-   "location": "Israel, Yokneam / Israel, Tel Aviv",
-   "url": "https://jobs.nvidia.com/careers/job/893398244569",
-   "posted": "2026-10-22",
-   "id": "nvidia-893398244569"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
-   "title": "Senior Physical Design Engineer",
+   "title": "Senior Software Engineer, DOCA HBN",
    "location": "Israel, Tel Aviv",
-   "url": "https://jobs.nvidia.com/careers/job/893398286090",
-   "posted": "2026-11-09",
-   "id": "nvidia-893398286090"
+   "url": "https://jobs.nvidia.com/careers/job/893398420076",
+   "posted": "2026-11-27",
+   "id": "nvidia-893398420076"
   },
   {
    "source": "NVIDIA",
@@ -12479,29 +12911,20 @@
   {
    "source": "NVIDIA",
    "company": "NVIDIA",
-   "title": "Senior Software Solutions Architect, NVIS",
-   "location": "Israel, Tel Aviv / Israel, Raanana / Israel, Yokneam",
-   "url": "https://jobs.nvidia.com/careers/job/893399128212",
-   "posted": "2026-12-07",
-   "id": "nvidia-893399128212"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
-   "title": "Senior System Platform Architect",
+   "title": "Senior Software Architect, Cyber Security",
    "location": "Israel, Raanana / Israel, Tel Aviv / Israel, Yokneam",
-   "url": "https://jobs.nvidia.com/careers/job/893399329356",
-   "posted": "2026-12-16",
-   "id": "nvidia-893399329356"
+   "url": "https://jobs.nvidia.com/careers/job/893383489996",
+   "posted": "2025-12-14",
+   "id": "nvidia-893383489996"
   },
   {
    "source": "NVIDIA",
    "company": "NVIDIA",
-   "title": "Senior Software Developer - Networking",
+   "title": "DFT ATPG Engineer",
    "location": "Israel, Yokneam / Israel, Tel Aviv",
-   "url": "https://jobs.nvidia.com/careers/job/893399060509",
-   "posted": "2026-12-02",
-   "id": "nvidia-893399060509"
+   "url": "https://jobs.nvidia.com/careers/job/893399277887",
+   "posted": "2026-12-29",
+   "id": "nvidia-893399277887"
   },
   {
    "source": "NVIDIA",
@@ -12515,38 +12938,11 @@
   {
    "source": "NVIDIA",
    "company": "NVIDIA",
-   "title": "Machine Learning Researcher, Chip Design",
+   "title": "Senior Business Solution Architect - PLM",
    "location": "Israel, Tel Aviv",
-   "url": "https://jobs.nvidia.com/careers/job/893399617995",
-   "posted": "2026-12-29",
-   "id": "nvidia-893399617995"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
-   "title": "Senior Software Technical Program Manager",
-   "location": "Israel, Yokneam / Israel, Raanana / Israel, Tel Aviv",
-   "url": "https://jobs.nvidia.com/careers/job/893399598618",
-   "posted": "2026-12-28",
-   "id": "nvidia-893399598618"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
-   "title": "Director, Firmware Design",
-   "location": "Israel, Raanana / Israel, Tel Aviv",
-   "url": "https://jobs.nvidia.com/careers/job/893399469518",
-   "posted": "2026-12-21",
-   "id": "nvidia-893399469518"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
-   "title": "Senior AI Networking Software Engineer",
-   "location": "Israel, Tel Aviv / Israel, Raanana",
-   "url": "https://jobs.nvidia.com/careers/job/893399544145",
+   "url": "https://jobs.nvidia.com/careers/job/893399525509",
    "posted": "2026-12-23",
-   "id": "nvidia-893399544145"
+   "id": "nvidia-893399525509"
   },
   {
    "source": "NVIDIA",
@@ -12619,6 +13015,24 @@
    "url": "https://jobs.nvidia.com/careers/job/893392948043",
    "posted": "2026-01-27",
    "id": "nvidia-893392948043"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "title": "Senior Software Engineer, DOCA",
+   "location": "Israel, Yokneam / Israel, Raanana",
+   "url": "https://jobs.nvidia.com/careers/job/893399377734",
+   "posted": "2026-12-17",
+   "id": "nvidia-893399377734"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "title": "Senior Hardware Validation Engineer",
+   "location": "Israel, Raanana / Israel, Yokneam",
+   "url": "https://jobs.nvidia.com/careers/job/893398225792",
+   "posted": "2026-12-16",
+   "id": "nvidia-893398225792"
   },
   {
    "source": "NVIDIA",
@@ -12740,15 +13154,6 @@
   {
    "source": "NVIDIA",
    "company": "NVIDIA",
-   "title": "Manager, Software Verification - SONiC NOS",
-   "location": "Israel, Raanana",
-   "url": "https://jobs.nvidia.com/careers/job/893396905946",
-   "posted": "2026-10-20",
-   "id": "nvidia-893396905946"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
    "title": "Senior Pre-Silicon Switch Technical Lead",
    "location": "Israel, Raanana",
    "url": "https://jobs.nvidia.com/careers/job/893393661061",
@@ -12776,29 +13181,11 @@
   {
    "source": "NVIDIA",
    "company": "NVIDIA",
-   "title": "Senior Hardware Validation Engineer",
-   "location": "Israel, Raanana / Israel, Yokneam",
-   "url": "https://jobs.nvidia.com/careers/job/893398225792",
-   "posted": "2026-12-16",
-   "id": "nvidia-893398225792"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
-   "title": "AI Storage Software Architect",
-   "location": "Israel, Yokneam / Israel, Raanana",
-   "url": "https://jobs.nvidia.com/careers/job/893399598567",
-   "posted": "2026-12-28",
-   "id": "nvidia-893399598567"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
-   "title": "Senior Software Engineer, DOCA",
-   "location": "Israel, Yokneam / Israel, Raanana",
-   "url": "https://jobs.nvidia.com/careers/job/893399377734",
-   "posted": "2026-12-17",
-   "id": "nvidia-893399377734"
+   "title": "Manager, Software Verification - SONiC NOS",
+   "location": "Israel, Raanana",
+   "url": "https://jobs.nvidia.com/careers/job/893396905946",
+   "posted": "2026-10-20",
+   "id": "nvidia-893396905946"
   },
   {
    "source": "NVIDIA",
@@ -13010,6 +13397,42 @@
   {
    "source": "NVIDIA",
    "company": "NVIDIA",
+   "title": "Senior Product Engineering Program Manager",
+   "location": "Israel, Yokneam",
+   "url": "https://jobs.nvidia.com/careers/job/893399525491",
+   "posted": "2026-12-23",
+   "id": "nvidia-893399525491"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "title": "Infrastructure ME Procurement Team Manager",
+   "location": "Israel, Yokneam",
+   "url": "https://jobs.nvidia.com/careers/job/893399354191",
+   "posted": "2026-12-16",
+   "id": "nvidia-893399354191"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "title": "Senior FC Verification and Simulation Infrastructure Engineer",
+   "location": "Israel, Yokneam",
+   "url": "https://jobs.nvidia.com/careers/job/893399517490",
+   "posted": "2026-12-22",
+   "id": "nvidia-893399517490"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "title": "Senior IC System Level Test Engineer",
+   "location": "Israel, Yokneam",
+   "url": "https://jobs.nvidia.com/careers/job/893399247175",
+   "posted": "2026-12-11",
+   "id": "nvidia-893399247175"
+  },
+  {
+   "source": "NVIDIA",
+   "company": "NVIDIA",
    "title": "Senior Post Silicon ATE Test Development Engineer",
    "location": "Israel, Yokneam",
    "url": "https://jobs.nvidia.com/careers/job/893396973362",
@@ -13024,15 +13447,6 @@
    "url": "https://jobs.nvidia.com/careers/job/893396878099",
    "posted": "2026-08-05",
    "id": "nvidia-893396878099"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
-   "title": "Senior Software Engineer, NIC Firmware",
-   "location": "Israel, Yokneam",
-   "url": "https://jobs.nvidia.com/careers/job/893396865128",
-   "posted": "2026-08-04",
-   "id": "nvidia-893396865128"
   },
   {
    "source": "NVIDIA",
@@ -13060,24 +13474,6 @@
    "url": "https://jobs.nvidia.com/careers/job/893399060410",
    "posted": "2026-12-02",
    "id": "nvidia-893399060410"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
-   "title": "Senior Director, Integrated Circuit Product Engineering",
-   "location": "Israel, Yokneam",
-   "url": "https://jobs.nvidia.com/careers/job/893398874156",
-   "posted": "2026-11-23",
-   "id": "nvidia-893398874156"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
-   "title": "Senior Software and DevOps Development Engineer",
-   "location": "Israel, Yokneam",
-   "url": "https://jobs.nvidia.com/careers/job/893398591336",
-   "posted": "2026-11-06",
-   "id": "nvidia-893398591336"
   },
   {
    "source": "NVIDIA",
@@ -13150,15 +13546,6 @@
    "url": "https://jobs.nvidia.com/careers/job/893398741565",
    "posted": "2026-11-16",
    "id": "nvidia-893398741565"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
-   "title": "Senior DevOps & Software Engineer",
-   "location": "Israel, Yokneam",
-   "url": "https://jobs.nvidia.com/careers/job/893398591334",
-   "posted": "2026-11-26",
-   "id": "nvidia-893398591334"
   },
   {
    "source": "NVIDIA",
@@ -13366,15 +13753,6 @@
    "url": "https://jobs.nvidia.com/careers/job/893398023901",
    "posted": "2026-10-06",
    "id": "nvidia-893398023901"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
-   "title": "Director, Networking AI and HPC Clusters Infrastructure",
-   "location": "Israel, Yokneam",
-   "url": "https://jobs.nvidia.com/careers/job/893398194176",
-   "posted": "2026-12-19",
-   "id": "nvidia-893398194176"
   },
   {
    "source": "NVIDIA",
@@ -13730,15 +14108,6 @@
   {
    "source": "NVIDIA",
    "company": "NVIDIA",
-   "title": "Senior Product Quality and Reliability Engineer",
-   "location": "Israel, Yokneam",
-   "url": "https://jobs.nvidia.com/careers/job/893399060396",
-   "posted": "2026-12-02",
-   "id": "nvidia-893399060396"
-  },
-  {
-   "source": "NVIDIA",
-   "company": "NVIDIA",
    "title": "Senior Software Verification Engineer",
    "location": "Israel, Yokneam",
    "url": "https://jobs.nvidia.com/careers/job/893397548023",
@@ -13766,38 +14135,38 @@
   {
    "source": "NVIDIA",
    "company": "NVIDIA",
-   "title": "Infrastructure ME Procurement Team Manager",
+   "title": "Director, Networking AI and HPC Clusters Infrastructure",
    "location": "Israel, Yokneam",
-   "url": "https://jobs.nvidia.com/careers/job/893399354191",
-   "posted": "2026-12-16",
-   "id": "nvidia-893399354191"
+   "url": "https://jobs.nvidia.com/careers/job/893398194176",
+   "posted": "2026-12-19",
+   "id": "nvidia-893398194176"
   },
   {
    "source": "NVIDIA",
    "company": "NVIDIA",
-   "title": "Senior FC Verification and Simulation Infrastructure Engineer",
+   "title": "Senior Director, Integrated Circuit Product Engineering",
    "location": "Israel, Yokneam",
-   "url": "https://jobs.nvidia.com/careers/job/893399517490",
-   "posted": "2026-12-22",
-   "id": "nvidia-893399517490"
+   "url": "https://jobs.nvidia.com/careers/job/893398874156",
+   "posted": "2026-11-23",
+   "id": "nvidia-893398874156"
   },
   {
    "source": "NVIDIA",
    "company": "NVIDIA",
-   "title": "Senior Product Engineering Program Manager",
+   "title": "Senior Product Quality and Reliability Engineer",
    "location": "Israel, Yokneam",
-   "url": "https://jobs.nvidia.com/careers/job/893399525491",
-   "posted": "2026-12-23",
-   "id": "nvidia-893399525491"
+   "url": "https://jobs.nvidia.com/careers/job/893399060396",
+   "posted": "2026-12-02",
+   "id": "nvidia-893399060396"
   },
   {
    "source": "NVIDIA",
    "company": "NVIDIA",
-   "title": "Senior IC System Level Test Engineer",
+   "title": "Critical Component Product Engineer",
    "location": "Israel, Yokneam",
-   "url": "https://jobs.nvidia.com/careers/job/893399247175",
-   "posted": "2026-12-11",
-   "id": "nvidia-893399247175"
+   "url": "https://jobs.nvidia.com/careers/job/893395421567",
+   "posted": "2026-12-29",
+   "id": "nvidia-893395421567"
   },
   {
    "source": "NVIDIA",
@@ -13820,11 +14189,11 @@
   {
    "source": "Microsoft",
    "company": "Microsoft",
-   "title": "Security Researcher II /Senior Security Researcher - Microsoft Defender (Multiple Roles)",
-   "location": "Israel, Multiple Locations, Multiple Locations / Israel, Tel Aviv, Herzliya",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557075894",
-   "posted": "2026-11-22",
-   "id": "microsoft-1970393557075894"
+   "title": "Senior Software Engineer - GSA Windows Client",
+   "location": "Israel, Multiple Locations, Multiple Locations",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557137454",
+   "posted": "2026-12-16",
+   "id": "microsoft-1970393557137454"
   },
   {
    "source": "Microsoft",
@@ -13838,20 +14207,29 @@
   {
    "source": "Microsoft",
    "company": "Microsoft",
+   "title": "Security Researcher II /Senior Security Researcher - Microsoft Defender (Multiple Roles)",
+   "location": "Israel, Multiple Locations, Multiple Locations / Israel, Tel Aviv, Herzliya",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557075894",
+   "posted": "2026-11-22",
+   "id": "microsoft-1970393557075894"
+  },
+  {
+   "source": "Microsoft",
+   "company": "Microsoft",
+   "title": "Senior Software Engineer - Microsoft Security",
+   "location": "Israel, Multiple Locations, Multiple Locations",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557139717",
+   "posted": "2026-12-18",
+   "id": "microsoft-1970393557139717"
+  },
+  {
+   "source": "Microsoft",
+   "company": "Microsoft",
    "title": "Hardware Verification Engineer - Microsoft Azure",
    "location": "Israel, Multiple Locations, Multiple Locations",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557038901",
    "posted": "2026-12-08",
    "id": "microsoft-1970393557038901"
-  },
-  {
-   "source": "Microsoft",
-   "company": "Microsoft",
-   "title": "Group Product Manager - Security for AI",
-   "location": "Israel, Multiple Locations, Multiple Locations",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557108917",
-   "posted": "2026-12-06",
-   "id": "microsoft-1970393557108917"
   },
   {
    "source": "Microsoft",
@@ -13874,6 +14252,24 @@
   {
    "source": "Microsoft",
    "company": "Microsoft",
+   "title": "Product Manager & Senior Product Manager - Microsoft Security - Multiple Roles",
+   "location": "Israel, Multiple Locations, Multiple Locations",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557054159",
+   "posted": "2026-12-17",
+   "id": "microsoft-1970393557054159"
+  },
+  {
+   "source": "Microsoft",
+   "company": "Microsoft",
+   "title": "Group Product Manager - Security for AI",
+   "location": "Israel, Multiple Locations, Multiple Locations",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557108917",
+   "posted": "2026-12-06",
+   "id": "microsoft-1970393557108917"
+  },
+  {
+   "source": "Microsoft",
+   "company": "Microsoft",
    "title": "Principal Technical Product Manager (TPM) - Cryptography & Post-Quantum Security",
    "location": "Israel, Multiple Locations, Multiple Locations / Israel, Tel Aviv, Herzliya / Israel, Tel Aviv, Tel Aviv",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557054001",
@@ -13892,56 +14288,11 @@
   {
    "source": "Microsoft",
    "company": "Microsoft",
-   "title": "Senior Software Engineer - Microsoft Security",
-   "location": "Israel, Multiple Locations, Multiple Locations",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557139717",
-   "posted": "2026-12-18",
-   "id": "microsoft-1970393557139717"
-  },
-  {
-   "source": "Microsoft",
-   "company": "Microsoft",
-   "title": "Senior Software Engineer - GSA Windows Client",
-   "location": "Israel, Multiple Locations, Multiple Locations",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557137454",
-   "posted": "2026-12-16",
-   "id": "microsoft-1970393557137454"
-  },
-  {
-   "source": "Microsoft",
-   "company": "Microsoft",
-   "title": "Product Manager & Senior Product Manager - Microsoft Security - Multiple Roles",
-   "location": "Israel, Multiple Locations, Multiple Locations",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557054159",
-   "posted": "2026-12-17",
-   "id": "microsoft-1970393557054159"
-  },
-  {
-   "source": "Microsoft",
-   "company": "Microsoft",
    "title": "Principal Technical Program Manager - Microsoft Security",
    "location": "Israel, Multiple Locations, Multiple Locations",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557131491",
    "posted": "2026-12-20",
    "id": "microsoft-1970393557131491"
-  },
-  {
-   "source": "Microsoft",
-   "company": "Microsoft",
-   "title": "Senior/Principal Software Engineer - Cryptography & Post-Quantum Security (Multiple Roles)",
-   "location": "Israel, Tel Aviv, Herzliya / Israel, Tel Aviv, Tel Aviv / Israel, Southern, Beer-Sheva / Israel, Haifa, Haifa / Israel, Northern, Nazareth",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557070356",
-   "posted": "2026-11-10",
-   "id": "microsoft-1970393557070356"
-  },
-  {
-   "source": "Microsoft",
-   "company": "Microsoft",
-   "title": "Principal AI Optimization Software Engineering Manager",
-   "location": "Israel, Tel Aviv, Herzliya",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557043540",
-   "posted": "2026-10-20",
-   "id": "microsoft-1970393557043540"
   },
   {
    "source": "Microsoft",
@@ -13962,13 +14313,13 @@
    "id": "microsoft-1970393557108796"
   },
   {
-   "source": "Qualcomm",
-   "company": "Qualcomm",
-   "title": "V2X Customer Engineer -  Netanya",
-   "location": "Kfar-Netter, Israel",
-   "url": "https://careers.qualcomm.com/careers/job/446720516229",
-   "posted": "2026-08-19",
-   "id": "qualcomm-446720516229"
+   "source": "Microsoft",
+   "company": "Microsoft",
+   "title": "Principal AI Optimization Software Engineering Manager",
+   "location": "Israel, Tel Aviv, Herzliya",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557043540",
+   "posted": "2026-10-20",
+   "id": "microsoft-1970393557043540"
   },
   {
    "source": "Qualcomm",
@@ -13982,83 +14333,29 @@
   {
    "source": "Qualcomm",
    "company": "Qualcomm",
+   "title": "V2X Customer Engineer -  Netanya",
+   "location": "Kfar-Netter, Israel",
+   "url": "https://careers.qualcomm.com/careers/job/446720516229",
+   "posted": "2026-08-19",
+   "id": "qualcomm-446720516229"
+  },
+  {
+   "source": "Qualcomm",
+   "company": "Qualcomm",
+   "title": "Design Engineer - Hod Hasharon",
+   "location": "Hod Hasharon, Haifa District, Israel",
+   "url": "https://careers.qualcomm.com/careers/job/446720932891",
+   "posted": "2026-10-07",
+   "id": "qualcomm-446720932891"
+  },
+  {
+   "source": "Qualcomm",
+   "company": "Qualcomm",
    "title": "Staff Hardware Engineer - Hod Hasharon",
    "location": "Hod Hasharon, Haifa District, Israel",
    "url": "https://careers.qualcomm.com/careers/job/446722593370",
    "posted": "2026-12-10",
    "id": "qualcomm-446722593370"
-  },
-  {
-   "source": "Qualcomm",
-   "company": "Qualcomm",
-   "title": "RISCV CPU Architect (SW position) – Performance Modeling - Hod Hasharon",
-   "location": "Hod Hasharon, Haifa District, Israel",
-   "url": "https://careers.qualcomm.com/careers/job/446722355698",
-   "posted": "2026-11-26",
-   "id": "qualcomm-446722355698"
-  },
-  {
-   "source": "Qualcomm",
-   "company": "Qualcomm",
-   "title": "Senior VLSI Design Engineer - Hod Hasharon",
-   "location": "Hod Hasharon, Haifa District, Israel",
-   "url": "https://careers.qualcomm.com/careers/job/446720246521",
-   "posted": "2026-12-22",
-   "id": "qualcomm-446720246521"
-  },
-  {
-   "source": "Qualcomm",
-   "company": "Qualcomm",
-   "title": "Pre-Silicon Verification Engineer - Hod Hasharon",
-   "location": "Hod Hasharon, Haifa District, Israel",
-   "url": "https://careers.qualcomm.com/careers/job/446720273102",
-   "posted": "2026-08-27",
-   "id": "qualcomm-446720273102"
-  },
-  {
-   "source": "Qualcomm",
-   "company": "Qualcomm",
-   "title": "Algorithm Engineer - Hod Hasharon",
-   "location": "Hod Hasharon, Haifa District, Israel",
-   "url": "https://careers.qualcomm.com/careers/job/446721222578",
-   "posted": "2026-10-06",
-   "id": "qualcomm-446721222578"
-  },
-  {
-   "source": "Qualcomm",
-   "company": "Qualcomm",
-   "title": "Algorithm Engineer, Senior  - Hod Hasharon",
-   "location": "Hod Hasharon, Haifa District, Israel",
-   "url": "https://careers.qualcomm.com/careers/job/446721223819",
-   "posted": "2026-10-06",
-   "id": "qualcomm-446721223819"
-  },
-  {
-   "source": "Qualcomm",
-   "company": "Qualcomm",
-   "title": "RTL Verification Engineer  - Hod HaSharon",
-   "location": "Hod Hasharon, Haifa District, Israel",
-   "url": "https://careers.qualcomm.com/careers/job/446722610336",
-   "posted": "2026-12-10",
-   "id": "qualcomm-446722610336"
-  },
-  {
-   "source": "Qualcomm",
-   "company": "Qualcomm",
-   "title": "System Validation Engineer, Senior",
-   "location": "Hod Hasharon, Haifa District, Israel",
-   "url": "https://careers.qualcomm.com/careers/job/446718592961",
-   "posted": "2026-05-21",
-   "id": "qualcomm-446718592961"
-  },
-  {
-   "source": "Qualcomm",
-   "company": "Qualcomm",
-   "title": "FY27 Intern - Firmware Engineer Intern | 5G/6G Modem FW/RF - Hod Hasharon",
-   "location": "Hod Hasharon, Haifa District, Israel",
-   "url": "https://careers.qualcomm.com/careers/job/446722756792",
-   "posted": "2026-12-16",
-   "id": "qualcomm-446722756792"
   },
   {
    "source": "Qualcomm",
@@ -14081,6 +14378,24 @@
   {
    "source": "Qualcomm",
    "company": "Qualcomm",
+   "title": "Senior VLSI Design Engineer - Hod Hasharon",
+   "location": "Hod Hasharon, Haifa District, Israel",
+   "url": "https://careers.qualcomm.com/careers/job/446720246521",
+   "posted": "2026-12-22",
+   "id": "qualcomm-446720246521"
+  },
+  {
+   "source": "Qualcomm",
+   "company": "Qualcomm",
+   "title": "Pre-Silicon Verification Engineer - Hod Hasharon",
+   "location": "Hod Hasharon, Haifa District, Israel",
+   "url": "https://careers.qualcomm.com/careers/job/446720273102",
+   "posted": "2026-08-27",
+   "id": "qualcomm-446720273102"
+  },
+  {
+   "source": "Qualcomm",
+   "company": "Qualcomm",
    "title": "Senior Test Engineer - Hod Hasharon",
    "location": "Hod Hasharon, Haifa District, Israel",
    "url": "https://careers.qualcomm.com/careers/job/446720247451",
@@ -14090,11 +14405,29 @@
   {
    "source": "Qualcomm",
    "company": "Qualcomm",
-   "title": "Design Engineer - Hod Hasharon",
+   "title": "RISCV CPU Architect (SW position) – Performance Modeling - Hod Hasharon",
    "location": "Hod Hasharon, Haifa District, Israel",
-   "url": "https://careers.qualcomm.com/careers/job/446720932891",
-   "posted": "2026-10-07",
-   "id": "qualcomm-446720932891"
+   "url": "https://careers.qualcomm.com/careers/job/446722355698",
+   "posted": "2026-11-26",
+   "id": "qualcomm-446722355698"
+  },
+  {
+   "source": "Qualcomm",
+   "company": "Qualcomm",
+   "title": "FY27 Intern - Firmware Engineer Intern | 5G/6G Modem FW/RF - Hod Hasharon",
+   "location": "Hod Hasharon, Haifa District, Israel",
+   "url": "https://careers.qualcomm.com/careers/job/446722756792",
+   "posted": "2026-12-16",
+   "id": "qualcomm-446722756792"
+  },
+  {
+   "source": "Qualcomm",
+   "company": "Qualcomm",
+   "title": "Physical Design Engineer, Staff - Hod Hasharon",
+   "location": "Hod Hasharon, Haifa District, Israel",
+   "url": "https://careers.qualcomm.com/careers/job/446720273139",
+   "posted": "2026-10-01",
+   "id": "qualcomm-446720273139"
   },
   {
    "source": "Qualcomm",
@@ -14135,11 +14468,47 @@
   {
    "source": "Qualcomm",
    "company": "Qualcomm",
-   "title": "Physical Design Engineer, Staff - Hod Hasharon",
+   "title": "RTL Verification Engineer  - Hod HaSharon",
    "location": "Hod Hasharon, Haifa District, Israel",
-   "url": "https://careers.qualcomm.com/careers/job/446720273139",
-   "posted": "2026-10-01",
-   "id": "qualcomm-446720273139"
+   "url": "https://careers.qualcomm.com/careers/job/446722610336",
+   "posted": "2026-12-10",
+   "id": "qualcomm-446722610336"
+  },
+  {
+   "source": "Qualcomm",
+   "company": "Qualcomm",
+   "title": "Algorithm Engineer - Hod Hasharon",
+   "location": "Hod Hasharon, Haifa District, Israel",
+   "url": "https://careers.qualcomm.com/careers/job/446721222578",
+   "posted": "2026-10-06",
+   "id": "qualcomm-446721222578"
+  },
+  {
+   "source": "Qualcomm",
+   "company": "Qualcomm",
+   "title": "Algorithm Engineer, Senior  - Hod Hasharon",
+   "location": "Hod Hasharon, Haifa District, Israel",
+   "url": "https://careers.qualcomm.com/careers/job/446721223819",
+   "posted": "2026-10-06",
+   "id": "qualcomm-446721223819"
+  },
+  {
+   "source": "Qualcomm",
+   "company": "Qualcomm",
+   "title": "System Validation Engineer, Senior",
+   "location": "Hod Hasharon, Haifa District, Israel",
+   "url": "https://careers.qualcomm.com/careers/job/446718592961",
+   "posted": "2026-05-21",
+   "id": "qualcomm-446718592961"
+  },
+  {
+   "source": "Qualcomm",
+   "company": "Qualcomm",
+   "title": "Hardware Engineer Senior - Hod Hasharon",
+   "location": "Hod Hasharon, Haifa District, Israel",
+   "url": "https://careers.qualcomm.com/careers/job/446722593388",
+   "posted": "2026-12-10",
+   "id": "qualcomm-446722593388"
   },
   {
    "source": "Qualcomm",
@@ -14162,47 +14531,11 @@
   {
    "source": "Qualcomm",
    "company": "Qualcomm",
-   "title": "Hardware Engineer Senior - Hod Hasharon",
-   "location": "Hod Hasharon, Haifa District, Israel",
-   "url": "https://careers.qualcomm.com/careers/job/446722593388",
-   "posted": "2026-12-10",
-   "id": "qualcomm-446722593388"
-  },
-  {
-   "source": "Qualcomm",
-   "company": "Qualcomm",
-   "title": "Engineer Senior - RF Software team - Haifa",
-   "location": "Haifa, Haifa District, Israel",
-   "url": "https://careers.qualcomm.com/careers/job/446721741529",
-   "posted": "2026-11-25",
-   "id": "qualcomm-446721741529"
-  },
-  {
-   "source": "Qualcomm",
-   "company": "Qualcomm",
    "title": "Camera Modeling Engineer - Haifa",
    "location": "Haifa, Haifa District, Israel",
    "url": "https://careers.qualcomm.com/careers/job/446722329162",
    "posted": "2026-11-24",
    "id": "qualcomm-446722329162"
-  },
-  {
-   "source": "Qualcomm",
-   "company": "Qualcomm",
-   "title": "HW RF Board Designer - Haifa",
-   "location": "Haifa, Haifa District, Israel",
-   "url": "https://careers.qualcomm.com/careers/job/446722366373",
-   "posted": "2026-11-26",
-   "id": "qualcomm-446722366373"
-  },
-  {
-   "source": "Qualcomm",
-   "company": "Qualcomm",
-   "title": "Design Verification Engineer  - Haifa",
-   "location": "Haifa, Haifa District, Israel",
-   "url": "https://careers.qualcomm.com/careers/job/446721455859",
-   "posted": "2026-12-02",
-   "id": "qualcomm-446721455859"
   },
   {
    "source": "Qualcomm",
@@ -14216,11 +14549,29 @@
   {
    "source": "Qualcomm",
    "company": "Qualcomm",
+   "title": "Engineer Senior - RF Software team - Haifa",
+   "location": "Haifa, Haifa District, Israel",
+   "url": "https://careers.qualcomm.com/careers/job/446721741529",
+   "posted": "2026-11-25",
+   "id": "qualcomm-446721741529"
+  },
+  {
+   "source": "Qualcomm",
+   "company": "Qualcomm",
    "title": "Image Processing Engineer, Algorithms and Architecture - Haifa",
    "location": "Haifa, Haifa District, Israel",
    "url": "https://careers.qualcomm.com/careers/job/446721036129",
    "posted": "2026-10-12",
    "id": "qualcomm-446721036129"
+  },
+  {
+   "source": "Qualcomm",
+   "company": "Qualcomm",
+   "title": "HW RF Board Designer - Haifa",
+   "location": "Haifa, Haifa District, Israel",
+   "url": "https://careers.qualcomm.com/careers/job/446722366373",
+   "posted": "2026-11-26",
+   "id": "qualcomm-446722366373"
   },
   {
    "source": "Qualcomm",
@@ -14232,6 +14583,15 @@
    "id": "qualcomm-446718149954"
   },
   {
+   "source": "Qualcomm",
+   "company": "Qualcomm",
+   "title": "Design Verification Engineer  - Haifa",
+   "location": "Haifa, Haifa District, Israel",
+   "url": "https://careers.qualcomm.com/careers/job/446721455859",
+   "posted": "2026-12-02",
+   "id": "qualcomm-446721455859"
+  },
+  {
    "source": "PayPal",
    "company": "PayPal",
    "title": "Bookkeeper",
@@ -14239,6 +14599,15 @@
    "url": "https://paypal.eightfold.ai/careers/job/274924076885",
    "posted": "2026-12-23",
    "id": "paypal-274924076885"
+  },
+  {
+   "source": "Millennium",
+   "company": "Millennium",
+   "title": "Quantitative Researcher",
+   "location": "Tel Aviv, Israel",
+   "url": "https://mlp.eightfold.ai/careers/job/755956179163",
+   "posted": "2026-05-14",
+   "id": "mlp-755956179163"
   },
   {
    "source": "Millennium",
@@ -14277,15 +14646,6 @@
    "id": "mlp-755960645880"
   },
   {
-   "source": "Millennium",
-   "company": "Millennium",
-   "title": "Quantitative Researcher",
-   "location": "Tel Aviv, Israel",
-   "url": "https://mlp.eightfold.ai/careers/job/755956179163",
-   "posted": "2026-05-14",
-   "id": "mlp-755956179163"
-  },
-  {
    "source": "Amazon",
    "company": "Annapurna Labs Ltd.",
    "title": "System Software Data Engineer, System SW group",
@@ -14302,6 +14662,15 @@
    "url": "https://www.amazon.jobs/en/jobs/10637818/software-embedded-manager-annapurna-labs",
    "posted": "2026-12-28",
    "id": "amazon-10637818"
+  },
+  {
+   "source": "Amazon",
+   "company": "Annapurna Labs Ltd.",
+   "title": "Senior Manager, Analog IP Design, Analog IP Design",
+   "location": "Haifa, Israel",
+   "url": "https://www.amazon.jobs/en/jobs/10638361/senior-manager-analog-ip-design-analog-ip-design",
+   "posted": "2026-12-29",
+   "id": "amazon-10638361"
   },
   {
    "source": "Amazon",
@@ -14765,9 +15134,9 @@
   {
    "source": "Amazon",
    "company": "Annapurna Labs Ltd.",
-   "title": "Hardware Technical Program Manager, Nitro Team",
+   "title": "Products Integrator, Nitro Team",
    "location": "Haifa, Israel",
-   "url": "https://www.amazon.jobs/en/jobs/10589065/hardware-technical-program-manager-nitro-team",
+   "url": "https://www.amazon.jobs/en/jobs/10589065/products-integrator-nitro-team",
    "posted": "2026-10-29",
    "id": "amazon-10589065"
   },
@@ -15476,6 +15845,51 @@
   {
    "source": "Elbit",
    "company": "Elbit Systems",
+   "title": "PMO Team Leader",
+   "location": "South Israel",
+   "url": "https://elbitsystemscareer.com/job/?jid=21377",
+   "posted": "2026-12-28",
+   "id": "el-21377"
+  },
+  {
+   "source": "Elbit",
+   "company": "Elbit Systems",
+   "title": "מנהל.ת תכנית",
+   "location": "North Israel",
+   "url": "https://elbitsystemscareer.com/job/?jid=20686",
+   "posted": "2026-06-08",
+   "id": "el-20686"
+  },
+  {
+   "source": "Elbit",
+   "company": "Elbit Systems",
+   "title": "מהנדס.ת איכות בתפעול",
+   "location": "Center Israel",
+   "url": "https://elbitsystemscareer.com/job/?jid=19346",
+   "posted": "2025-03-27",
+   "id": "el-19346"
+  },
+  {
+   "source": "Elbit",
+   "company": "Elbit Systems",
+   "title": "Business Development and Marketing Leader",
+   "location": "Center Israel",
+   "url": "https://elbitsystemscareer.com/job/?jid=21154",
+   "posted": "2026-10-19",
+   "id": "el-21154"
+  },
+  {
+   "source": "Elbit",
+   "company": "Elbit Systems",
+   "title": "מהנדס.ת צבד\"ים",
+   "location": "South Israel",
+   "url": "https://elbitsystemscareer.com/job/?jid=21375",
+   "posted": "2026-12-28",
+   "id": "el-21375"
+  },
+  {
+   "source": "Elbit",
+   "company": "Elbit Systems",
    "title": "ראש.ת צוות CNC",
    "location": "North Israel",
    "url": "https://elbitsystemscareer.com/job/?jid=19995",
@@ -15508,15 +15922,6 @@
    "url": "https://elbitsystemscareer.com/job/?jid=17824",
    "posted": "2023-06-28",
    "id": "el-17824"
-  },
-  {
-   "source": "Elbit",
-   "company": "Elbit Systems",
-   "title": "מהנדס.ת צבד\"ים",
-   "location": "South Israel",
-   "url": "https://elbitsystemscareer.com/job/?jid=21375",
-   "posted": "2026-12-28",
-   "id": "el-21375"
   },
   {
    "source": "Elbit",
@@ -15598,15 +16003,6 @@
    "url": "https://elbitsystemscareer.com/job/?jid=20970",
    "posted": "2026-08-25",
    "id": "el-20970"
-  },
-  {
-   "source": "Elbit",
-   "company": "Elbit Systems",
-   "title": "מהנדס.ת איכות בתפעול",
-   "location": "Center Israel",
-   "url": "https://elbitsystemscareer.com/job/?jid=19346",
-   "posted": "2025-03-27",
-   "id": "el-19346"
   },
   {
    "source": "Elbit",
@@ -17695,15 +18091,6 @@
    "url": "https://elbitsystemscareer.com/job/?jid=21226",
    "posted": "2024-07-09",
    "id": "el-21226"
-  },
-  {
-   "source": "Elbit",
-   "company": "Elbit Systems",
-   "title": "מנהל.ת שיווק",
-   "location": "Center Israel",
-   "url": "https://elbitsystemscareer.com/job/?jid=21154",
-   "posted": "2026-10-19",
-   "id": "el-21154"
   },
   {
    "source": "Elbit",
@@ -19985,15 +20372,6 @@
   {
    "source": "Elbit",
    "company": "Elbit Systems",
-   "title": "מרכיב.ה מכאני",
-   "location": "Center Israel",
-   "url": "https://elbitsystemscareer.com/job/?jid=19881",
-   "posted": "2025-03-03",
-   "id": "el-19881"
-  },
-  {
-   "source": "Elbit",
-   "company": "Elbit Systems",
    "title": "מחסנאי.ת מלגזנ.ית",
    "location": "Center Israel",
    "url": "https://elbitsystemscareer.com/job/?jid=19510",
@@ -20003,11 +20381,11 @@
   {
    "source": "Elbit",
    "company": "Elbit Systems",
-   "title": "טכנאי.ת DEBUG",
-   "location": "North Israel",
-   "url": "https://elbitsystemscareer.com/job/?jid=19646",
-   "posted": "2024-11-06",
-   "id": "el-19646"
+   "title": "מרכיב.ה מכאני",
+   "location": "Center Israel",
+   "url": "https://elbitsystemscareer.com/job/?jid=19881",
+   "posted": "2025-03-03",
+   "id": "el-19881"
   },
   {
    "source": "Elbit",
@@ -20017,6 +20395,15 @@
    "url": "https://elbitsystemscareer.com/job/?jid=19668",
    "posted": "2025-04-29",
    "id": "el-19668"
+  },
+  {
+   "source": "Elbit",
+   "company": "Elbit Systems",
+   "title": "טכנאי.ת DEBUG",
+   "location": "North Israel",
+   "url": "https://elbitsystemscareer.com/job/?jid=19646",
+   "posted": "2024-11-06",
+   "id": "el-19646"
   },
   {
    "source": "Elbit",
@@ -20125,15 +20512,6 @@
    "url": "https://elbitsystemscareer.com/job/?jid=17156",
    "posted": "2023-02-13",
    "id": "el-17156"
-  },
-  {
-   "source": "Elbit",
-   "company": "Elbit Systems",
-   "title": "מנהל.ת תכנית",
-   "location": "North Israel",
-   "url": "https://elbitsystemscareer.com/job/?jid=20686",
-   "posted": "2026-06-08",
-   "id": "el-20686"
   },
   {
    "source": "Elbit",
@@ -20570,20 +20948,20 @@
   {
    "source": "Elbit",
    "company": "Elbit Systems",
-   "title": "קניין.ית טכנולוגי.ת",
-   "location": "North Israel",
-   "url": "https://elbitsystemscareer.com/job/?jid=20770",
-   "posted": "2026-07-01",
-   "id": "el-20770"
-  },
-  {
-   "source": "Elbit",
-   "company": "Elbit Systems",
    "title": "ראש.ת תחום מערכות אלקטרומכניות",
    "location": "Sharon Israel",
    "url": "https://elbitsystemscareer.com/job/?jid=19985",
    "posted": "2026-02-03",
    "id": "el-19985"
+  },
+  {
+   "source": "Elbit",
+   "company": "Elbit Systems",
+   "title": "קניין.ית טכנולוגי.ת",
+   "location": "North Israel",
+   "url": "https://elbitsystemscareer.com/job/?jid=20770",
+   "posted": "2026-07-01",
+   "id": "el-20770"
   },
   {
    "source": "Elbit",
