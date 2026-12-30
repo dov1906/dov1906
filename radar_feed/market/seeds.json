@@ -2281,6 +2281,7 @@
 "boards": {
 "greenhouse": [
 "nextinsurance66",
+"tenableinc",
 "lightforceorthodontics",
 "asteralabs",
 "ashleydigital",
@@ -2389,7 +2390,8 @@
 "Fortinet|edel.fa.us2.oraclecloud.com|CX_2001",
 "Akamai|fa-extu-saasfaprod1.fa.ocs.oraclecloud.com|CX_1",
 "Oracle|eeho.fa.us2.oraclecloud.com|CX_45001",
-"JPMorgan|jpmc.fa.oraclecloud.com|CX_1001"
+"JPMorgan|jpmc.fa.oraclecloud.com|CX_1001",
+"Dell|enterpriseplatform.dell.com|careers"
 ],
 "eightfold": [
 "NVIDIA|jobs.nvidia.com|nvidia.com",
