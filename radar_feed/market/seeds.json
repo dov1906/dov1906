@@ -1678,6 +1678,14 @@
 "url": "https://islo.dev/careers"
 },
 {
+"name": "darrow",
+"url": "https://www.darrow.ai/company/careers"
+},
+{
+"name": "controlmonkey",
+"url": "https://controlmonkey.io/careers/"
+},
+{
 "name": "istrallc",
 "url": "https://istrallc.com/careers-"
 },
@@ -2344,6 +2352,7 @@
 "terrasecurity/1B.006",
 "variant/3B.00B",
 "hailo/D5.007",
+"incredibuild/66.00F",
 "etoro/41.009",
 "elementor/A3.00F",
 "foretellix/84.007"
