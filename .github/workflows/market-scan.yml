@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   push:
     branches: [market-scan]
-    paths: ["radar_feed/market/scan.py", "radar_feed/market/seeds.json", ".github/workflows/market-scan.yml"]
+    paths: ["radar_feed/market/scan.py", "radar_feed/market/seeds.json", "radar_feed/market/run", ".github/workflows/market-scan.yml"]
 
 permissions:
   contents: write
