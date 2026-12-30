@@ -371,6 +371,7 @@
 "GE HealthCare|gehc|wd5|GEHC_ExternalSite",
 "General Motors|generalmotors|wd5|Careers_GM",
 "Genesys|genesys|wd1|Genesys",
+"HPE (Juniper)|hpe|wd5|Jobsathpe",
 "HPE|hpe|wd5|Jobsathpe",
 "HP|hp|wd5|ExternalCareerSite",
 "Intel|intel|wd1|External",
@@ -388,6 +389,7 @@
 "Red Hat|redhat|wd5|jobs",
 "Salesforce|salesforce|wd12|External_Career_Site",
 "Thales|thales|wd3|Careers",
-"Workday|workday|wd5|Workday"
+"Workday|workday|wd5|Workday",
+"ZOLL Medical|zoll|wd5|ZOLLMedicalCorp"
 ]
 }
