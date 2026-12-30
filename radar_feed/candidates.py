@@ -123,7 +123,8 @@ ROLE = re.compile(r"engineer|developer|programmer|devops|\bsre\b|\bsde\b|\bswe\b
                   r"software|firmware|full.?stack|back-?end|מפתח|מהנדס|פיתוח|תוכנה|פולסטאק|פול סטאק|בקאנד|בק אנד|דבאופס", re.I)
 NONDEV = re.compile(r"account (executive|manager)|counsel|legal|attorney|editor|creator|designer|marketing|"
                     r"business development|finance|accountant|writer|recruit|talent|partner|evangelist|advocate|"
-                    r"trainer|instructor|operations manager|procurement|buyer|technician|operator", re.I)
+                    r"trainer|instructor|operations manager|procurement|buyer|technician|operator|"
+                    r"הדרכה|מדריך|למידה|priority|wordpress", re.I)
 SOFT = {"research engineer, boîte hors liste", "algorithmes hors ML", "Haïfa ou nord hors tier 1",
         "solutions non IA"}
 
