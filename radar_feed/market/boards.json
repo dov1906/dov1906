@@ -1,5 +1,6 @@
 {
 "ashby": [
+"1password",
 "4M",
 "Crusoe",
 "HUMAN",
@@ -66,6 +67,7 @@
 "surgimate",
 "traysar",
 "unit",
+"vanta",
 "wand-ai",
 "wayve",
 "windward",
@@ -372,7 +374,8 @@
 "tperson"
 ],
 "workable": [
-"autofleet"
+"autofleet",
+"regatta-3"
 ],
 "workday": [
 "Adobe|adobe|wd5|external_experienced",
@@ -406,6 +409,7 @@
 "Philips|philips|wd3|jobs-and-careers",
 "Proofpoint|proofpoint|wd5|ProofpointCareers",
 "Red Hat|redhat|wd5|jobs",
+"SailPoint|sailpoint|wd1|SailPoint",
 "Salesforce|salesforce|wd12|External_Career_Site",
 "Thales|thales|wd3|Careers",
 "Workday|workday|wd5|Workday",
