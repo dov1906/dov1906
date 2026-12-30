@@ -441,7 +441,7 @@ def look(entry):
                         r"usa|new-york|london|uk|boston|germany|india|spain|france|poland|ukraine|canada|singapore|japan|remote-us", place) else ""),
                         link, "", uid, text))
                 note(f"site:{name}", k, len(pos))
-                return found, "ok"
+                return found, "site"
             if found:
                 return found, "ok"
             err = f"page read, no known recruiting tool ({r.url[:80]})"
@@ -533,7 +533,9 @@ def main():
             u = next(x for x in us if U.urlparse(x).netloc == h)
             m = re.match(r"https?://[^/]+/[^?#]*?(?:careers?|jobs?|positions?|join)[^/?#]*", u, re.I)
             pages.append({"name": c, "url": m.group(0) if m else f"https://{h}/careers"})
+    sites = load("sites.json", {})
     todo = [p for p in pages if tried.get("page:" + (p.get("url") or p.get("domain")), "") < fresh]
+    todo += [{"name": n, "url": u} for u, n in sites.items() if u not in {p.get("url") for p in todo}]
     results = {}
 
     def job(p):
@@ -543,6 +545,8 @@ def main():
         k = p.get("url") or p.get("domain")
         with LOCK:
             results[k] = {"name": p.get("name"), "found": sorted(map(list, f)), "why": e}
+            if e == "site":
+                sites[p.get("url") or p.get("domain")] = p.get("name") or ""
             known.update(f)
     with ThreadPoolExecutor(24) as ex:
         list(ex.map(job, todo))
@@ -550,7 +554,8 @@ def main():
 
     # names tried against the public APIs, once a month
     old = (NOW - timedelta(days=30)).date().isoformat()
-    names = [n for n in seeds.get("names", []) if tried.get("name:" + n, "") < old]
+    names = [n for n in dict.fromkeys(seeds.get("names", []) + sorted(c for c in companies if c and len(c) < 40))
+             if tried.get("name:" + n, "") < old]
     today = NOW.date().isoformat()
 
     def guess(n):
@@ -601,6 +606,7 @@ def main():
         if s.get("il") or (a, b) in start:
             keep.setdefault(a, []).append(b)
     (HERE / "boards.json").write_text(json.dumps({a: sorted(l) for a, l in sorted(keep.items())}, indent=0, ensure_ascii=False))
+    (HERE / "sites.json").write_text(json.dumps(sites, indent=0, sort_keys=True, ensure_ascii=False))
     for k, v in results.items():
         if v["found"] or "no known" not in v["why"]:
             tried["page:" + k] = today

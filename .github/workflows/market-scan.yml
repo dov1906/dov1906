@@ -31,7 +31,7 @@ jobs:
         run: |
           git config user.name "radar-feed-bot"
           git config user.email "radar-feed-bot@users.noreply.github.com"
-          git add feeds/market.json feeds/market_status.json radar_feed/market/boards.json radar_feed/market/tried.json
+          git add feeds/market.json feeds/market_status.json radar_feed/market/boards.json radar_feed/market/tried.json radar_feed/market/sites.json
           git diff --cached --quiet || git commit -m "Market scan $(date -u +%FT%H:%MZ)"
           git pull --rebase -q || true
           git push
