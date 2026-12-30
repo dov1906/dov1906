@@ -1,0 +1,4161 @@
+{
+"generated": "2026-12-30T01:18:27.116752+00:00",
+"seconds": 389,
+"boards": {
+"list1": {
+"il": 3310,
+"head": [
+"﻿\"company\"",
+"category",
+"size",
+"title",
+"level",
+"city",
+"url",
+"updated"
+],
+"files": [
+"jobs/admin.csv",
+"jobs/business.csv",
+"jobs/data-science.csv",
+"jobs/design.csv",
+"jobs/devops.csv",
+"jobs/finance.csv",
+"jobs/frontend.csv",
+"jobs/hardware.csv",
+"jobs/hr.csv",
+"jobs/legal.csv",
+"jobs/marketing.csv",
+"jobs/procurement-operations.csv",
+"jobs/product.csv",
+"jobs/project-management.csv",
+"jobs/qa.csv",
+"jobs/sales.csv",
+"jobs/security.csv",
+"jobs/software.csv",
+"jobs/support.csv"
+]
+},
+"list2": {
+"il": 867
+},
+"site:coralogix": {
+"il": 20,
+"all": 34
+},
+"site:imagene-ai": {
+"il": 5,
+"all": 5
+},
+"site:mize": {
+"il": 10,
+"all": 12
+},
+"site:nym": {
+"il": 3,
+"all": 5
+},
+"site:personetics": {
+"il": 5,
+"all": 6
+},
+"site:novee": {
+"il": 8,
+"all": 13
+},
+"site:play-perfect": {
+"il": 13,
+"all": 13
+},
+"site:qodo": {
+"il": 5,
+"all": 8
+},
+"site:silverfort": {
+"il": 16,
+"all": 24
+},
+"site:notraffic": {
+"il": 28,
+"all": 28
+},
+"site:scopiolabs": {
+"il": 2,
+"all": 2
+},
+"site:pixellot": {
+"il": 5,
+"all": 5
+},
+"site:Nym": {
+"il": 3,
+"all": 5
+},
+"site:Istra Research": {
+"il": 4,
+"all": 4
+},
+"site:We Ankor": {
+"il": 1,
+"all": 1
+},
+"site:Solidus": {
+"il": 3,
+"all": 3
+},
+"site:Newphotonics": {
+"il": 8,
+"all": 8
+},
+"site:Kissterra": {
+"il": 3,
+"all": 3
+},
+"site:AppDome": {
+"il": 8,
+"all": 10
+},
+"site:Alma Lasers": {
+"il": 11,
+"all": 15
+},
+"site:istrallc": {
+"il": 4,
+"all": 4
+},
+"site:OP Innovate": {
+"il": 3,
+"all": 3
+},
+"site:pentera": {
+"il": 33,
+"all": 37
+},
+"ashby:HUMAN": {
+"il": 1,
+"all": 8
+},
+"ashby:4M": {
+"il": 2,
+"all": 4
+},
+"ashby:Irregular": {
+"il": 7,
+"all": 7
+},
+"ashby:arsenals": {
+"il": 0,
+"all": 11
+},
+"ashby:Snappy": {
+"il": 1,
+"all": 4
+},
+"ashby:authzed": {
+"il": 0,
+"all": 5
+},
+"ashby:Crusoe": {
+"il": 3,
+"all": 238
+},
+"ashby:SearchApi": {
+"il": 16,
+"all": 16
+},
+"ashby:beach-bum": {
+"il": 1,
+"all": 1
+},
+"ashby:bay": {
+"il": 3,
+"all": 11
+},
+"ashby:abridge": {
+"il": 0,
+"all": 36
+},
+"ashby:bold": {
+"il": 0,
+"all": 0
+},
+"ashby:act": {
+"il": 0,
+"all": 0
+},
+"ashby:bounce": {
+"il": 0,
+"all": 8
+},
+"ashby:aleph": {
+"il": 0,
+"all": 23
+},
+"ashby:bunch": {
+"il": 0,
+"all": 29
+},
+"ashby:bynder": {
+"il": 0,
+"all": 27
+},
+"ashby:chalk": {
+"il": 1,
+"all": 21
+},
+"ashby:camunda": {
+"il": 2,
+"all": 45
+},
+"ashby:clerk": {
+"il": 0,
+"all": 1
+},
+"ashby:chamelio": {
+"il": 5,
+"all": 11
+},
+"ashby:astera": {
+"il": 0,
+"all": 47
+},
+"ashby:atlan": {
+"il": 0,
+"all": 6
+},
+"ashby:coinbase": {
+"il": 0,
+"all": 0
+},
+"ashby:Stencil": {
+"il": 2,
+"all": 2
+},
+"ashby:constructor": {
+"il": 0,
+"all": 37
+},
+"ashby:corma": {
+"il": 0,
+"all": 0
+},
+"ashby:credo": {
+"il": 10,
+"all": 25
+},
+"ashby:aim": {
+"il": 0,
+"all": 22
+},
+"ashby:cube": {
+"il": 0,
+"all": 17
+},
+"ashby:decagon": {
+"il": 0,
+"all": 86
+},
+"ashby:allium": {
+"il": 0,
+"all": 9
+},
+"ashby:drata": {
+"il": 0,
+"all": 7
+},
+"ashby:doit": {
+"il": 0,
+"all": 1027
+},
+"ashby:eleos": {
+"il": 0,
+"all": 1
+},
+"ashby:apollo": {
+"il": 0,
+"all": 28
+},
+"ashby:edelbyte": {
+"il": 0,
+"all": 0
+},
+"ashby:elliptic": {
+"il": 0,
+"all": 21
+},
+"ashby:encord": {
+"il": 0,
+"all": 33
+},
+"ashby:eon": {
+"il": 0,
+"all": 8
+},
+"ashby:clickhouse": {
+"il": 8,
+"all": 229
+},
+"ashby:evervault": {
+"il": 0,
+"all": 6
+},
+"ashby:ex-co": {
+"il": 0,
+"all": 0
+},
+"ashby:fathom": {
+"il": 0,
+"all": 0
+},
+"ashby:cribl": {
+"il": 3,
+"all": 65
+},
+"ashby:finout": {
+"il": 3,
+"all": 13
+},
+"ashby:forethought": {
+"il": 0,
+"all": 2
+},
+"ashby:forge": {
+"il": 0,
+"all": 2
+},
+"ashby:alma": {
+"il": 0,
+"all": 27
+},
+"ashby:gainsight": {
+"il": 0,
+"all": 28
+},
+"ashby:glide": {
+"il": 0,
+"all": 10
+},
+"ashby:glow": {
+"il": 7,
+"all": 27
+},
+"ashby:harmonic": {
+"il": 0,
+"all": 11
+},
+"ashby:alta": {
+"il": 0,
+"all": 7
+},
+"ashby:granica": {
+"il": 0,
+"all": 10
+},
+"ashby:comet": {
+"il": 0,
+"all": 0
+},
+"ashby:honeydew": {
+"il": 0,
+"all": 10
+},
+"ashby:hud": {
+"il": 0,
+"all": 33
+},
+"ashby:honeybook": {
+"il": 9,
+"all": 9
+},
+"ashby:fig": {
+"il": 0,
+"all": 1
+},
+"ashby:imper": {
+"il": 1,
+"all": 1
+},
+"ashby:human": {
+"il": 1,
+"all": 8
+},
+"ashby:huskeys": {
+"il": 5,
+"all": 6
+},
+"ashby:insightpartners": {
+"il": 0,
+"all": 0
+},
+"ashby:demandbase": {
+"il": 0,
+"all": 13
+},
+"ashby:foundational": {
+"il": 0,
+"all": 31
+},
+"ashby:insight-partners": {
+"il": 0,
+"all": 0
+},
+"ashby:kin": {
+"il": 0,
+"all": 26
+},
+"ashby:ladder": {
+"il": 0,
+"all": 2
+},
+"ashby:kustomer": {
+"il": 0,
+"all": 0
+},
+"ashby:jobber": {
+"il": 0,
+"all": 45
+},
+"ashby:livekit": {
+"il": 0,
+"all": 28
+},
+"ashby:lightspeed": {
+"il": 10,
+"all": 10
+},
+"ashby:lemonade": {
+"il": 21,
+"all": 58
+},
+"ashby:loora": {
+"il": 2,
+"all": 2
+},
+"ashby:lovable": {
+"il": 0,
+"all": 72
+},
+"ashby:blaise": {
+"il": 2,
+"all": 6
+},
+"ashby:aligned": {
+"il": 0,
+"all": 3
+},
+"ashby:improbable": {
+"il": 0,
+"all": 4
+},
+"ashby:matia": {
+"il": 4,
+"all": 11
+},
+"ashby:menlo": {
+"il": 0,
+"all": 4
+},
+"ashby:fundamental": {
+"il": 6,
+"all": 18
+},
+"ashby:menlosecurity": {
+"il": 4,
+"all": 22
+},
+"ashby:codametrix": {
+"il": 0,
+"all": 2
+},
+"ashby:arago": {
+"il": 9,
+"all": 18
+},
+"ashby:helm-ai": {
+"il": 0,
+"all": 6
+},
+"ashby:Melio-payments": {
+"il": 8,
+"all": 19
+},
+"ashby:n8n": {
+"il": 0,
+"all": 80
+},
+"ashby:monticelloam": {
+"il": 4,
+"all": 10
+},
+"ashby:nethermind": {
+"il": 0,
+"all": 2
+},
+"ashby:bolt": {
+"il": 0,
+"all": 0
+},
+"ashby:act-security": {
+"il": 5,
+"all": 6
+},
+"ashby:lumana": {
+"il": 0,
+"all": 4
+},
+"ashby:notch": {
+"il": 0,
+"all": 0
+},
+"ashby:nucleus": {
+"il": 0,
+"all": 1
+},
+"ashby:irregular": {
+"il": 7,
+"all": 7
+},
+"ashby:oak": {
+"il": 5,
+"all": 13
+},
+"ashby:opal": {
+"il": 0,
+"all": 10
+},
+"ashby:onyx": {
+"il": 0,
+"all": 4
+},
+"ashby:ouster": {
+"il": 0,
+"all": 33
+},
+"ashby:orca": {
+"il": 0,
+"all": 1
+},
+"ashby:elevenlabs": {
+"il": 0,
+"all": 67
+},
+"ashby:monday.com": {
+"il": 50,
+"all": 158
+},
+"ashby:pi-security": {
+"il": 1,
+"all": 6
+},
+"ashby:oyster": {
+"il": 0,
+"all": 16
+},
+"ashby:aghanim": {
+"il": 0,
+"all": 28
+},
+"ashby:phantom": {
+"il": 0,
+"all": 18
+},
+"ashby:noetic": {
+"il": 0,
+"all": 2
+},
+"ashby:polar": {
+"il": 0,
+"all": 2
+},
+"ashby:polygon-labs": {
+"il": 0,
+"all": 5
+},
+"ashby:posthog": {
+"il": 0,
+"all": 6
+},
+"ashby:prompt": {
+"il": 0,
+"all": 42
+},
+"ashby:prophet-security": {
+"il": 0,
+"all": 8
+},
+"ashby:qumulo": {
+"il": 0,
+"all": 25
+},
+"ashby:radiant": {
+"il": 0,
+"all": 47
+},
+"ashby:railway": {
+"il": 0,
+"all": 7
+},
+"ashby:reach": {
+"il": 0,
+"all": 6
+},
+"ashby:redis": {
+"il": 1,
+"all": 25
+},
+"ashby:rylo": {
+"il": 0,
+"all": 0
+},
+"ashby:second-nature": {
+"il": 0,
+"all": 6
+},
+"ashby:searchapi": {
+"il": 16,
+"all": 16
+},
+"ashby:semperis": {
+"il": 6,
+"all": 17
+},
+"ashby:nexxen": {
+"il": 12,
+"all": 30
+},
+"ashby:sentra": {
+"il": 0,
+"all": 3
+},
+"ashby:lumos": {
+"il": 0,
+"all": 5
+},
+"ashby:lyrahealth": {
+"il": 0,
+"all": 0
+},
+"ashby:pointfive": {
+"il": 5,
+"all": 8
+},
+"ashby:sisense": {
+"il": 1,
+"all": 3
+},
+"ashby:jiga": {
+"il": 1,
+"all": 6
+},
+"ashby:skyflow": {
+"il": 0,
+"all": 17
+},
+"ashby:skydio": {
+"il": 0,
+"all": 197
+},
+"ashby:sonder": {
+"il": 0,
+"all": 4
+},
+"ashby:ssi": {
+"il": 0,
+"all": 0
+},
+"ashby:ora": {
+"il": 9,
+"all": 9
+},
+"ashby:stash": {
+"il": 0,
+"all": 0
+},
+"ashby:stencil": {
+"il": 2,
+"all": 2
+},
+"ashby:sela": {
+"il": 0,
+"all": 14
+},
+"ashby:openai": {
+"il": 1,
+"all": 875
+},
+"ashby:stytch": {
+"il": 0,
+"all": 0
+},
+"ashby:notable": {
+"il": 0,
+"all": 10
+},
+"ashby:sequoia": {
+"il": 0,
+"all": 5
+},
+"ashby:surgimate": {
+"il": 1,
+"all": 1
+},
+"ashby:synthesia": {
+"il": 0,
+"all": 14
+},
+"ashby:tamnoon": {
+"il": 0,
+"all": 0
+},
+"ashby:tapcheck": {
+"il": 0,
+"all": 8
+},
+"ashby:traysar": {
+"il": 1,
+"all": 7
+},
+"ashby:tripactions": {
+"il": 0,
+"all": 0
+},
+"ashby:echo.ai": {
+"il": 10,
+"all": 17
+},
+"ashby:trm-labs": {
+"il": 0,
+"all": 80
+},
+"ashby:mosaic": {
+"il": 0,
+"all": 5
+},
+"ashby:valence": {
+"il": 0,
+"all": 0
+},
+"ashby:moonactive": {
+"il": 5,
+"all": 5
+},
+"ashby:venn": {
+"il": 0,
+"all": 10
+},
+"ashby:velocity": {
+"il": 0,
+"all": 10
+},
+"ashby:supabase": {
+"il": 0,
+"all": 76
+},
+"ashby:black-forest-labs": {
+"il": 0,
+"all": 17
+},
+"ashby:vesta": {
+"il": 0,
+"all": 8
+},
+"ashby:wand-ai": {
+"il": 1,
+"all": 12
+},
+"ashby:webflow": {
+"il": 0,
+"all": 17
+},
+"ashby:wayve": {
+"il": 4,
+"all": 136
+},
+"ashby:windward": {
+"il": 3,
+"all": 10
+},
+"ashby:terra": {
+"il": 0,
+"all": 15
+},
+"ashby:snyk": {
+"il": 0,
+"all": 38
+},
+"ashby:sola": {
+"il": 0,
+"all": 10
+},
+"ashby:zapier": {
+"il": 0,
+"all": 1
+},
+"ashby:wonderful": {
+"il": 20,
+"all": 133
+},
+"ashby:stigg": {
+"il": 0,
+"all": 0
+},
+"ashby:vega": {
+"il": 0,
+"all": 11
+},
+"ashby:neon": {
+"il": 0,
+"all": 1
+},
+"ashby:zip": {
+"il": 0,
+"all": 109
+},
+"ashby:pinecone": {
+"il": 1,
+"all": 10
+},
+"ashby:symmetry": {
+"il": 0,
+"all": 3
+},
+"ashby:verint": {
+"il": 0,
+"all": 42
+},
+"ashby:sierra": {
+"il": 0,
+"all": 195
+},
+"ashby:nudge": {
+"il": 0,
+"all": 20
+},
+"ashby:singular": {
+"il": 1,
+"all": 18
+},
+"ashby:wiz": {
+"il": 0,
+"all": 0
+},
+"ashby:matx": {
+"il": 4,
+"all": 55
+},
+"ashby:worldlabs": {
+"il": 0,
+"all": 0
+},
+"ashby:unit": {
+"il": 1,
+"all": 1
+},
+"ashby:vanta": {
+"il": 0,
+"all": 37
+},
+"ashby:zafran-security": {
+"il": 7,
+"all": 24
+},
+"ashby:snowflake": {
+"il": 18,
+"all": 392
+},
+"comeet:365scores/B3.006": {
+"il": 9,
+"all": 9
+},
+"comeet:ACS/14.000": {
+"il": 13,
+"all": 14
+},
+"comeet:8fig/08.004": {
+"il": 3,
+"all": 3
+},
+"comeet:Cellebrite/C3.00F": {
+"il": 7,
+"all": 25
+},
+"comeet:Ceragon/D3.003": {
+"il": 10,
+"all": 24
+},
+"comeet:Surecomp/24.00E": {
+"il": 5,
+"all": 5
+},
+"comeet:Claroty/F2.004": {
+"il": 13,
+"all": 40
+},
+"comeet:SolarEdge/71.00A": {
+"il": 36,
+"all": 108
+},
+"comeet:agora/08.007": {
+"il": 4,
+"all": 7
+},
+"comeet:ai21/E6.001": {
+"il": 2,
+"all": 3
+},
+"comeet:aitan/FA.006": {
+"il": 9,
+"all": 14
+},
+"comeet:aitechsystems/88.004": {
+"il": 3,
+"all": 11
+},
+"comeet:clinch/42.007": {
+"il": 3,
+"all": 8
+},
+"comeet:aka_food/79.00D": {
+"il": 1,
+"all": 1
+},
+"comeet:altair_semiconductor/88.003": {
+"il": 11,
+"all": 15
+},
+"comeet:altairsemi/88.003": {
+"error": "RuntimeError: no positions on the page"
+},
+"comeet:anchorfintech/87.00D": {
+"il": 7,
+"all": 8
+},
+"comeet:coralogix/06.004": {
+"il": 10,
+"all": 54
+},
+"comeet:arpeely/57.001": {
+"il": 12,
+"all": 12
+},
+"comeet:atera/63.00B": {
+"il": 1,
+"all": 3
+},
+"comeet:crossriver/C7.00F": {
+"il": 16,
+"all": 16
+},
+"comeet:audiocodes/85.004": {
+"il": 5,
+"all": 10
+},
+"comeet:birdaero/97.006": {
+"il": 11,
+"all": 11
+},
+"comeet:cynet/33.00D": {
+"il": 2,
+"all": 13
+},
+"comeet:biocatch/03.00E": {
+"il": 12,
+"all": 25
+},
+"comeet:cardosystems/F2.003": {
+"il": 6,
+"all": 9
+},
+"comeet:chargeflow/29.001": {
+"il": 2,
+"all": 4
+},
+"comeet:ceva/76.005": {
+"il": 16,
+"all": 25
+},
+"comeet:clover_security/7A.00A": {
+"il": 7,
+"all": 11
+},
+"comeet:alice/D5.005": {
+"il": 26,
+"all": 29
+},
+"comeet:cognyte/F2.009": {
+"il": 9,
+"all": 30
+},
+"comeet:convergebio/CA.00D": {
+"il": 2,
+"all": 2
+},
+"comeet:aquasec/91.001": {
+"il": 3,
+"all": 5
+},
+"comeet:comm-it/76.008": {
+"il": 62,
+"all": 130
+},
+"comeet:cover/8B.00B": {
+"il": 12,
+"all": 12
+},
+"comeet:cycode/A8.00D": {
+"il": 3,
+"all": 7
+},
+"comeet:artlist/85.003": {
+"il": 7,
+"all": 21
+},
+"comeet:brandshield/13.002": {
+"il": 2,
+"all": 2
+},
+"comeet:daisy/67.002": {
+"il": 2,
+"all": 17
+},
+"comeet:cymotive/F1.008": {
+"il": 1,
+"all": 1
+},
+"comeet:dealhub/86.005": {
+"il": 19,
+"all": 27
+},
+"comeet:helfy/3A.008": {
+"il": 19,
+"all": 24
+},
+"comeet:cyera/17.008": {
+"il": 30,
+"all": 246
+},
+"comeet:drivenets/72.006": {
+"il": 42,
+"all": 54
+},
+"comeet:exco/F0.005": {
+"il": 1,
+"all": 3
+},
+"comeet:enercon/A4.00D": {
+"il": 10,
+"all": 10
+},
+"comeet:eitanmedical/C6.00F": {
+"il": 9,
+"all": 11
+},
+"comeet:enlightenergy/99.006": {
+"il": 19,
+"all": 49
+},
+"comeet:innoviz/52.004": {
+"il": 3,
+"all": 5
+},
+"comeet:exodigo/89.005": {
+"il": 4,
+"all": 10
+},
+"comeet:fetcherr/68.006": {
+"il": 18,
+"all": 42
+},
+"comeet:fiverr/60.002": {
+"il": 7,
+"all": 9
+},
+"comeet:fullpath/54.002": {
+"il": 11,
+"all": 15
+},
+"comeet:gett/A0.002": {
+"il": 8,
+"all": 8
+},
+"comeet:gilat/39.005": {
+"il": 3,
+"all": 29
+},
+"comeet:gloat/E5.000": {
+"il": 3,
+"all": 3
+},
+"comeet:global-e/62.002": {
+"il": 10,
+"all": 34
+},
+"comeet:klogic/BA.00D": {
+"il": 4,
+"all": 4
+},
+"comeet:guesty/10.000": {
+"il": 13,
+"all": 48
+},
+"comeet:earnix/93.00B": {
+"il": 12,
+"all": 27
+},
+"comeet:imagen-ai/78.00F": {
+"il": 2,
+"all": 2
+},
+"comeet:hyperguest/09.00B": {
+"il": 3,
+"all": 11
+},
+"comeet:infinidat/D6.003": {
+"il": 14,
+"all": 32
+},
+"comeet:inmanage/B7.006": {
+"il": 6,
+"all": 6
+},
+"comeet:final/C0.009": {
+"il": 5,
+"all": 5
+},
+"comeet:insightec/4A.004": {
+"il": 8,
+"all": 30
+},
+"comeet:ionix/08.003": {
+"il": 7,
+"all": 12
+},
+"comeet:island/09.00A": {
+"il": 13,
+"all": 18
+},
+"comeet:jifiti/47.005": {
+"il": 2,
+"all": 2
+},
+"comeet:kela/2A.004": {
+"il": 5,
+"all": 6
+},
+"comeet:kaltura/E2.00D": {
+"il": 14,
+"all": 26
+},
+"comeet:guardio/57.000": {
+"il": 15,
+"all": 15
+},
+"comeet:kmslh/97.008": {
+"il": 3,
+"all": 10
+},
+"comeet:kelatechnologies/2A.007": {
+"il": 57,
+"all": 61
+},
+"comeet:komodor/96.005": {
+"il": 1,
+"all": 1
+},
+"comeet:landacorp/A4.000": {
+"il": 2,
+"all": 7
+},
+"comeet:linx/99.00C": {
+"error": "RuntimeError: no positions on the page"
+},
+"comeet:linxsecurity/99.00C": {
+"il": 7,
+"all": 17
+},
+"comeet:nymhealth/46.005": {
+"il": 3,
+"all": 5
+},
+"comeet:lsports/26.002": {
+"il": 6,
+"all": 7
+},
+"comeet:onezerobank/36.00A": {
+"il": 18,
+"all": 18
+},
+"comeet:lusha/73.00B": {
+"il": 11,
+"all": 13
+},
+"comeet:mayven/0B.002": {
+"il": 5,
+"all": 5
+},
+"comeet:penlink/E5.002": {
+"il": 3,
+"all": 12
+},
+"comeet:mdclone/66.004": {
+"il": 3,
+"all": 4
+},
+"comeet:mindsecurity/4A.00D": {
+"il": 12,
+"all": 21
+},
+"comeet:minute/45.00A": {
+"il": 2,
+"all": 3
+},
+"comeet:mitiga/26.00B": {
+"il": 3,
+"all": 9
+},
+"comeet:morphisec/65.00C": {
+"il": 2,
+"all": 4
+},
+"comeet:mprest/38.005": {
+"il": 9,
+"all": 9
+},
+"comeet:newcore/4B.00D": {
+"il": 3,
+"all": 3
+},
+"comeet:nominal/E8.003": {
+"il": 2,
+"all": 5
+},
+"comeet:nextsilicon/18.007": {
+"il": 11,
+"all": 18
+},
+"comeet:notraffic/1A.00F": {
+"il": 15,
+"all": 28
+},
+"comeet:liveu/90.00C": {
+"il": 2,
+"all": 10
+},
+"comeet:okoora/85.00C": {
+"il": 10,
+"all": 10
+},
+"comeet:optibus/D1.00C": {
+"il": 4,
+"all": 9
+},
+"comeet:lumenis/A1.00C": {
+"il": 14,
+"all": 15
+},
+"comeet:oriient/EA.005": {
+"il": 14,
+"all": 19
+},
+"comeet:mentee_robotics/6A.002": {
+"il": 14,
+"all": 14
+},
+"comeet:silverfort/54.007": {
+"il": 10,
+"all": 28
+},
+"comeet:plainid/C4.00C": {
+"il": 7,
+"all": 9
+},
+"comeet:pentera/C5.00D": {
+"il": 19,
+"all": 37
+},
+"comeet:plus500/A1.00F": {
+"il": 14,
+"all": 14
+},
+"comeet:port/59.004": {
+"il": 4,
+"all": 18
+},
+"comeet:prismaphotonics/18.00C": {
+"il": 4,
+"all": 5
+},
+"comeet:qtrex_quantum_ltd/57.006": {
+"il": 7,
+"all": 7
+},
+"comeet:quantum_art/1B.005": {
+"il": 21,
+"all": 21
+},
+"comeet:rapyd/73.00E": {
+"il": 8,
+"all": 17
+},
+"comeet:realplay/9A.003": {
+"il": 16,
+"all": 16
+},
+"comeet:retym/C6.003": {
+"il": 12,
+"all": 31
+},
+"comeet:risecodes/A9.000": {
+"il": 7,
+"all": 7
+},
+"comeet:samsung/D4.005": {
+"il": 9,
+"all": 9
+},
+"comeet:riverside/66.009": {
+"il": 10,
+"all": 25
+},
+"comeet:scylladb/E4.006": {
+"il": 3,
+"all": 7
+},
+"comeet:personetics/83.00A": {
+"il": 5,
+"all": 6
+},
+"comeet:sentra/87.00B": {
+"il": 11,
+"all": 19
+},
+"comeet:sodastream/40.008": {
+"il": 9,
+"all": 11
+},
+"comeet:start.io/B2.004": {
+"il": 3,
+"all": 4
+},
+"comeet:superplay/28.003": {
+"il": 11,
+"all": 13
+},
+"comeet:vastdata/43.001": {
+"il": 68,
+"all": 271
+},
+"comeet:weski/F8.00C": {
+"il": 5,
+"all": 5
+},
+"comeet:terrasecurity/1B.006": {
+"il": 4,
+"all": 10
+},
+"comeet:toka/46.00D": {
+"il": 5,
+"all": 7
+},
+"comeet:tikalk/68.00C": {
+"il": 6,
+"all": 7
+},
+"comeet:travelier/64.006": {
+"il": 4,
+"all": 16
+},
+"comeet:trigo/A6.005": {
+"il": 2,
+"all": 2
+},
+"comeet:upstream/E4.003": {
+"il": 4,
+"all": 4
+},
+"comeet:trivago/76.001": {
+"il": 2,
+"all": 4
+},
+"greenhouse:accessibe": {
+"il": 1,
+"all": 2
+},
+"greenhouse:6sense": {
+"il": 0,
+"all": 31
+},
+"comeet:variant/3B.00B": {
+"il": 2,
+"all": 4
+},
+"greenhouse:air": {
+"il": 0,
+"all": 37
+},
+"comeet:vectoriousmedtech/68.003": {
+"il": 1,
+"all": 1
+},
+"greenhouse:aligned": {
+"il": 3,
+"all": 4
+},
+"greenhouse:aidocmedical": {
+"il": 31,
+"all": 42
+},
+"eightfold:PayPal|paypal.eightfold.ai|paypal.com": {
+"il": 1,
+"all": 1
+},
+"eightfold:Microsoft|apply.careers.microsoft.com|microsoft.com": {
+"il": 16,
+"all": 17
+},
+"greenhouse:alpaca": {
+"il": 0,
+"all": 69
+},
+"greenhouse:alta": {
+"il": 5,
+"all": 7
+},
+"greenhouse:amplemarket": {
+"il": 0,
+"all": 16
+},
+"comeet:skai/22.00A": {
+"il": 2,
+"all": 32
+},
+"comeet:upwind/49.004": {
+"il": 26,
+"all": 95
+},
+"greenhouse:apollo": {
+"il": 0,
+"all": 0
+},
+"greenhouse:applybluevine": {
+"il": 0,
+"all": 0
+},
+"comeet:viber/04.002": {
+"il": 2,
+"all": 14
+},
+"comeet:vega/C9.009": {
+"il": 8,
+"all": 31
+},
+"greenhouse:apiiro": {
+"il": 4,
+"all": 4
+},
+"greenhouse:anthropic": {
+"il": 16,
+"all": 736
+},
+"greenhouse:augury": {
+"il": 1,
+"all": 8
+},
+"greenhouse:axiom": {
+"il": 0,
+"all": 18
+},
+"comeet:voyantis/86.00B": {
+"il": 3,
+"all": 7
+},
+"greenhouse:ashleydigital": {
+"il": 5,
+"all": 9
+},
+"comeet:waterfall-security/C7.009": {
+"il": 7,
+"all": 7
+},
+"greenhouse:asteralabs": {
+"il": 44,
+"all": 176
+},
+"greenhouse:apex": {
+"il": 0,
+"all": 1
+},
+"comeet:wiliot/F6.003": {
+"il": 7,
+"all": 15
+},
+"greenhouse:bigid": {
+"il": 4,
+"all": 13
+},
+"comeet:sysaid/43.00A": {
+"il": 2,
+"all": 8
+},
+"greenhouse:applovin": {
+"il": 0,
+"all": 33
+},
+"greenhouse:betsson": {
+"il": 0,
+"all": 64
+},
+"greenhouse:bloom": {
+"il": 0,
+"all": 0
+},
+"comeet:wsc-sports/93.007": {
+"il": 2,
+"all": 3
+},
+"comeet:xtend/85.00A": {
+"il": 7,
+"all": 19
+},
+"greenhouse:bringg": {
+"il": 0,
+"all": 2
+},
+"greenhouse:axonius": {
+"il": 8,
+"all": 19
+},
+"greenhouse:automox": {
+"il": 0,
+"all": 1
+},
+"greenhouse:britive": {
+"il": 0,
+"all": 14
+},
+"greenhouse:avonai": {
+"il": 1,
+"all": 1
+},
+"greenhouse:carta": {
+"il": 0,
+"all": 60
+},
+"greenhouse:ceros": {
+"il": 0,
+"all": 6
+},
+"comeet:zenity/19.000": {
+"il": 9,
+"all": 21
+},
+"greenhouse:chainguard": {
+"il": 0,
+"all": 87
+},
+"comeet:zeronetworks/39.00F": {
+"il": 11,
+"all": 19
+},
+"greenhouse:bob": {
+"il": 0,
+"all": 0
+},
+"greenhouse:cloudsek": {
+"il": 0,
+"all": 17
+},
+"greenhouse:behavox": {
+"il": 0,
+"all": 15
+},
+"greenhouse:conifersaicareers": {
+"il": 3,
+"all": 5
+},
+"greenhouse:cortica": {
+"il": 0,
+"all": 55
+},
+"greenhouse:capitolis": {
+"il": 0,
+"all": 0
+},
+"greenhouse:connecteam": {
+"il": 15,
+"all": 81
+},
+"greenhouse:cloudflare": {
+"il": 6,
+"all": 534
+},
+"greenhouse:biofourmis": {
+"il": 0,
+"all": 0
+},
+"greenhouse:bigpanda": {
+"il": 0,
+"all": 11
+},
+"greenhouse:dante": {
+"il": 0,
+"all": 1
+},
+"greenhouse:catonetworks": {
+"il": 43,
+"all": 101
+},
+"greenhouse:dataflowsecurity": {
+"il": 5,
+"all": 12
+},
+"greenhouse:datagrail": {
+"il": 0,
+"all": 5
+},
+"greenhouse:datarails": {
+"il": 2,
+"all": 9
+},
+"greenhouse:branch": {
+"il": 0,
+"all": 9
+},
+"greenhouse:cognism": {
+"il": 0,
+"all": 6
+},
+"greenhouse:brinqa": {
+"il": 0,
+"all": 1
+},
+"greenhouse:doubleverify": {
+"il": 0,
+"all": 0
+},
+"greenhouse:doitintl": {
+"il": 7,
+"all": 21
+},
+"greenhouse:druva": {
+"il": 0,
+"all": 19
+},
+"greenhouse:duda": {
+"il": 1,
+"all": 1
+},
+"greenhouse:echo": {
+"il": 0,
+"all": 35
+},
+"greenhouse:electreon": {
+"il": 1,
+"all": 2
+},
+"greenhouse:eleoshealth": {
+"il": 7,
+"all": 15
+},
+"greenhouse:endorlabs": {
+"il": 0,
+"all": 29
+},
+"greenhouse:canonical": {
+"il": 0,
+"all": 319
+},
+"greenhouse:eonio": {
+"il": 4,
+"all": 29
+},
+"greenhouse:facetune": {
+"il": 2,
+"all": 2
+},
+"greenhouse:descope": {
+"il": 1,
+"all": 8
+},
+"greenhouse:doma": {
+"il": 0,
+"all": 3
+},
+"greenhouse:clutch": {
+"il": 0,
+"all": 74
+},
+"greenhouse:finitestate": {
+"il": 0,
+"all": 9
+},
+"greenhouse:coinbase": {
+"il": 1,
+"all": 211
+},
+"greenhouse:fleet": {
+"il": 0,
+"all": 24
+},
+"greenhouse:forter": {
+"il": 3,
+"all": 19
+},
+"greenhouse:fireblocks": {
+"il": 7,
+"all": 36
+},
+"greenhouse:geniussports": {
+"il": 0,
+"all": 30
+},
+"greenhouse:citadelcybersecurity": {
+"il": 6,
+"all": 6
+},
+"greenhouse:appsflyer": {
+"il": 17,
+"all": 40
+},
+"greenhouse:bold": {
+"il": 0,
+"all": 1
+},
+"greenhouse:glow": {
+"il": 0,
+"all": 0
+},
+"greenhouse:daylightsecurity": {
+"il": 10,
+"all": 33
+},
+"greenhouse:datadog": {
+"il": 7,
+"all": 374
+},
+"greenhouse:guardz": {
+"il": 2,
+"all": 4
+},
+"greenhouse:guidde": {
+"il": 2,
+"all": 7
+},
+"greenhouse:fingerprint": {
+"il": 0,
+"all": 10
+},
+"greenhouse:beyondtrust": {
+"il": 0,
+"all": 35
+},
+"greenhouse:cymulate": {
+"il": 2,
+"all": 8
+},
+"greenhouse:honeycomb": {
+"il": 0,
+"all": 13
+},
+"greenhouse:cresta": {
+"il": 0,
+"all": 57
+},
+"greenhouse:honeycombinsurance": {
+"il": 9,
+"all": 13
+},
+"greenhouse:iai": {
+"il": 0,
+"all": 2
+},
+"greenhouse:imperai": {
+"il": 1,
+"all": 1
+},
+"greenhouse:exabeam": {
+"il": 0,
+"all": 0
+},
+"greenhouse:jampp": {
+"il": 0,
+"all": 1
+},
+"greenhouse:jamf": {
+"il": 1,
+"all": 21
+},
+"greenhouse:databricks": {
+"il": 4,
+"all": 685
+},
+"greenhouse:jfrog": {
+"il": 23,
+"all": 94
+},
+"greenhouse:helloheart": {
+"il": 4,
+"all": 33
+},
+"greenhouse:hemispheric": {
+"il": 8,
+"all": 9
+},
+"greenhouse:heygen": {
+"il": 0,
+"all": 22
+},
+"greenhouse:kaseya": {
+"il": 0,
+"all": 65
+},
+"greenhouse:homelight": {
+"il": 0,
+"all": 3
+},
+"greenhouse:hyperproof": {
+"il": 0,
+"all": 4
+},
+"greenhouse:lightricks": {
+"il": 0,
+"all": 0
+},
+"greenhouse:lightforceorthodontics": {
+"il": 2,
+"all": 25
+},
+"eightfold:Qualcomm|careers.qualcomm.com|qualcomm.com": {
+"il": 31,
+"all": 31
+},
+"greenhouse:elastic": {
+"il": 5,
+"all": 296
+},
+"greenhouse:lightrun": {
+"il": 1,
+"all": 1
+},
+"greenhouse:island": {
+"il": 1,
+"all": 24
+},
+"greenhouse:lovable": {
+"il": 0,
+"all": 60
+},
+"greenhouse:gongio": {
+"il": 6,
+"all": 64
+},
+"greenhouse:nasuni": {
+"il": 0,
+"all": 20
+},
+"greenhouse:fastly": {
+"il": 0,
+"all": 49
+},
+"greenhouse:motional": {
+"il": 0,
+"all": 77
+},
+"greenhouse:ketch": {
+"il": 1,
+"all": 13
+},
+"greenhouse:neo4j": {
+"il": 0,
+"all": 54
+},
+"greenhouse:netskope": {
+"il": 0,
+"all": 130
+},
+"greenhouse:galaxydigitalservices": {
+"il": 0,
+"all": 58
+},
+"greenhouse:nextinsurance66": {
+"il": 9,
+"all": 34
+},
+"greenhouse:lightmatter": {
+"il": 0,
+"all": 78
+},
+"greenhouse:ninjaone": {
+"il": 0,
+"all": 147
+},
+"greenhouse:gitlab": {
+"il": 7,
+"all": 244
+},
+"greenhouse:nice": {
+"il": 15,
+"all": 154
+},
+"greenhouse:monticelloam": {
+"error": "HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/monticelloam/jobs?content=true"
+},
+"greenhouse:nuro": {
+"il": 0,
+"all": 99
+},
+"greenhouse:figma": {
+"il": 4,
+"all": 152
+},
+"greenhouse:observeai": {
+"il": 0,
+"all": 6
+},
+"greenhouse:kentik": {
+"il": 0,
+"all": 0
+},
+"greenhouse:okta": {
+"il": 2,
+"all": 309
+},
+"greenhouse:onyx": {
+"il": 0,
+"all": 0
+},
+"greenhouse:mongodb": {
+"il": 8,
+"all": 431
+},
+"greenhouse:nextinsurancemresandbox": {
+"il": 1,
+"all": 2
+},
+"greenhouse:legitsecurity": {
+"il": 2,
+"all": 2
+},
+"greenhouse:openspace": {
+"il": 0,
+"all": 13
+},
+"greenhouse:optimove": {
+"il": 1,
+"all": 3
+},
+"greenhouse:orca": {
+"il": 0,
+"all": 0
+},
+"greenhouse:orcasecurity": {
+"il": 2,
+"all": 13
+},
+"greenhouse:otter": {
+"il": 0,
+"all": 25
+},
+"greenhouse:grafanalabs": {
+"il": 0,
+"all": 92
+},
+"greenhouse:oasissecurity": {
+"il": 0,
+"all": 0
+},
+"greenhouse:pagayais": {
+"il": 8,
+"all": 8
+},
+"greenhouse:phantomai": {
+"il": 0,
+"all": 0
+},
+"greenhouse:pendo": {
+"il": 2,
+"all": 19
+},
+"greenhouse:payoneer": {
+"il": 24,
+"all": 104
+},
+"greenhouse:labelbox": {
+"il": 0,
+"all": 14
+},
+"greenhouse:openzeppelin": {
+"il": 0,
+"all": 8
+},
+"greenhouse:platacard": {
+"il": 0,
+"all": 142
+},
+"greenhouse:raven": {
+"il": 0,
+"all": 1
+},
+"greenhouse:quanthealth": {
+"il": 1,
+"all": 1
+},
+"greenhouse:nift": {
+"il": 2,
+"all": 9
+},
+"greenhouse:nebius": {
+"il": 42,
+"all": 312
+},
+"greenhouse:miggosecurity": {
+"il": 11,
+"all": 13
+},
+"greenhouse:pathai": {
+"il": 0,
+"all": 16
+},
+"greenhouse:oasis": {
+"il": 0,
+"all": 15
+},
+"greenhouse:remotepeople": {
+"il": 0,
+"all": 19
+},
+"greenhouse:riskified": {
+"il": 21,
+"all": 47
+},
+"greenhouse:nanit": {
+"il": 1,
+"all": 8
+},
+"greenhouse:saltsecurity": {
+"il": 2,
+"all": 10
+},
+"greenhouse:safebreach": {
+"il": 6,
+"all": 11
+},
+"greenhouse:samsara": {
+"il": 5,
+"all": 315
+},
+"greenhouse:pontera": {
+"il": 0,
+"all": 6
+},
+"greenhouse:legion": {
+"il": 0,
+"all": 20
+},
+"greenhouse:glide": {
+"il": 0,
+"all": 1
+},
+"greenhouse:prophet": {
+"il": 0,
+"all": 25
+},
+"greenhouse:tomorrow": {
+"il": 1,
+"all": 21
+},
+"greenhouse:tipaltisolutions": {
+"il": 6,
+"all": 10
+},
+"greenhouse:taboola": {
+"il": 6,
+"all": 29
+},
+"greenhouse:ritual": {
+"il": 0,
+"all": 15
+},
+"greenhouse:rubrik": {
+"il": 5,
+"all": 234
+},
+"greenhouse:torq": {
+"il": 6,
+"all": 42
+},
+"greenhouse:stripe": {
+"il": 23,
+"all": 720
+},
+"greenhouse:phasev": {
+"il": 6,
+"all": 10
+},
+"greenhouse:scaleai": {
+"il": 0,
+"all": 151
+},
+"greenhouse:unframe": {
+"il": 6,
+"all": 32
+},
+"greenhouse:onetrust": {
+"il": 0,
+"all": 114
+},
+"greenhouse:securityscorecard": {
+"il": 0,
+"all": 11
+},
+"greenhouse:walnut": {
+"il": 0,
+"all": 0
+},
+"greenhouse:similarweb": {
+"il": 16,
+"all": 40
+},
+"greenhouse:scaleops": {
+"il": 42,
+"all": 67
+},
+"greenhouse:sentinellabs": {
+"il": 15,
+"all": 154
+},
+"greenhouse:ora": {
+"il": 0,
+"all": 9
+},
+"greenhouse:nucleus": {
+"il": 0,
+"all": 28
+},
+"greenhouse:pagaya": {
+"il": 0,
+"all": 12
+},
+"greenhouse:webflow": {
+"il": 0,
+"all": 0
+},
+"greenhouse:youappi": {
+"il": 0,
+"all": 0
+},
+"greenhouse:yotpo": {
+"il": 3,
+"all": 7
+},
+"greenhouse:worldquant": {
+"il": 4,
+"all": 79
+},
+"greenhouse:zoominfo": {
+"il": 0,
+"all": 70
+},
+"greenhouse:venncity": {
+"il": 5,
+"all": 11
+},
+"greenhouse:vidazoo": {
+"il": 0,
+"all": 0
+},
+"greenhouse:via": {
+"il": 25,
+"all": 192
+},
+"lever:Zadara": {
+"il": 4,
+"all": 11
+},
+"greenhouse:remote": {
+"il": 0,
+"all": 2
+},
+"lever:CYE": {
+"il": 10,
+"all": 10
+},
+"greenhouse:voxel51": {
+"il": 0,
+"all": 3
+},
+"greenhouse:vonage": {
+"il": 0,
+"all": 24
+},
+"greenhouse:zscaler": {
+"il": 1,
+"all": 310
+},
+"greenhouse:runzero": {
+"il": 0,
+"all": 0
+},
+"greenhouse:wedev": {
+"il": 0,
+"all": 0
+},
+"greenhouse:wing": {
+"il": 0,
+"all": 42
+},
+"lever:canditech": {
+"il": 0,
+"all": 1
+},
+"greenhouse:wizinc": {
+"il": 26,
+"all": 78
+},
+"greenhouse:transmitsecurity": {
+"il": 3,
+"all": 7
+},
+"greenhouse:vega": {
+"il": 0,
+"all": 0
+},
+"greenhouse:obligo": {
+"il": 0,
+"all": 4
+},
+"lever:lendbuzz": {
+"il": 4,
+"all": 52
+},
+"lever:aleph": {
+"il": 0,
+"all": 108
+},
+"greenhouse:tripactions": {
+"il": 11,
+"all": 232
+},
+"greenhouse:vestwell": {
+"il": 0,
+"all": 29
+},
+"lever:metabase": {
+"il": 0,
+"all": 21
+},
+"lever:parallelwireless": {
+"il": 18,
+"all": 55
+},
+"lever:firemon": {
+"il": 0,
+"all": 13
+},
+"lever:rise": {
+"il": 0,
+"all": 22
+},
+"lever:rws": {
+"il": 2,
+"all": 135
+},
+"lever:biocatch": {
+"il": 5,
+"all": 13
+},
+"lever:hive": {
+"il": 0,
+"all": 76
+},
+"lever:superside": {
+"il": 0,
+"all": 12
+},
+"lever:swapcard": {
+"il": 0,
+"all": 1
+},
+"lever:hush": {
+"il": 0,
+"all": 11
+},
+"lever:bloom": {
+"il": 0,
+"all": 18
+},
+"lever:toptal": {
+"il": 0,
+"all": 10
+},
+"lever:walkme": {
+"il": 10,
+"all": 37
+},
+"lever:sysdig": {
+"il": 0,
+"all": 43
+},
+"lever:contentsquare": {
+"il": 0,
+"all": 18
+},
+"lever:xsolla": {
+"il": 0,
+"all": 176
+},
+"lever:enveda": {
+"il": 0,
+"all": 6
+},
+"lever:palantir": {
+"il": 4,
+"all": 315
+},
+"oracle:Akamai|fa-extu-saasfaprod1.fa.ocs.oraclecloud.com|CX_1": {
+"il": 1,
+"all": 2
+},
+"lever_eu:mobileye": {
+"il": 39,
+"all": 39
+},
+"oracle:JPMorgan|jpmc.fa.oraclecloud.com|CX_1001": {
+"il": 1,
+"all": 4
+},
+"oracle:Fortinet|edel.fa.us2.oraclecloud.com|CX_2001": {
+"il": 4,
+"all": 4
+},
+"recruitee:aikidosecurity": {
+"il": 2,
+"all": 83
+},
+"recruitee:ib1": {
+"il": 1,
+"all": 2
+},
+"oracle:Oracle|eeho.fa.us2.oraclecloud.com|CX_45001": {
+"il": 1,
+"all": 2
+},
+"smartrecruiters:BoschGroup": {
+"il": 0,
+"all": 0
+},
+"smartrecruiters:Armis": {
+"il": 2,
+"all": 2
+},
+"smartrecruiters:Sandisk": {
+"il": 0,
+"all": 0
+},
+"smartrecruiters:NielsenIQ": {
+"il": 2,
+"all": 2
+},
+"smartrecruiters:ServiceNow": {
+"il": 0,
+"all": 0
+},
+"smartrecruiters:Visa": {
+"il": 0,
+"all": 0
+},
+"smartrecruiters:WesternDigital": {
+"il": 0,
+"all": 0
+},
+"smartrecruiters:armis": {
+"il": 2,
+"all": 2
+},
+"smartrecruiters:kalturainc": {
+"il": 3,
+"all": 3
+},
+"smartrecruiters:canditech": {
+"il": 3,
+"all": 3
+},
+"smartrecruiters:nexarinc": {
+"il": 2,
+"all": 2
+},
+"lever:cloudinary": {
+"il": 8,
+"all": 16
+},
+"smartrecruiters:ta9": {
+"il": 1,
+"all": 1
+},
+"smartrecruiters:CheckPointSoftwareTechnologies2": {
+"il": 38,
+"all": 38
+},
+"lever:hevo": {
+"il": 0,
+"all": 1
+},
+"workable:autofleet": {
+"il": 5,
+"all": 6
+},
+"smartrecruiters:tperson": {
+"il": 1,
+"all": 1
+},
+"lever:saviynt": {
+"il": 0,
+"all": 59
+},
+"smartrecruiters:tenengroup": {
+"il": 1,
+"all": 1
+},
+"lever:superannotate": {
+"il": 0,
+"all": 1
+},
+"workday:Adobe|adobe|wd5|external_experienced": {
+"il": 0,
+"all": 0
+},
+"workday:Analog Devices|analogdevices|wd1|External": {
+"il": 0,
+"all": 0
+},
+"lever:cherre": {
+"il": 0,
+"all": 1
+},
+"lever:pattern": {
+"il": 1,
+"all": 77
+},
+"workday:Cadence|cadence|wd1|External_Careers": {
+"il": 2,
+"all": 4
+},
+"smartrecruiters:Wix2": {
+"il": 39,
+"all": 39
+},
+"lever:lodgify": {
+"il": 0,
+"all": 11
+},
+"lever:lumotive": {
+"il": 0,
+"all": 14
+},
+"lever:logz": {
+"il": 1,
+"all": 4
+},
+"lever:mimic": {
+"il": 0,
+"all": 1
+},
+"eightfold:NVIDIA|jobs.nvidia.com|nvidia.com": {
+"il": 309,
+"all": 316
+},
+"lever:glide": {
+"il": 0,
+"all": 12
+},
+"lever:neon": {
+"il": 0,
+"all": 6
+},
+"lever:lyrahealth": {
+"il": 2,
+"all": 421
+},
+"lever:weloglobal": {
+"il": 14,
+"all": 387
+},
+"lever:tsmg": {
+"il": 38,
+"all": 4908
+},
+"workday:DoubleVerify|doubleverify|wd5|DV_Careers": {
+"il": 5,
+"all": 6
+},
+"workday:CrowdStrike|crowdstrike|wd5|crowdstrikecareers": {
+"il": 7,
+"all": 10
+},
+"workday:Altera|altera|wd1|Altera": {
+"error": "HTTPError: 429 Client Error: Too Many Requests for url: https://altera.wd1.myworkdayjobs.com/wday/cxs/altera/Altera/jobs"
+},
+"workday:Broadcom|broadcom|wd1|External_Career": {
+"error": "HTTPError: 429 Client Error: Too Many Requests for url: https://broadcom.wd1.myworkdayjobs.com/wday/cxs/broadcom/External"
+},
+"workday:Applied Materials|amat|wd1|External": {
+"error": "HTTPError: 429 Client Error: Too Many Requests for url: https://amat.wd1.myworkdayjobs.com/wday/cxs/amat/External/jobs"
+},
+"workday:Autodesk|autodesk|wd1|Ext": {
+"error": "HTTPError: 429 Client Error: Too Many Requests for url: https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/Ext/jobs"
+},
+"workday:F5|ffive|wd5|f5jobs": {
+"error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ffive.wd5.myworkdayjobs.com/wday/cxs/ffive/f5jobs/jobs"
+},
+"workday:GE HealthCare|gehc|wd5|GEHC_ExternalSite": {
+"error": "HTTPError: 429 Client Error: Too Many Requests for url: https://gehc.wd5.myworkdayjobs.com/wday/cxs/gehc/GEHC_ExternalSit"
+},
+"workday:General Motors|generalmotors|wd5|Careers_GM": {
+"error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotor"
+},
+"workday:Genesys|genesys|wd1|Genesys": {
+"error": "HTTPError: 429 Client Error: Too Many Requests for url: https://genesys.wd1.myworkdayjobs.com/wday/cxs/genesys/Genesys/jo"
+},
+"workday:HPE (Juniper)|hpe|wd5|Jobsathpe": {
+"error": "HTTPError: 429 Client Error: Too Many Requests for url: https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/Jobsathpe/jobs"
+},
+"workday:Salesforce|salesforce|wd12|External_Career_Site": {
+"il": 7,
+"all": 9
+},
+"workday:HPE|hpe|wd5|Jobsathpe": {
+"error": "HTTPError: 429 Client Error: Too Many Requests for url: https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/Jobsathpe/jobs"
+},
+"workday:HP|hp|wd5|ExternalCareerSite": {
+"error": "HTTPError: 429 Client Error: Too Many Requests for url: https://hp.wd5.myworkdayjobs.com/wday/cxs/hp/ExternalCareerSite/j"
+},
+"workday:KLA|kla|wd1|Search": {
+"error": "HTTPError: 429 Client Error: Too Many Requests for url: https://kla.wd1.myworkdayjobs.com/wday/cxs/kla/Search/jobs"
+},
+"workday:Lumentum|lumentum|wd5|LITE": {
+"error": "HTTPError: 429 Client Error: Too Many Requests for url: https://lumentum.wd5.myworkdayjobs.com/wday/cxs/lumentum/LITE/job"
+},
+"workday:Johnson & Johnson|jj|wd5|JJ": {
+"il": 17,
+"all": 17
+},
+"workday:Marvell|marvell|wd1|MarvellCareers": {
+"error": "HTTPError: 429 Client Error: Too Many Requests for url: https://marvell.wd1.myworkdayjobs.com/wday/cxs/marvell/MarvellCar"
+},
+"workday:Mastercard|mastercard|wd1|CorporateCareers": {
+"error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/Corp"
+},
+"workday:Micron|micron|wd1|External": {
+"error": "HTTPError: 429 Client Error: Too Many Requests for url: https://micron.wd1.myworkdayjobs.com/wday/cxs/micron/External/job"
+},
+"workday:Motorola Solutions|motorolasolutions|wd5|Careers": {
+"error": "HTTPError: 429 Client Error: Too Many Requests for url: https://motorolasolutions.wd5.myworkdayjobs.com/wday/cxs/motorola"
+},
+"workday:Sartorius|sartorius|wd3|sartoriuscareers": {
+"il": 0,
+"all": 1
+},
+"workday:NVIDIA|nvidia|wd5|NVIDIAExternalCareerSite": {
+"error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExtern"
+},
+"workday:PTC|ptc|wd1|PTC": {
+"error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ptc.wd1.myworkdayjobs.com/wday/cxs/ptc/PTC/jobs"
+},
+"workday:Palo Alto Networks|paloaltonetworks|wd5|panwexternalcareers": {
+"error": "HTTPError: 429 Client Error: Too Many Requests for url: https://paloaltonetworks.wd5.myworkdayjobs.com/wday/cxs/paloalton"
+},
+"workday:NXP|nxp|wd3|careers": {
+"error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs"
+},
+"workday:Proofpoint|proofpoint|wd5|ProofpointCareers": {
+"error": "HTTPError: 429 Client Error: Too Many Requests for url: https://proofpoint.wd5.myworkdayjobs.com/wday/cxs/proofpoint/Proo"
+},
+"workday:Philips|philips|wd3|jobs-and-careers": {
+"error": "HTTPError: 429 Client Error: Too Many Requests for url: https://philips.wd3.myworkdayjobs.com/wday/cxs/philips/jobs-and-c"
+},
+"workday:Red Hat|redhat|wd5|jobs": {
+"error": "HTTPError: 429 Client Error: Too Many Requests for url: https://redhat.wd5.myworkdayjobs.com/wday/cxs/redhat/jobs/jobs"
+},
+"workday:Cisco|cisco|wd5|Cisco_Careers": {
+"error": "RuntimeError: host refuses, skipped"
+},
+"workday:Workday|workday|wd5|Workday": {
+"error": "HTTPError: 429 Client Error: Too Many Requests for url: https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday/jo"
+},
+"workday:ZOLL Medical|zoll|wd5|ZOLLMedicalCorp": {
+"error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zoll.wd5.myworkdayjobs.com/wday/cxs/zoll/ZOLLMedicalCorp/"
+},
+"workday:crowdstrike|crowdstrike|wd5|crowdstrikecareers": {
+"error": "HTTPError: 429 Client Error: Too Many Requests for url: https://crowdstrike.wd5.myworkdayjobs.com/wday/cxs/crowdstrike/cr"
+},
+"workday:paloaltonetworks|paloaltonetworks|wd5|panwexternalcareers": {
+"error": "HTTPError: 429 Client Error: Too Many Requests for url: https://paloaltonetworks.wd5.myworkdayjobs.com/wday/cxs/paloalton"
+},
+"workday:zoll|zoll|wd5|ZOLLMedicalCorp": {
+"error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zoll.wd5.myworkdayjobs.com/wday/cxs/zoll/ZOLLMedicalCorp/"
+},
+"workday:Thales|thales|wd3|Careers": {
+"il": 14,
+"all": 16
+},
+"workday:Intel|intel|wd1|External": {
+"error": "HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
+}
+},
+"pages": {
+"https://claroty.com/careers": {
+"name": "claroty",
+"found": [],
+"why": "page read, no known recruiting tool (https://claroty.com/careers)"
+},
+"https://careers.checkpoint.com/jobs": {
+"name": "checkpoint",
+"found": [],
+"why": "HTTP 403"
+},
+"https://ats.rippling.com/novella/jobs": {
+"name": "ats",
+"found": [],
+"why": "HTTP 403"
+},
+"https://base44.com/careers": {
+"name": "Base44",
+"found": [
+[
+"smartrecruiters",
+"Wix2"
+]
+],
+"why": "ok"
+},
+"https://apply.hp.com/careers": {
+"name": "apply",
+"found": [],
+"why": "robots.txt says no"
+},
+"https://bigid.com/company/careers/job-details": {
+"name": "bigid",
+"found": [],
+"why": "HTTP 403"
+},
+"https://apply.careers.microsoft.com/careers/job": {
+"name": "apply",
+"found": [],
+"why": "robots.txt says no"
+},
+"https://converge-bio.com/careers": {
+"name": "converge-bio",
+"found": [
+[
+"comeet",
+"convergebio/CA.00D"
+]
+],
+"why": "ok"
+},
+"https://careers.victoriametrics.com/jobs": {
+"name": "victoriametrics",
+"found": [],
+"why": "page read, no known recruiting tool (https://careers.victoriametrics.com/jobs)"
+},
+"https://careers.snap.com/job": {
+"name": "Snap",
+"found": [],
+"why": "HTTP 403"
+},
+"https://baz.ai/careers": {
+"name": "baz",
+"found": [],
+"why": "page read, no known recruiting tool (https://baz.ai/careers)"
+},
+"https://careers.qualcomm.com/careers/job": {
+"name": "qualcomm",
+"found": [],
+"why": "robots.txt says no"
+},
+"https://framesecurity.com/careers": {
+"name": "framesecurity",
+"found": [],
+"why": "page read, no known recruiting tool (https://framesecurity.com/careers)"
+},
+"https://career.mlp.com/careers/job": {
+"name": "career",
+"found": [],
+"why": "robots.txt says no"
+},
+"https://guard.io/careers": {
+"name": "guard",
+"found": [
+[
+"comeet",
+"guardio/57.000"
+]
+],
+"why": "ok"
+},
+"https://drivenets.com/career": {
+"name": "drivenets",
+"found": [],
+"why": "HTTP 403"
+},
+"https://careers.legionsecurity.ai/Legion-Careers-": {
+"name": "legionsecurity",
+"found": [],
+"why": "page read, no known recruiting tool (https://careers.legionsecurity.ai/Legion-Careers-)"
+},
+"https://he.site123.com/jobs": {
+"name": "SITE123",
+"found": [],
+"why": "page read, no known recruiting tool (https://he.site123.com/jobs)"
+},
+"https://flolive.net/careers": {
+"name": "flolive",
+"found": [],
+"why": "page read, no known recruiting tool (https://flolive.net/careers/)"
+},
+"https://bigabid.com/careers": {
+"name": "bigabid",
+"found": [],
+"why": "HTTP 403"
+},
+"https://careers.arm.com/job": {
+"name": "arm",
+"found": [],
+"why": "HTTP 404"
+},
+"https://careers.cisco.com/global/en/job": {
+"name": "cisco",
+"found": [],
+"why": "HTTP 410"
+},
+"https://careers.zoll.com/jobs": {
+"name": "zoll",
+"found": [
+[
+"workday",
+"zoll|zoll|wd5|ZOLLMedicalCorp"
+]
+],
+"why": "ok"
+},
+"https://centrical.com/job": {
+"name": "centrical",
+"found": [],
+"why": "page read, no known recruiting tool (https://centrical.com/resources/customer-service-kpis/)"
+},
+"https://careers.netapp.com/job": {
+"name": "netapp",
+"found": [],
+"why": "page read, no known recruiting tool (https://careers.netapp.com/)"
+},
+"https://imagen-ai.com/careers": {
+"name": "imagen-ai",
+"found": [],
+"why": "HTTP 403"
+},
+"https://canonical.com/careers": {
+"name": "canonical",
+"found": [
+[
+"greenhouse",
+"canonical"
+]
+],
+"why": "ok"
+},
+"https://jfrog.com/careers": {
+"name": "jfrog",
+"found": [],
+"why": "HTTP 403"
+},
+"https://islo.dev/careers": {
+"name": "islo",
+"found": [],
+"why": "page read, no known recruiting tool (https://islo.dev/careers/)"
+},
+"https://careers.thalesgroup.com/global/en/job": {
+"name": "thalesgroup",
+"found": [],
+"why": "HTTP 410"
+},
+"https://coralogix.com/careers": {
+"name": "coralogix",
+"found": [],
+"why": "ok"
+},
+"https://join.jfrog.com/job": {
+"name": "join",
+"found": [],
+"why": "HTTP 403"
+},
+"https://innerpo.com/careers": {
+"name": "innerpo",
+"found": [],
+"why": "page read, no known recruiting tool (https://innerpo.com/careers)"
+},
+"https://jedify.com/careers": {
+"name": "jedify",
+"found": [],
+"why": "page read, no known recruiting tool (https://jedify.com/careers/)"
+},
+"https://komodor.com/job": {
+"name": "komodor",
+"found": [],
+"why": "HTTP 403"
+},
+"https://jobs.nvidia.com/careers/job": {
+"name": "nvidia",
+"found": [],
+"why": "robots.txt says no"
+},
+"https://identifai-genetics.com/careers": {
+"name": "identifai-genetics",
+"found": [],
+"why": "page read, no known recruiting tool (https://identifai-genetics.com/careers)"
+},
+"https://medbar.ai/careers": {
+"name": "medbar",
+"found": [],
+"why": "page read, no known recruiting tool (https://medbar.ai/careers/)"
+},
+"https://careers.mobileye.com/jobs": {
+"name": "mobileye",
+"found": [
+[
+"comeet",
+"mentee_robotics/6A.002"
+],
+[
+"lever_eu",
+"mobileye"
+]
+],
+"why": "ok"
+},
+"https://kora.security/careers": {
+"name": "kora",
+"found": [],
+"why": "page read, no known recruiting tool (https://kora.security/careers)"
+},
+"https://jobs.paloaltonetworks.com/en/location/israel-jobs": {
+"name": "paloaltonetworks",
+"found": [
+[
+"workday",
+"paloaltonetworks|paloaltonetworks|wd5|panwexternalcareers"
+]
+],
+"why": "ok"
+},
+"https://connecteam.com/careers": {
+"name": "connecteam",
+"found": [],
+"why": "page read, no known recruiting tool (https://connecteam.com/careers/)"
+},
+"https://jobs.deel.com/deel/job-details": {
+"name": "deel",
+"found": [],
+"why": "HTTP 404"
+},
+"https://limy.ai/careers": {
+"name": "limy",
+"found": [],
+"why": "page read, no known recruiting tool (https://limy.ai/careers)"
+},
+"https://jobs.tlv.partners/companies/immunai/jobs": {
+"name": "tlv",
+"found": [],
+"why": "HTTP 403"
+},
+"https://enterpriseplatform.dell.com/careers": {
+"name": "enterpriseplatform",
+"found": [],
+"why": "page read, no known recruiting tool (https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers)"
+},
+"https://mind.io/careers": {
+"name": "mind",
+"found": [
+[
+"comeet",
+"mindsecurity/4A.00D"
+]
+],
+"why": "ok"
+},
+"https://limitless-labs.ai/careers": {
+"name": "limitless-labs",
+"found": [],
+"why": "page read, no known recruiting tool (https://limitless-labs.ai/careers)"
+},
+"https://imagene-ai.com/careers": {
+"name": "imagene-ai",
+"found": [],
+"why": "ok"
+},
+"https://mize.tech/careers": {
+"name": "mize",
+"found": [],
+"why": "ok"
+},
+"https://ibex-ai.com/careers": {
+"name": "ibex-ai",
+"found": [
+[
+"recruitee",
+"ib1"
+]
+],
+"why": "ok"
+},
+"https://navan.com/careers/openings": {
+"name": "navan",
+"found": [],
+"why": "page read, no known recruiting tool (https://navan.com/careers/openings)"
+},
+"https://payouts.com/careers": {
+"name": "payouts",
+"found": [],
+"why": "page read, no known recruiting tool (https://payouts.com/about)"
+},
+"https://metabase.com/jobs": {
+"name": "metabase",
+"found": [],
+"why": "page read, no known recruiting tool (https://www.metabase.com/jobs)"
+},
+"https://lynxight.com/careers": {
+"name": "lynxight",
+"found": [],
+"why": "page read, no known recruiting tool (https://www.lynxight.com/careers)"
+},
+"https://pluto.security/careers": {
+"name": "pluto",
+"found": [],
+"why": "HTTP 403"
+},
+"https://nym.health/job": {
+"name": "Nym",
+"found": [],
+"why": "ok"
+},
+"https://jeen.ai/careers": {
+"name": "Jeen AI",
+"found": [],
+"why": "page read, no known recruiting tool (https://jeen.ai/careers)"
+},
+"https://placer.ai/company/we-are-hiring": {
+"name": "placer",
+"found": [],
+"why": "robots.txt says no"
+},
+"https://personetics.com/us/careers": {
+"name": "personetics",
+"found": [],
+"why": "ok"
+},
+"https://reasonlabs.com/career": {
+"name": "reasonlabs",
+"found": [],
+"why": "page read, no known recruiting tool (https://reasonlabs.com/career)"
+},
+"https://salt.security/job-board": {
+"name": "salt",
+"found": [
+[
+"greenhouse",
+"saltsecurity"
+]
+],
+"why": "ok"
+},
+"https://cycode.com/careers/position": {
+"name": "cycode",
+"found": [
+[
+"comeet",
+"cycode/A8.00D"
+]
+],
+"why": "ok"
+},
+"https://rival.security/careers": {
+"name": "rival",
+"found": [],
+"why": "page read, no known recruiting tool (https://rival.security/careers)"
+},
+"https://ora.ai/careers": {
+"name": "ora",
+"found": [],
+"why": "page read, no known recruiting tool (https://ora.ai/careers)"
+},
+"https://site.risecodes.com/position": {
+"name": "site",
+"found": [],
+"why": "HTTP 404"
+},
+"https://onelayer.com/careers": {
+"name": "onelayer",
+"found": [],
+"why": "page read, no known recruiting tool (https://onelayer.com/careers/)"
+},
+"https://qm.teamme.link/jobs": {
+"name": "qm",
+"found": [],
+"why": "HTTP 404"
+},
+"https://visitt.io/careers": {
+"name": "visitt",
+"found": [],
+"why": "page read, no known recruiting tool (https://visitt.io/careers)"
+},
+"https://vega.io/careers": {
+"name": "vega",
+"found": [
+[
+"comeet",
+"vega/C9.009"
+]
+],
+"why": "ok"
+},
+"https://www.antidotehealth.com/about-us/careers": {
+"name": "antidotehealth",
+"found": [],
+"why": "page read, no known recruiting tool (https://www.antidotehealth.com/about-us/careers)"
+},
+"https://torq.io/careers": {
+"name": "torq",
+"found": [
+[
+"greenhouse",
+"torq"
+]
+],
+"why": "ok"
+},
+"https://novee.security/careers": {
+"name": "novee",
+"found": [],
+"why": "ok"
+},
+"https://sola.security/careers": {
+"name": "sola",
+"found": [],
+"why": "page read, no known recruiting tool (https://sola.security/company/#careers)"
+},
+"https://www.axonius.com/company/careers": {
+"name": "axonius",
+"found": [],
+"why": "HTTP 429"
+},
+"https://skai.io/company/careers": {
+"name": "skai",
+"found": [],
+"why": "page read, no known recruiting tool (https://skai.io/company/careers/)"
+},
+"https://www.backslash.security/careers": {
+"name": "backslash",
+"found": [],
+"why": "HTTP 403"
+},
+"https://www.ai21.com/careers": {
+"name": "ai21",
+"found": [
+[
+"comeet",
+"ai21/E6.001"
+]
+],
+"why": "ok"
+},
+"https://www.aryon.security/careers": {
+"name": "aryon",
+"found": [],
+"why": "page read, no known recruiting tool (https://www.aryon.security/careers)"
+},
+"https://upriverdata.com/careers": {
+"name": "upriverdata",
+"found": [],
+"why": "page read, no known recruiting tool (https://upriverdata.com/careers)"
+},
+"https://www.appcharge.com/careers": {
+"name": "appcharge",
+"found": [],
+"why": "page read, no known recruiting tool (https://www.appcharge.com/careers)"
+},
+"https://nucleai.ai/careers": {
+"name": "nucleai",
+"found": [],
+"why": "HTTP 403"
+},
+"https://skyhawk.security/jobs": {
+"name": "Skyhawk",
+"found": [],
+"why": "ConnectionError"
+},
+"https://skillreal.com/blog/job": {
+"name": "SkillReal",
+"found": [],
+"why": "page read, no known recruiting tool (https://skillreal.com/blog/job/)"
+},
+"https://www.brava.security/careers": {
+"name": "brava",
+"found": [],
+"why": "page read, no known recruiting tool (https://www.brava.security/careers)"
+},
+"https://www.altairsemi.com/careers": {
+"name": "altairsemi",
+"found": [
+[
+"comeet",
+"altairsemi/88.003"
+]
+],
+"why": "ok"
+},
+"https://www.barakcapital.com/job": {
+"name": "barakcapital",
+"found": [],
+"why": "HTTP 404"
+},
+"https://team8.vc/career": {
+"name": "team8",
+"found": [],
+"why": "page read, no known recruiting tool (https://team8.vc/careers/)"
+},
+"https://www.corma.ai/join": {
+"name": "corma",
+"found": [],
+"why": "page read, no known recruiting tool (https://www.corma.ai/join)"
+},
+"https://www.cyera.com/careers": {
+"name": "cyera",
+"found": [
+[
+"comeet",
+"cyera/17.008"
+]
+],
+"why": "ok"
+},
+"https://www.aeyehealth.com/careers": {
+"name": "AEYE Health",
+"found": [],
+"why": "page read, no known recruiting tool (https://www.aeyehealth.com/careers/)"
+},
+"https://www.appsflyer.com/careers": {
+"name": "appsflyer",
+"found": [],
+"why": "page read, no known recruiting tool (https://careers.appsflyer.com/)"
+},
+"https://www.bold.security/positions/position-a": {
+"name": "bold",
+"found": [],
+"why": "HTTP 404"
+},
+"https://jobs.elastic.co/jobs": {
+"name": "elastic",
+"found": [],
+"why": "TooManyRedirects"
+},
+"https://www.fetcherr.io/career": {
+"name": "fetcherr",
+"found": [],
+"why": "page read, no known recruiting tool (https://www.fetcherr.io/career)"
+},
+"https://www.factify.com/careers": {
+"name": "factify",
+"found": [],
+"why": "page read, no known recruiting tool (https://www.factify.com/careers)"
+},
+"https://www.eyeviation.com/careers": {
+"name": "eyeviation",
+"found": [],
+"why": "page read, no known recruiting tool (https://www.eyeviation.com/careers)"
+},
+"https://www.crowdstrike.com/en-us/careers": {
+"name": "crowdstrike",
+"found": [
+[
+"workday",
+"crowdstrike|crowdstrike|wd5|crowdstrikecareers"
+]
+],
+"why": "ok"
+},
+"https://www.exodigo.com/careers": {
+"name": "exodigo",
+"found": [],
+"why": "HTTP 429"
+},
+"https://www.aidoc.com/careers": {
+"name": "aidoc",
+"found": [
+[
+"greenhouse",
+"aidocmedical"
+]
+],
+"why": "ok"
+},
+"https://www.commcrete.com/careers": {
+"name": "commcrete",
+"found": [],
+"why": "page read, no known recruiting tool (https://www.commcrete.com/careers)"
+},
+"https://www.doubleai.com/careers": {
+"name": "AAI",
+"found": [],
+"why": "page read, no known recruiting tool (https://www.doubleai.com/careers)"
+},
+"https://www.gong.io/careers": {
+"name": "gong",
+"found": [],
+"why": "page read, no known recruiting tool (https://www.gong.io/careers)"
+},
+"https://www.capitolis.com/careers": {
+"name": "capitolis",
+"found": [
+[
+"greenhouse",
+"capitolis"
+]
+],
+"why": "ok"
+},
+"https://www.highlander.io/careers": {
+"name": "HighLander",
+"found": [],
+"why": "page read, no known recruiting tool (https://www.highlander.io/careers)"
+},
+"https://www.buildots.com/careers": {
+"name": "buildots",
+"found": [],
+"why": "page read, no known recruiting tool (https://buildots.com/careers/)"
+},
+"https://www.groundcover.com/careers": {
+"name": "groundcover",
+"found": [],
+"why": "page read, no known recruiting tool (https://www.groundcover.com/careers)"
+},
+"https://www.datarails.com/careers": {
+"name": "datarails",
+"found": [],
+"why": "page read, no known recruiting tool (https://www.datarails.com/company/careers/)"
+},
+"https://www.ailight.ai/careers": {
+"name": "ailight",
+"found": [],
+"why": "page read, no known recruiting tool (https://www.ailight.ai/careers/)"
+},
+"https://www.hyperguest.com/jobs": {
+"name": "hyperguest",
+"found": [
+[
+"comeet",
+"hyperguest/09.00B"
+]
+],
+"why": "ok"
+},
+"https://www.island.io/careers": {
+"name": "island",
+"found": [],
+"why": "page read, no known recruiting tool (https://www.island.io/careers)"
+},
+"https://medulla.co.il/jobs": {
+"name": "Medulla",
+"found": [],
+"why": "page read, no known recruiting tool (https://medulla.co.il/jobs/)"
+},
+"https://www.hud.io/careers": {
+"name": "hud",
+"found": [],
+"why": "page read, no known recruiting tool (https://www.hud.io/careers/)"
+},
+"https://www.mave.com/company/careers": {
+"name": "mave",
+"found": [],
+"why": "page read, no known recruiting tool (https://www.mave.com/company/careers)"
+},
+"https://www.bio-beat.com/careers": {
+"name": "bio-beat",
+"found": [],
+"why": "page read, no known recruiting tool (https://www.bio-beat.com/careers)"
+},
+"https://www.journeyz.io/jobs": {
+"name": "JourneyZ",
+"found": [],
+"why": "HTTP 404"
+},
+"https://www.insurtix.co.il/jobs-list": {
+"name": "Insurtix",
+"found": [],
+"why": "HTTP 202"
+},
+"https://www.lama.ai/jobs": {
+"name": "lama",
+"found": [],
+"why": "HTTP 404"
+},
+"https://www.nanox.vision/careers": {
+"name": "nanox",
+"found": [],
+"why": "HTTP 403"
+},
+"https://www.onyx.security/careers": {
+"name": "onyx",
+"found": [],
+"why": "page read, no known recruiting tool (https://www.onyx.security/careers)"
+},
+"https://www.catonetworks.com/careers": {
+"name": "catonetworks",
+"found": [
+[
+"greenhouse",
+"catonetworks"
+]
+],
+"why": "ok"
+},
+"https://treex.ai/careers": {
+"name": "treex",
+"found": [],
+"why": "page read, no known recruiting tool (https://treex.ai/careers/)"
+},
+"https://www.oligo.security/company/careers": {
+"name": "oligo",
+"found": [],
+"why": "page read, no known recruiting tool (https://www.oligo.security/company/careers)"
+},
+"https://www.linx.security/careers": {
+"name": "linx",
+"found": [
+[
+"comeet",
+"linx/99.00C"
+]
+],
+"why": "ok"
+},
+"https://www.neo.security/careers": {
+"name": "neo",
+"found": [],
+"why": "page read, no known recruiting tool (https://www.neo.ai/careers)"
+},
+"https://www.guardz.com/careers": {
+"name": "guardz",
+"found": [
+[
+"greenhouse",
+"guardz"
+]
+],
+"why": "ok"
+},
+"https://www.navina.ai/positions/position-": {
+"name": "navina",
+"found": [],
+"why": "HTTP 404"
+},
+"https://www.pelles.ai/careers": {
+"name": "Pelles.ai",
+"found": [],
+"why": "page read, no known recruiting tool (https://www.pelles.ai/careers)"
+},
+"https://www.port.io/careers": {
+"name": "port",
+"found": [
+[
+"comeet",
+"port/59.004"
+]
+],
+"why": "ok"
+},
+"https://www.microsoftrnd.co.il/JobDetails": {
+"name": "microsoftrnd",
+"found": [],
+"why": "HTTP 500"
+},
+"https://www.opmed.ai/careers": {
+"name": "opmed",
+"found": [],
+"why": "page read, no known recruiting tool (https://www.opmed.ai/careers)"
+},
+"https://www.imper.ai/careers": {
+"name": "imper",
+"found": [],
+"why": "page read, no known recruiting tool (https://imper.ai/about-us/)"
+},
+"https://www.plurai.ai/careers": {
+"name": "plurai",
+"found": [],
+"why": "page read, no known recruiting tool (https://www.plurai.ai/careers)"
+},
+"https://www.openlm.com/jobs": {
+"name": "openlm",
+"found": [],
+"why": "HTTP 404"
+},
+"https://www.moveo.group/careers": {
+"name": "moveo",
+"found": [],
+"why": "page read, no known recruiting tool (https://www.moveo.group/careers)"
+},
+"https://www.pointfive.co/careers": {
+"name": "pointfive",
+"found": [
+[
+"ashby",
+"pointfive"
+]
+],
+"why": "ok"
+},
+"https://www.fireblocks.com/careers": {
+"name": "fireblocks",
+"found": [
+[
+"greenhouse",
+"fireblocks"
+]
+],
+"why": "ok"
+},
+"https://www.hibob.com/careers": {
+"name": "hibob",
+"found": [],
+"why": "page read, no known recruiting tool (https://www.hibob.com/careers/)"
+},
+"https://www.remepy.com/careers": {
+"name": "remepy",
+"found": [],
+"why": "page read, no known recruiting tool (https://www.remepy.com/careers)"
+},
+"https://www.loora.com/careers": {
+"name": "loora",
+"found": [
+[
+"ashby",
+"loora"
+]
+],
+"why": "ok"
+},
+"https://www.newcore.com/careers": {
+"name": "newcore",
+"found": [
+[
+"comeet",
+"newcore/4B.00D"
+]
+],
+"why": "ok"
+},
+"https://www.riskified.com/careers": {
+"name": "riskified",
+"found": [],
+"why": "HTTP 403"
+},
+"https://www.reco.ai/jobs": {
+"name": "reco",
+"found": [],
+"why": "HTTP 404"
+},
+"https://www.qualcomm.com/company/careers": {
+"name": "qualcomm",
+"found": [],
+"why": "page read, no known recruiting tool (https://www.qualcomm.com/company/careers)"
+},
+"https://www.payoneer.com/careers/position": {
+"name": "payoneer",
+"found": [],
+"why": "HTTP 403"
+},
+"https://www.scala-bio.com/jobs": {
+"name": "scala-bio",
+"found": [],
+"why": "HTTP 404"
+},
+"https://www.taboola.com/careers/job": {
+"name": "taboola",
+"found": [],
+"why": "HTTP 404"
+},
+"https://play-perfect.com/careers": {
+"name": "play-perfect",
+"found": [],
+"why": "ok"
+},
+"https://www.taskade.com/jobs": {
+"name": "taskade",
+"found": [],
+"why": "page read, no known recruiting tool (https://www.taskade.com/jobs)"
+},
+"https://www.ramon.space/careers": {
+"name": "ramon",
+"found": [],
+"why": "HTTP 403"
+},
+"https://www.qodo.ai/careers": {
+"name": "qodo",
+"found": [],
+"why": "ok"
+},
+"https://www.unframe.ai/careers": {
+"name": "unframe",
+"found": [
+[
+"greenhouse",
+"unframe"
+]
+],
+"why": "ok"
+},
+"https://www.rylo.com/careers": {
+"name": "rylo",
+"found": [],
+"why": "page read, no known recruiting tool (https://rylo.com/careers)"
+},
+"https://www.speedata.io/careers-": {
+"name": "speedata",
+"found": [],
+"why": "HTTP 404"
+},
+"https://www.upwind.io/careers": {
+"name": "Upwind Security",
+"found": [],
+"why": "HTTP 429"
+},
+"https://www.sentra.io/careers": {
+"name": "sentra",
+"found": [],
+"why": "page read, no known recruiting tool (https://sentra.io/careers)"
+},
+"https://www.silverfort.com/careers": {
+"name": "silverfort",
+"found": [],
+"why": "ok"
+},
+"https://www.withfaye.com/careers": {
+"name": "withfaye",
+"found": [],
+"why": "page read, no known recruiting tool (https://www.withfaye.com/careers)"
+},
+"https://www.ceva-ip.com/career/position": {
+"name": "ceva-ip",
+"found": [],
+"why": "HTTP 404"
+},
+"https://www.voyantis.ai/careers": {
+"name": "voyantis",
+"found": [
+[
+"comeet",
+"voyantis/86.00B"
+]
+],
+"why": "ok"
+},
+"https://www.rad.com/career": {
+"name": "Rad Data Communications",
+"found": [],
+"why": "page read, no known recruiting tool (https://www.rad.com/career/)"
+},
+"https://www.wiz.io/careers": {
+"name": "wiz",
+"found": [],
+"why": "page read, no known recruiting tool (https://www.wiz.io/careers)"
+},
+"https://www.worldquant.com/career-listing": {
+"name": "worldquant",
+"found": [],
+"why": "page read, no known recruiting tool (https://www.worldquant.com/career-listing/)"
+},
+"https://www.notraffic.com/careers": {
+"name": "notraffic",
+"found": [
+[
+"comeet",
+"notraffic/1A.00F"
+]
+],
+"why": "ok"
+},
+"https://www.neto.work/careers": {
+"name": "NETO",
+"found": [],
+"why": "HTTP 404"
+},
+"https://www.twinesecurity.com/open-positions": {
+"name": "twinesecurity",
+"found": [],
+"why": "HTTP 404"
+},
+"https://www.tomorrow.io/careers": {
+"name": "tomorrow",
+"found": [],
+"why": "page read, no known recruiting tool (https://www.tomorrow.io/careers/)"
+},
+"https://www.similarweb.com/corp/careers": {
+"name": "similarweb",
+"found": [],
+"why": "page read, no known recruiting tool (https://www.similarweb.com/corp/careers/)"
+},
+"https://scopiolabs.com/careers": {
+"name": "scopiolabs",
+"found": [],
+"why": "ok"
+},
+"https://www.zenity.io/careers": {
+"name": "zenity",
+"found": [
+[
+"comeet",
+"zenity/19.000"
+]
+],
+"why": "ok"
+},
+"https://www.pixellot.tv/careers": {
+"name": "pixellot",
+"found": [],
+"why": "ok"
+},
+"https://istrallc.com/careers-2": {
+"name": "Istra Research",
+"found": [],
+"why": "ok"
+},
+"https://www.plataine.com/careers": {
+"name": "Plataine",
+"found": [],
+"why": "page read, no known recruiting tool (https://www.plataine.com/careers/)"
+},
+"https://jobs.drivetlv.com/companies/notraffic/jobs": {
+"name": "Drive TLV",
+"found": [],
+"why": "HTTP 403"
+},
+"https://www.originai.co/careers": {
+"name": "originai",
+"found": [],
+"why": "page read, no known recruiting tool (https://www.originai.co/careers/)"
+},
+"https://www.tasq.ai/job": {
+"name": "Tasq Technologies",
+"found": [],
+"why": "HTTP 404"
+},
+"https://www.storenext.co.il/careers": {
+"name": "storenext",
+"found": [],
+"why": "page read, no known recruiting tool (https://www.storenext.co.il/careers/)"
+},
+"https://optima-da.com/careers": {
+"name": "Optima Design Automation",
+"found": [],
+"why": "page read, no known recruiting tool (https://optima-da.com/company/careers/)"
+},
+"https://arazim.com/careers": {
+"name": "Arazim",
+"found": [],
+"why": "page read, no known recruiting tool (https://arazim.com/careers/)"
+},
+"https://www.ceragon.com/about-ceragon/careers": {
+"name": "Ceragon Networks",
+"found": [],
+"why": "robots.txt says no"
+},
+"https://www.zipher.ai/careers": {
+"name": "zipher",
+"found": [],
+"why": "page read, no known recruiting tool (https://zipher.ai/careers/)"
+},
+"https://datacube.co.il/career": {
+"name": "Data Cube | דטה קיוב בע''מ",
+"found": [],
+"why": "page read, no known recruiting tool (https://datacube.co.il/career/)"
+},
+"https://sitaltech.com/careers": {
+"name": "Sital Technology",
+"found": [],
+"why": "page read, no known recruiting tool (https://sitaltech.com)"
+},
+"https://www.allstarsit.com/job-posts": {
+"name": "ALLSTARSIT",
+"found": [],
+"why": "HTTP 404"
+},
+"https://apptor-ai.com/careers": {
+"name": "Apptor",
+"found": [],
+"why": "page read, no known recruiting tool (https://apptor-ai.com/career/)"
+},
+"https://www.prismaphotonics.com/job": {
+"name": "prismaphotonics",
+"found": [],
+"why": "page read, no known recruiting tool (https://www.prismaphotonics.com)"
+},
+"https://www.galaxy.com/careers": {
+"name": "GK8",
+"found": [
+[
+"greenhouse",
+"galaxydigitalservices"
+]
+],
+"why": "ok"
+},
+"https://www.ness-tech.co.il/careers": {
+"name": "Ness Technologies | נס טכנולוגיות",
+"found": [],
+"why": "page read, no known recruiting tool (https://www.ness-tech.co.il/careers)"
+},
+"https://www.dialog.co.il/high-tech/jobs": {
+"name": "Dialog",
+"found": [],
+"why": "page read, no known recruiting tool (https://www.dialog.co.il/high-tech/jobs)"
+},
+"https://selacloud.com/careers": {
+"name": "Sela",
+"found": [],
+"why": "HTTP 403"
+},
+"https://we-ankor.co.il/about/careers": {
+"name": "We Ankor",
+"found": [],
+"why": "ok"
+},
+"https://www.jobist.co.il/jobs": {
+"name": "Jobist",
+"found": [],
+"why": "page read, no known recruiting tool (https://www.jobist.co.il/jobs)"
+},
+"https://webz.io/careers": {
+"name": "Webz.io",
+"found": [],
+"why": "page read, no known recruiting tool (https://webz.io/careers/)"
+},
+"https://www.sqlink.com/career": {
+"name": "SQLink Group",
+"found": [],
+"why": "page read, no known recruiting tool (https://www.sqlink.com/hightechjob/)"
+},
+"https://www.zestsecurity.io/careers": {
+"name": "ZEST Security",
+"found": [],
+"why": "page read, no known recruiting tool (https://www.zestsecurity.io/careers)"
+},
+"https://dfsec.com/careers": {
+"name": "Dataflow Security",
+"found": [
+[
+"greenhouse",
+"dataflowsecurity"
+]
+],
+"why": "ok"
+},
+"https://www.pinecone.io/careers": {
+"name": "Pinecone",
+"found": [
+[
+"ashby",
+"pinecone"
+]
+],
+"why": "ok"
+},
+"https://www.vistralai.com/careers": {
+"name": "Vistral",
+"found": [],
+"why": "page read, no known recruiting tool (https://www.vistralai.com/careers)"
+},
+"https://www.classiq.io/positions": {
+"name": "Classiq Technologies",
+"found": [],
+"why": "HTTP 404"
+},
+"https://simplyclub.co.il/jobs": {
+"name": "Simply Club - סימפלי קלאב",
+"found": [],
+"why": "page read, no known recruiting tool (https://simplyclub.co.il/%D7%9E%D7%A9%D7%A8%D7%95%D7%AA)"
+},
+"https://www.allpha.co.il/jobs": {
+"name": "Allpha Innovation",
+"found": [],
+"why": "HTTP 404"
+},
+"https://insoftex.com/company/careers": {
+"name": "Insoftex",
+"found": [],
+"why": "page read, no known recruiting tool (https://insoftex.com/company/careers/)"
+},
+"https://www.andromedacs.com/Homepage-positions": {
+"name": "Andromeda",
+"found": [],
+"why": "HTTP 404"
+},
+"https://www.solidus-tech.com/careers-2": {
+"name": "Solidus",
+"found": [],
+"why": "ok"
+},
+"https://finddatasciencejobs.com/roles/ai-engineer-jobs": {
+"name": "Find Data Science Jobs",
+"found": [],
+"why": "page read, no known recruiting tool (https://finddatasciencejobs.com/roles/ai-engineer-jobs)"
+},
+"https://www.tsg.tech/careers": {
+"name": "TSG",
+"found": [],
+"why": "page read, no known recruiting tool (https://www.tsg.tech/careers/)"
+},
+"https://www.amazon.jobs/en/jobs": {
+"name": "Amazon",
+"found": [],
+"why": "HTTP 404"
+},
+"https://jobs.stingray.com/job": {
+"name": "Yokee Music",
+"found": [],
+"why": "HTTP 404"
+},
+"https://www.nisha.co.il/positions": {
+"name": "Nisha - נישה",
+"found": [],
+"why": "HTTP 404"
+},
+"https://electreon.com/about-us/careers": {
+"name": "Electreon",
+"found": [],
+"why": "page read, no known recruiting tool (https://electreon.com/about-us/careers/)"
+},
+"https://www.legato.ai/careers": {
+"name": "Legato AI",
+"found": [],
+"why": "HTTP 429"
+},
+"https://readygroup.co.il/careers": {
+"name": "Ready Group",
+"found": [],
+"why": "page read, no known recruiting tool (https://readygroup.co.il/careers/)"
+},
+"https://www.qualigate.co.il/job": {
+"name": "QualiGate",
+"found": [],
+"why": "page read, no known recruiting tool (https://www.qualigate.co.il/jobs/)"
+},
+"https://eggedplus.co.il/careers": {
+"name": "Egged Plus - אגד פלוס",
+"found": [],
+"why": "page read, no known recruiting tool (https://eggedplus.co.il/careers)"
+},
+"https://www.seal.security/careers": {
+"name": "Seal Security",
+"found": [],
+"why": "page read, no known recruiting tool (https://www.seal.security/company/careers)"
+},
+"https://www.cloudride.co.il/careers": {
+"name": "Cloudride",
+"found": [],
+"why": "page read, no known recruiting tool (https://www.cloudride.co.il/careers/)"
+},
+"https://www.helloflare.com/careers": {
+"name": "Flare",
+"found": [],
+"why": "page read, no known recruiting tool (https://www.helloflare.com/careers)"
+},
+"https://corp.kaltura.com/careers": {
+"name": "eSelf.ai",
+"found": [],
+"why": "HTTP 202"
+},
+"https://www.mgrp.co.il/career": {
+"name": "Mgroup",
+"found": [],
+"why": "page read, no known recruiting tool (https://www.mgrp.co.il/careers/)"
+},
+"https://www.elastic.co/careers": {
+"name": "Elastic Technologies Israel",
+"found": [],
+"why": "page read, no known recruiting tool (https://www.elastic.co/careers)"
+},
+"https://www.nuvei.com/careers": {
+"name": "Nuvei",
+"found": [],
+"why": "page read, no known recruiting tool (https://www.nuvei.com/careers)"
+},
+"https://jobs.apple.com/careers": {
+"name": "Apple",
+"found": [],
+"why": "page read, no known recruiting tool (https://www.apple.com/careers/us/)"
+},
+"https://www.infineon.com/careers": {
+"name": "Infineon",
+"found": [],
+"why": "HTTP 202"
+},
+"https://www.getvim.ai/careers": {
+"name": "Vim",
+"found": [],
+"why": "page read, no known recruiting tool (https://www.getvim.ai/careers)"
+},
+"https://www.anaplan.com/careers": {
+"name": "Anaplan",
+"found": [],
+"why": "HTTP 406"
+},
+"https://mobupps.com/careers": {
+"name": "Mobupps",
+"found": [],
+"why": "page read, no known recruiting tool (https://mobupps.com/careers)"
+},
+"https://www.methoda.com/careers": {
+"name": "Methoda",
+"found": [],
+"why": "page read, no known recruiting tool (https://www.methoda.com/services/careers)"
+},
+"https://ipc.co.il/careers": {
+"name": "IPC (Israel Petroleum Company ltd)",
+"found": [],
+"why": "HTTP 404"
+},
+"https://anyray.ai/careers": {
+"name": "Anyray",
+"found": [],
+"why": "page read, no known recruiting tool (https://anyray.ai/careers)"
+},
+"https://placer.ai/careers": {
+"name": "Placer.ai",
+"found": [],
+"why": "robots.txt says no"
+},
+"https://wellfound.com/job-collections": {
+"name": "Growth-X",
+"found": [],
+"why": "page read, no known recruiting tool (https://wellfound.com/job-collections)"
+},
+"https://www.papayaglobal.com/positions": {
+"name": "Papaya Global",
+"found": [],
+"why": "HTTP 404"
+},
+"https://shavit-soft.co.il/jobs": {
+"name": "Shavit Software",
+"found": [],
+"why": "page read, no known recruiting tool (https://shavit-soft.co.il/jobs/)"
+},
+"https://www.cellosign.com/careers": {
+"name": "Cellosign",
+"found": [],
+"why": "page read, no known recruiting tool (https://www.cellosign.com/careers/)"
+},
+"https://www.nsogroup.com/job": {
+"name": "NSO",
+"found": [],
+"why": "HTTP 403"
+},
+"https://www.moovingon.com/careers": {
+"name": "MoovingON",
+"found": [],
+"why": "HTTP 403"
+},
+"https://newphotonics.com/careers-2": {
+"name": "Newphotonics",
+"found": [],
+"why": "ok"
+},
+"https://jobs.nitromaps.com/careers": {
+"name": "Nitro Studios",
+"found": [],
+"why": "HTTP 404"
+},
+"https://flashy.app/careers": {
+"name": "FlashyApp",
+"found": [],
+"why": "HTTP 404"
+},
+"https://kissterra.com/careers-2": {
+"name": "Kissterra",
+"found": [],
+"why": "ok"
+},
+"https://symfony.com/jobs": {
+"name": "Cymphony Security",
+"found": [],
+"why": "page read, no known recruiting tool (https://symfony.com/jobs)"
+},
+"https://www.getwaltz.com/careers": {
+"name": "FinMe",
+"found": [],
+"why": "page read, no known recruiting tool (https://www.getwaltz.com/careers)"
+},
+"https://www.luminxsmile.com/careers": {
+"name": "DentlyTec",
+"found": [],
+"why": "page read, no known recruiting tool (https://www.luminxsmile.com/careers)"
+},
+"https://www.appdome.com/careers": {
+"name": "AppDome",
+"found": [],
+"why": "ok"
+},
+"https://www.mend.io/careers": {
+"name": "Mend",
+"found": [],
+"why": "HTTP 202"
+},
+"https://wedev.co.il/careers": {
+"name": "WeDev Technologies",
+"found": [],
+"why": "HTTP 404"
+},
+"https://netlinetech.com/careers": {
+"name": "Netline",
+"found": [],
+"why": "page read, no known recruiting tool (https://netlinetech.com/careers/)"
+},
+"https://www.quali.com/careers": {
+"name": "Quali",
+"found": [],
+"why": "page read, no known recruiting tool (https://www.quali.com/careers/)"
+},
+"https://vi.co/careers": {
+"name": "Vi Labs",
+"found": [],
+"why": "page read, no known recruiting tool (https://vi.co/careers/)"
+},
+"https://medatech.com/careers": {
+"name": "Medatech Ltd",
+"found": [],
+"why": "page read, no known recruiting tool (https://medatech.com/careers/)"
+},
+"https://almalasers.com/careers": {
+"name": "Alma Lasers",
+"found": [],
+"why": "ok"
+},
+"https://www.fmr.co.il/job": {
+"name": "FMR",
+"found": [],
+"why": "HTTP 404"
+},
+"https://replace-energy.com/careers": {
+"name": "REplace",
+"found": [],
+"why": "page read, no known recruiting tool (https://replace-energy.com/careers)"
+},
+"https://swapp.ai/careers": {
+"name": "Swapp",
+"found": [],
+"why": "page read, no known recruiting tool (https://swapp.ai/careers/)"
+},
+"https://www.harness.io/careers": {
+"name": "Harness",
+"found": [],
+"why": "page read, no known recruiting tool (https://www.harness.io/company/careers)"
+},
+"https://thevtool.com/careers": {
+"name": "Vtool",
+"found": [],
+"why": "page read, no known recruiting tool (https://thevtool.com/careers)"
+},
+"https://bigbear.ai/careers": {
+"name": "CargoSeer",
+"found": [],
+"why": "page read, no known recruiting tool (https://bigbear.ai/careers/)"
+},
+"https://highseclabs.com/jobs": {
+"name": "High Sec Labs",
+"found": [],
+"why": "page read, no known recruiting tool (https://highseclabs.com/jobs/)"
+},
+"https://gtech.co.il/careers": {
+"name": "Gtech",
+"found": [],
+"why": "HTTP 404"
+},
+"https://nubosoftware.com/careers": {
+"name": "Nubo Software",
+"found": [],
+"why": "page read, no known recruiting tool (https://nubosoftware.com/careers)"
+},
+"https://www.ibi.co.il/career": {
+"name": "IBI Investment House",
+"found": [],
+"why": "page read, no known recruiting tool (https://www.ibi.co.il/career/)"
+},
+"https://istrallc.com/careers-": {
+"name": "istrallc",
+"found": [],
+"why": "ok"
+},
+"https://careers.altahq.com/careers": {
+"name": "Alta",
+"found": [],
+"why": "HTTP 404"
+},
+"https://www.ongage.com/careers": {
+"name": "Ongage",
+"found": [],
+"why": "page read, no known recruiting tool (https://www.ongage.com/careers/)"
+},
+"https://ioten.co/careers": {
+"name": "Securepush",
+"found": [],
+"why": "page read, no known recruiting tool (https://ioten.co/careers/)"
+},
+"https://thirdeye-systems.com/careers": {
+"name": "ThirdEye Systems",
+"found": [],
+"why": "page read, no known recruiting tool (https://thirdeye-systems.com/careers/)"
+},
+"https://op-c.net/careers": {
+"name": "OP Innovate",
+"found": [],
+"why": "ok"
+},
+"https://logica-it.com/jobs": {
+"name": "Logica-IT",
+"found": [],
+"why": "page read, no known recruiting tool (https://logica-it.com/jobs/)"
+},
+"https://vor.co.il/careers": {
+"name": "Vortex Energy",
+"found": [],
+"why": "HTTP 404"
+},
+"https://www.bynet.co.il/careers": {
+"name": "Bynet Data Communications",
+"found": [],
+"why": "HTTP 404"
+},
+"https://www.niio.com/site/jobs": {
+"name": "Niio",
+"found": [],
+"why": "page read, no known recruiting tool (https://www.niio.com/site/jobs/)"
+},
+"https://www.hilan.co.il/careers": {
+"name": "Hilan חילן",
+"found": [],
+"why": "TooManyRedirects"
+},
+"https://www.pentera.io/careers": {
+"name": "pentera",
+"found": [],
+"why": "ok"
+},
+"https://www.recruitx.co.il/careers": {
+"name": "Recruitx",
+"found": [],
+"why": "ConnectTimeout"
+},
+"https://www.st.com/careers": {
+"name": "ST Microelectronics",
+"found": [],
+"why": "ReadTimeout"
+}
+}
+}
