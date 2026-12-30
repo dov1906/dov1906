@@ -2342,7 +2342,11 @@
 "skai/22.00A",
 "sysaid/43.00A",
 "terrasecurity/1B.006",
-"variant/3B.00B"
+"variant/3B.00B",
+"hailo/D5.007",
+"etoro/41.009",
+"elementor/A3.00F",
+"foretellix/84.007"
 ],
 "workday": [
 "Applied Materials|amat|wd1|External",
@@ -2382,7 +2386,8 @@
 "NVIDIA|jobs.nvidia.com|nvidia.com",
 "Microsoft|apply.careers.microsoft.com|microsoft.com",
 "Qualcomm|careers.qualcomm.com|qualcomm.com",
-"PayPal|paypal.eightfold.ai|paypal.com"
+"PayPal|paypal.eightfold.ai|paypal.com",
+"Amdocs|jobs.amdocs.com|amdocs.com"
 ]
 },
 "remote": [
