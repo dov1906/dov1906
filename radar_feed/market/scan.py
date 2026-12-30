@@ -99,7 +99,7 @@ DEV = re.compile(r"front.?end|software|developer|programmer|back-?end|full.?stac
                  r"\brust\b|kotlin|node|machine learning|\bml\b|mlops|\bai\b|llm|deep learning|computer vision|\bnlp\b|"
                  r"forward deployed|technical staff|real.?time|kernel|linux|compiler|low.?level|algorithm|research|"
                  r"r&d|systems?\b|engineer|graduate|\bsw\b|\bswe\b|\bsde\b|מפתח|תוכנה|מהנדס", re.I)
-SENIOR = re.compile(r"\b(senior|sr|lead|leader|staff|principal|head|manager|director|vp|chief|architect|intern|"
+SENIOR = re.compile(r"\b(lead|leader|staff|principal|head|manager|director|vp|chief|architect|intern|"
                     r"internship|student|counsel|designer|marketing|sales|recruiter|accountant|finance|analyst)\b", re.I)
 YEARS = re.compile(r"(?:(?:at least|minimum(?: of)?|over|more than)\s+)?\b(\d{1,2}|one|two|three|four|five|six|seven|eight|ten)"
                    r"\s*(?:\+|plus|or more)?\s*(?:(?:-|–|—|to)\s*(\d{1,2})\s*\+?)?\s*(?:\(\w+\)\s*)?\+?\s*(?:years?|yrs?)\b", re.I)
@@ -495,7 +495,7 @@ def main():
         rows, head = 0, None
         for f in files:
             for row in csv.DictReader(io.StringIO(session().get(
-                    f"https://raw.githubusercontent.com/{repo}/{br}/{U.quote(f)}", timeout=60).text)):
+                    f"https://raw.githubusercontent.com/{repo}/{br}/{U.quote(f)}", timeout=60).content.decode("utf-8-sig"))):
                 head, rows = list(row), rows + 1
                 u, c = row.get("url") or "", row.get("company") or ""
                 companies.setdefault(c, set()).add(u)
