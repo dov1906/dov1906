@@ -1,0 +1,37 @@
+name: Market scan (all career boards)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [market-scan]
+    paths: ["radar_feed/market/scan.py", "radar_feed/market/seeds.json", ".github/workflows/market-scan.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: market-scan
+  cancel-in-progress: true
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - run: python radar_feed/market/scan.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PYTHONDONTWRITEBYTECODE: "1"
+      - name: Commit results
+        run: |
+          git config user.name "radar-feed-bot"
+          git config user.email "radar-feed-bot@users.noreply.github.com"
+          git add feeds/market.json feeds/market_status.json radar_feed/market/boards.json radar_feed/market/tried.json
+          git diff --cached --quiet || git commit -m "Market scan $(date -u +%FT%H:%MZ)"
+          git pull --rebase -q || true
+          git push
