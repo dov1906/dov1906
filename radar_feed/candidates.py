@@ -116,10 +116,11 @@ KEEP = re.compile(r"front.?end|software|developer|programmer|back-?end|full.?sta
                   r"\bpython\b|\bjava\b|golang|\brust\b|kotlin|node\.?js|machine learning|\bml\b|mlops|\bai\b|gen ?ai|"
                   r"\bllm|deep learning|computer vision|\bnlp\b|forward deployed|member of (the )?technical staff|"
                   r"real.?time|\bkernel\b|\blinux\b|compiler|low.?level|algorithm|research engineer|"
-                  r"r&d engineer|systems? engineer|\bengineer(ing)? (i|ii|1|2)\b|new grad|graduate", re.I)
+                  r"r&d engineer|systems? engineer|\bengineer(ing)? (i|ii|1|2)\b|new grad|graduate|"
+                  r"מפתח|מהנדס|פיתוח|תוכנה|פולסטאק|פול סטאק|בקאנד|בק אנד|פרונטאנד|דבאופס|למידת מכונה|בינה מלאכותית", re.I)
 # Un intitulé gardé doit nommer un métier de développement, et aucun métier voisin (vente, juridique, contenu…)
 ROLE = re.compile(r"engineer|developer|programmer|devops|\bsre\b|\bsde\b|\bswe\b|member of (the )?technical staff|"
-                  r"software|firmware|full.?stack|back-?end", re.I)
+                  r"software|firmware|full.?stack|back-?end|מפתח|מהנדס|פיתוח|תוכנה|פולסטאק|פול סטאק|בקאנד|בק אנד|דבאופס", re.I)
 NONDEV = re.compile(r"account (executive|manager)|counsel|legal|attorney|editor|creator|designer|marketing|"
                     r"business development|finance|accountant|writer|recruit|talent|partner|evangelist|advocate|"
                     r"trainer|instructor|operations manager|procurement|buyer|technician|operator", re.I)
@@ -129,8 +130,7 @@ SOFT = {"research engineer, boîte hors liste", "algorithmes hors ML", "Haïfa o
 
 def off_target(title, tier, region):
     t = re.sub(r"member of (the )?technical staff", "", title, flags=re.I)
-    if re.search(r"[֐-׿]", title):
-        return "hébreu"
+    # Dov, 30 déc. 2026 : l'hébreu n'écarte plus aucun poste (annonce en hébreu ou hébreu demandé).
     if re.search(r"electronic warfare|\bew\b", t, re.I):
         return "electronic warfare"
     if re.search(r"\bresearcher\b|\bscientist\b", t, re.I):
@@ -144,15 +144,16 @@ def off_target(title, tier, region):
     if re.search(r"firmware", t, re.I) and not re.search(r"software|embedded|\bsw\b|c\+\+", t, re.I):
         return "firmware pur"
     if re.search(r"\b(senior|sr|lead|leader|staff|principal|head|manager|director|vp|chief|architect|expert|"
-                 r"distinguished|fellow|specialist)\b", t, re.I):
+                 r"distinguished|fellow|specialist)\b|בכיר|ראש צוות|ראש קבוצת|מנהל|ארכיטקט", t, re.I):
         return "intitulé senior, lead ou architecte"
-    if re.search(r"\b(intern|internship|student|maternity|temporary|fixed.?term|contractor|freelance)\b", t, re.I):
+    if re.search(r"\b(intern|internship|student|maternity|temporary|fixed.?term|contractor|freelance)\b|סטודנט|"
+                 r"משרה חלקית|מחליף|מחליפה|לידה", t, re.I):
         return "stage, étudiant ou CDD"
     if re.search(r"\bproduct (owner|manager)\b|\btpm\b|\b(program|project) manager\b|\bdata (scientist|analyst|"
                  r"engineer)\b|\bbi\b|business intelligence|analytics engineer|\banalyst\b", t, re.I):
         return "PM ou data"
-    if re.search(r"\b(qa|sdet|quality|tester|testing|test engineer|in test|validation|verification|automation engineer)\b",
-                 t, re.I):
+    if re.search(r"\b(qa|sdet|quality|tester|testing|test engineer|in test|validation|verification|automation engineer)\b|"
+                 r"בודק|בדיקות|אוטומציה|ולידציה", t, re.I):
         return "QA, test ou vérification"
     if re.search(r"physical design|\bsta\b|place (and|&) route|\b(rtl|dft|asic|analog|layout|pcb)\b", t, re.I) \
             and not re.search(r"software|firmware", t, re.I):

@@ -124,8 +124,7 @@ def goozali():
         if scope and scope != "Full Time":
             continue
         lang = choice("Language requirement", raw(row, "Language requirement"))
-        if lang == "Hebrew":
-            continue
+        # Dov, 30 déc. 2026 : un poste qui demande l'hébreu n'est plus sauté.
         exp = raw(row, "Min Experience (Y)")
         if isinstance(exp, (int, float)) and exp > 5:
             continue
