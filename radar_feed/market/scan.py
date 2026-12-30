@@ -134,9 +134,37 @@ def digest(text):
             "junior": bool(re.search(r"\b(new grad|recent graduate|junior|entry.level|no experience|0-2 years)\b", t, re.I))}
 
 
+# offers that can be done from Israel without naming it: "w" = whole world or EMEA written, "v" = only "remote"
+WIDE = re.compile(r"\b(anywhere|world.?wide|global(?:ly)?|emea|middle east|all locations|any location|international)\b", re.I)
+BARE = re.compile(r"^[\s/,|()-]*(?:fully |100% )?remote(?: first| only|ly)?[\s/,|()-]*(?:(?:fully |100% )?remote[\s/,|()-]*)*$", re.I)
+REMOTE = {}
+
+
+def add_remote(src, company, title, loc, url, posted, jid, text):
+    if not DEV.search(title) or SENIOR.search(title) or re.search(r"\b(senior|sr\.?|expert)\b", title, re.I):
+        return
+    kind = "w" if WIDE.search(loc) else "v" if BARE.match(loc) else ""
+    if not kind:
+        return
+    j = {"src": src, "co": company, "t": title, "loc": re.sub(r"\s+", " ", loc)[:90], "url": url, "rem": kind,
+         "posted": str(posted or "")[:10], "id": f"{src}:{jid or url}"}
+    if text:
+        j.update(digest(text))
+        w = re.search(r"[^.\n]{0,80}\b(?:israel|emea|anywhere in the world|worldwide|work from anywhere|UTC ?[+-]\d|GMT ?[+-]\d|"
+                      r"time ?zones?)\b[^.\n]{0,80}", plain(text), re.I)
+        j["where"] = w.group(0).strip() if w else ""
+    if any(y[0] > 4 for y in j.get("y", [])[:1]):
+        return
+    with LOCK:
+        REMOTE[j["id"]] = j
+
+
 def add(src, company, title, loc, url, posted="", jid="", text=None):
     title = re.sub(r"\s+", " ", str(title or "")).strip()
-    if not title or not url or not ISRAEL.search(loc or ""):
+    if not title or not url:
+        return None
+    if not ISRAEL.search(loc or ""):
+        add_remote(src, company, title, loc or "", url, posted, jid, text)
         return None
     j = {"src": src, "co": company, "t": title, "loc": re.sub(r"\s+", " ", loc)[:90], "url": url,
          "posted": str(posted or "")[:10], "id": f"{src}:{jid or url}"}
@@ -599,6 +627,23 @@ def main():
         list(ex.map(read, sorted(known)))
     log("offers in Israel", len(JOBS), "t", int(time.time() - T0))
 
+    # companies that hire everywhere: their board is looked for on the three usual tools, 404 means "not there"
+    rem = {}
+
+    def read_remote(x):
+        a, b = x
+        if x in known or time.time() - T0 > BUDGET:
+            return
+        try:
+            _, tot = READ[a](b)
+            if tot:
+                rem[f"{a}:{b}"] = tot
+        except Exception:
+            pass
+    with ThreadPoolExecutor(20) as ex:
+        list(ex.map(read_remote, [(a, b) for b in seeds.get("remote", []) for a in ("greenhouse", "ashby", "lever")]))
+    log("remote boards", len(rem), "offers", len(REMOTE), "t", int(time.time() - T0))
+
     # keep what has offers in Israel, or was given by hand; forget pages for two weeks once a board is found
     keep = {}
     for a, b in known:
@@ -615,9 +660,9 @@ def main():
     (ROOT / "feeds").mkdir(exist_ok=True)
     (ROOT / "feeds" / "market.json").write_text(json.dumps(
         {"generated": NOW.isoformat(), "all": len(JOBS), "jobs": sorted(out, key=lambda j: j["id"]),
-         "leads": [l for l in leads if DEV.search(l["t"])]}, ensure_ascii=False, separators=(",", ":")))
+         "remote": sorted(REMOTE.values(), key=lambda j: j["id"]), "leads": [l for l in leads if DEV.search(l["t"])]}, ensure_ascii=False, separators=(",", ":")))
     (ROOT / "feeds" / "market_status.json").write_text(json.dumps(
-        {"generated": NOW.isoformat(), "seconds": int(time.time() - T0), "boards": STATUS, "pages": results}, ensure_ascii=False, indent=0))
+        {"generated": NOW.isoformat(), "seconds": int(time.time() - T0), "boards": STATUS, "remote_boards": rem, "pages": results}, ensure_ascii=False, indent=0))
     ok = sum(1 for v in STATUS.values() if "error" not in v)
     log("read", ok, "failed", len(STATUS) - ok, "software offers", len(out))
 
